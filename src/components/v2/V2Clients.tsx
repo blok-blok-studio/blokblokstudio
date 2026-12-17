@@ -62,13 +62,18 @@ export async function V2Clients() {
   const names = [...FIRST.filter((n) => all.includes(n)), ...all.filter((n) => !FIRST.includes(n)), ...EXTRA.filter((n) => !all.includes(n))];
   return (
     <section aria-label={t('v2_clients_label')} className="px-5 pt-20 sm:px-8 lg:px-12 lg:pt-28">
-      <div className="mx-auto max-w-[1600px] border-y border-white/10 py-8 md:grid md:grid-cols-[12rem_1fr] md:items-center">
-        <h2 className="mb-6 t-eyebrow text-gray-500 md:mb-0">{t('v2_clients_label')}</h2>
-        <ul className="flex flex-wrap items-center gap-x-10 gap-y-6">
+      <div className="mx-auto max-w-[1600px] border-y border-white/10 py-10 lg:py-12">
+        <h2 className="mb-8 text-center t-eyebrow text-gray-500 lg:mb-10">{t('v2_clients_label')}</h2>
+        {/* Equal cells, every row centred: 2 / 3 / 5 / 7 per row, so the
+            last row never hangs off to one side. */}
+        <ul className="flex flex-wrap justify-center gap-y-2">
           {names.map((n) => {
             const logo = LOGOS[n];
             return (
-              <li key={n} className="flex items-center gap-3 opacity-75 transition-opacity hover:opacity-100">
+              <li
+                key={n}
+                className="flex h-20 basis-1/2 items-center justify-center gap-2.5 px-4 opacity-70 transition-opacity duration-300 hover:opacity-100 sm:basis-1/3 md:basis-1/5 lg:h-24 lg:basis-1/7"
+              >
                 {logo ? (
                   <>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -79,12 +84,12 @@ export async function V2Clients() {
                       style={{ height: logo.h }}
                       loading="lazy"
                       decoding="async"
-                      className={`w-auto max-w-[11rem] object-contain ${MODE_CLASS[logo.mode]}`}
+                      className={`w-auto max-w-full object-contain ${logo.withName ? 'shrink-0' : ''} ${MODE_CLASS[logo.mode]}`}
                     />
-                    {logo.withName && <span className="t-h4 text-white">{n}</span>}
+                    {logo.withName && <span className="whitespace-nowrap text-sm font-medium text-white lg:text-base">{n}</span>}
                   </>
                 ) : (
-                  <span className="t-h4 text-white">{n}</span>
+                  <span className="text-center text-sm font-medium leading-snug text-white lg:text-base">{n}</span>
                 )}
               </li>
             );
