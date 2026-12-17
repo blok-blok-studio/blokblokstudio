@@ -38,7 +38,14 @@ const LOGOS: Record<string, Logo> = {
   'Exotic Ripz': { src: '/images/clients/exotic-ripz.webp', mode: 'gray', h: 56 },
   'Public Affair': { src: '/images/clients/public-affair.webp', mode: 'none', h: 34 },
   'Real Texas Properties': { src: '/images/clients/real-texas-properties.webp', mode: 'gray', h: 56 },
+  'Markus Erbe Consulting': { src: '/images/clients/markus-erbe-consulting.webp', mode: 'gray', h: 34 },
 };
+
+/**
+ * Clients shown in the trust bar but not on the globe (no city recorded in
+ * client-locations.ts yet). Chase supplied the Markus Erbe mark 2026-12-17.
+ */
+const EXTRA = ['Markus Erbe Consulting'];
 
 const FIRST = ['Philippine Airlines', 'The New School', 'Bronco Plumbing', 'Coach Luki', 'Coach Kofi', 'KDS Systems'];
 
@@ -52,7 +59,7 @@ const MODE_CLASS: Record<Mode, string> = {
 export async function V2Clients() {
   const t = await getTranslations('home');
   const all = clientCities.flatMap((c) => c.clients.map((cl) => cl.name));
-  const names = [...FIRST.filter((n) => all.includes(n)), ...all.filter((n) => !FIRST.includes(n))];
+  const names = [...FIRST.filter((n) => all.includes(n)), ...all.filter((n) => !FIRST.includes(n)), ...EXTRA.filter((n) => !all.includes(n))];
   return (
     <section aria-label={t('v2_clients_label')} className="px-5 pt-20 sm:px-8 lg:px-12 lg:pt-28">
       <div className="mx-auto max-w-[1600px] border-y border-white/10 py-8 md:grid md:grid-cols-[12rem_1fr] md:items-center">
