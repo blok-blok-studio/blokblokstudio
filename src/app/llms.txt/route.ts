@@ -50,7 +50,7 @@ export async function GET() {
     '',
     '## Results',
     '',
-    '- Bronco Plumbing (Dallas-Fort Worth): $50,000 gross revenue in the first five months, 5.0 stars across 66 Google reviews.',
+    '- Bronco Plumbing (Dallas-Fort Worth): $300,000+ gross revenue in the first year, 5.0 stars across 66 Google reviews.',
     '- Exotic Ripz (e-commerce): $191,042 in sales across 1,790 orders on the Shopify store we built.',
     '- Coach Kofi (Berlin): consultation requests up 200% after launch.',
     '- Public Affair: age-gated entry completed by 95% of visitors.',

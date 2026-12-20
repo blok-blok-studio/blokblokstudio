@@ -282,7 +282,7 @@ export function ServicesContent({ faqs }: { faqs?: { question: string; answer: s
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
             {[
-              { href: '/plumber-website-design', title: 'Plumbers & home services', desc: '$50k in 5 months for a first-year plumbing company' },
+              { href: '/plumber-website-design', title: 'Plumbers & home services', desc: '$300k+ in year one for a new plumbing company' },
               { href: '/personal-trainer-website-design', title: 'Coaches & trainers', desc: 'Bookings and Stripe payments straight through the site' },
               { href: '/ecommerce-website-design', title: 'E-commerce & Shopify', desc: '$191k in sales across 1,790 orders' },
               { href: '/webdesign-berlin', title: 'Webdesign Berlin (Deutsch)', desc: 'Individuelle Websites fuer Berliner Unternehmen' },

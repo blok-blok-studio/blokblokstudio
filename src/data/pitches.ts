@@ -53,7 +53,7 @@ export interface PitchVideo {
 
 export interface PitchProof {
   name: string;
-  /** The number, on its own line. e.g. "$50k+ gross in 5 months" */
+  /** The number, on its own line. e.g. "$300k+ gross in year one" */
   result: string;
   body: string;
   href: string;
@@ -272,8 +272,8 @@ export const PITCHES: Record<string, PitchData> = {
         items: [
           {
             name: 'Bronco Plumbing, Dallas-Fort Worth',
-            result: '$50k+ gross in the first 5 months',
-            body: 'Colton started his company five months before we built his site. Between his plumbing work and the system we built around it he has done over $50,000 gross, at 5.0 stars across 66 Google reviews.',
+            result: '$300k+ gross in the first year',
+            body: 'Colton started his company five months before we built his site. Between his plumbing work and the system we built around it he did over $300,000 gross in his first year, at 5.0 stars across 66 Google reviews.',
             href: 'https://www.blokblokstudio.com/projects/bronco-plumbing',
             linkLabel: 'Read the case study',
           },
@@ -574,8 +574,8 @@ export const PITCHES: Record<string, PitchData> = {
           },
           {
             name: 'Bronco Plumbing',
-            result: '$50k gross revenue in the first five months',
-            body: 'A Dallas plumber five months into his own company, at 5.0 stars across 66 Google reviews.',
+            result: '$300k+ gross revenue in the first year',
+            body: 'A Dallas plumber in his first year in business, at 5.0 stars across 66 Google reviews.',
             href: 'https://www.broncoplumbingdfw.com/',
             linkLabel: 'broncoplumbingdfw.com',
           },

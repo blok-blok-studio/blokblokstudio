@@ -16,11 +16,11 @@ export const es: LocaleBundle = {
       desc: 'Web de captación de clientes y sistema de crecimiento online para una empresa de fontanería de Dallas-Fort Worth.',
       challenge: 'Colton Staley lanzó Bronco Plumbing en Dallas-Fort Worth en 2026 como empresa de primer año gestionada por su propietario. Partía de cero: sin web, sin presencia online y sin forma de que los propietarios de DFW que buscaban un fontanero pudieran encontrarlo. En los oficios, quien aparece primero en Google con pruebas de un trabajo de calidad se lleva la llamada.',
       solution: 'Construimos una web orientada a la conversión en torno al propio Colton: el dueño atiende cada llamada, presupuestos honestos y reseñas reales de Google cargadas en vivo. Cada sección empuja hacia una llamada o una solicitud de presupuesto, con una barra de llamada fija en el móvil para quienes buscan en plena emergencia. El SEO local para búsquedas de fontanería en DFW se integró desde el primer día, y el canal de contacto alimenta directamente su flujo de trabajos.',
-      results: 'En sus primeros 5 meses, Colton generó más de $50.000 de ingresos brutos entre su trabajo de fontanería y el sistema online. La web mantiene una valoración de 5,0 estrellas en 66 reseñas de Google, ocupa una posición media de 5,2 en Google para sus términos de búsqueda y acumuló más de 8.000 impresiones de búsqueda en sus primeros 3 meses de seguimiento. De mayo a diciembre, el sitio sumó 18.600 impresiones en la búsqueda de Google, y su perfil de Google atrajo unas 100 llamadas entre julio y diciembre. La página de reparación de alcantarillado carga en 1,1 segundos en el móvil y obtiene 100 en SEO en la prueba PageSpeed de Google.',
+      results: 'En su primer año, Colton generó más de $300.000 de ingresos brutos entre su trabajo de fontanería y el sistema online. La web mantiene una valoración de 5,0 estrellas en 66 reseñas de Google, ocupa una posición media de 5,2 en Google para sus términos de búsqueda y acumuló más de 8.000 impresiones de búsqueda en sus primeros 3 meses de seguimiento. De mayo a diciembre, el sitio sumó 18.600 impresiones en la búsqueda de Google, y su perfil de Google atrajo unas 100 llamadas entre julio y diciembre. La página de reparación de alcantarillado carga en 1,1 segundos en el móvil y obtiene 100 en SEO en la prueba PageSpeed de Google.',
       metrics: [
         {
-          value: '$50k',
-          label: 'Ingresos brutos en los primeros 5 meses',
+          value: '$300k+',
+          label: 'Ingresos brutos en su primer año',
         },
         {
           value: '5,0',
@@ -378,14 +378,14 @@ Más abajo tenemos un formulario de contacto. Rellena tus datos. Me llega direct
     },
     'plumber-website-design': {
       metaTitle: 'Diseño web para fontaneros | Blok Blok Studio',
-      metaDescription: 'Webs para fontaneros y empresas de servicios para el hogar que convierten búsquedas en Google y en IA en trabajos contratados. Nuestro cliente de fontanería generó $50k con su web en su primer año.',
+      metaDescription: 'Webs para fontaneros y empresas de servicios para el hogar que convierten búsquedas en Google y en IA en trabajos contratados. Nuestro cliente de fontanería superó los $300k de facturación en su primer año.',
       kicker: 'Oficios y servicios para el hogar',
       h1: 'Webs para fontaneros que convierten búsquedas en trabajos contratados',
       intro: 'Cuando a un propietario se le rompe una tubería, busca, llama al primer resultado que le inspira confianza y no vuelve a mirar. Construimos webs para fontaneros y empresas de servicios para el hogar que ganan ese momento: rápidas, preparadas para el SEO local y construidas alrededor del botón de llamada.',
       stats: [
         {
-          value: '$50k',
-          label: 'Ingresos generados por nuestro cliente de fontanería en sus primeros 5 meses',
+          value: '$300k+',
+          label: 'Ingresos de nuestro cliente de fontanería en su primer año',
         },
         {
           value: '5,0',
@@ -422,7 +422,7 @@ Más abajo tenemos un formulario de contacto. Rellena tus datos. Me llega direct
       caseStudy: {
         heading: 'Caso de éxito',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: '$50.000 de ingresos brutos en los primeros 5 meses de actividad',
+        result: 'Más de $300.000 de ingresos brutos en el primer año de actividad',
         body: 'Colton Staley lanzó Bronco Plumbing sin web y sin presencia online. Construimos una web orientada a la conversión en torno a él: el dueño atiende cada llamada, presupuestos honestos, reseñas de Google en vivo y una barra de llamada fija para las búsquedas en plena emergencia. La web ocupa una posición media de 5,2 para sus términos de búsqueda.',
         linkLabel: 'Leer el caso de éxito completo',
       },
@@ -442,7 +442,7 @@ Más abajo tenemos un formulario de contacto. Rellena tus datos. Me llega direct
         },
         {
           q: '¿Por qué no usar simplemente un constructor de webs con IA?',
-          a: 'Los constructores con IA producen una web genérica en minutos, pero no pueden hacer lo que consigue trabajos de fontanería: SEO local por zona de servicio, reseñas de Google en vivo, un diseño móvil centrado en la llamada y leads conectados a tu flujo de trabajo. Nuestro cliente de fontanería generó $50k en 5 meses con una web construida para su mercado, no a partir de una plantilla.',
+          a: 'Los constructores con IA producen una web genérica en minutos, pero no pueden hacer lo que consigue trabajos de fontanería: SEO local por zona de servicio, reseñas de Google en vivo, un diseño móvil centrado en la llamada y leads conectados a tu flujo de trabajo. Nuestro cliente de fontanería superó los $300k de facturación en su primer año con una web construida para su mercado, no a partir de una plantilla.',
         },
         {
           q: '¿Pueden conectar la web con mis herramientas actuales?',

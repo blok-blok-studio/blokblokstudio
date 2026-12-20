@@ -16,11 +16,11 @@ export const fr: LocaleBundle = {
       desc: 'Site générateur de leads et système de croissance en ligne pour une entreprise de plomberie de Dallas-Fort Worth.',
       challenge: 'Colton Staley a lancé Bronco Plumbing à Dallas-Fort Worth en 2026, en première année d\'activité et en tant qu\'artisan indépendant. Il partait de zéro : pas de site, aucune présence en ligne, aucun moyen pour les propriétaires de la région DFW à la recherche d\'un plombier de le trouver. Dans les métiers du bâtiment, celui qui apparaît en premier sur Google avec des preuves d\'un travail de qualité décroche l\'appel.',
       solution: 'Nous avons construit un site orienté conversion autour de Colton lui-même : le patron sur chaque intervention, des devis honnêtes, de vrais avis Google affichés en direct. Chaque section mène vers un appel ou une demande de devis, avec une barre d\'appel fixe sur mobile pour les propriétaires qui cherchent en pleine urgence. Le SEO local pour les recherches de plomberie à DFW a été intégré dès le premier jour, et le pipeline de contact alimente directement son flux de chantiers.',
-      results: 'En 5 mois, Colton a généré plus de 50 000 $ de chiffre d\'affaires brut entre ses interventions de plomberie et le système en ligne. Le site affiche une note de 5,0 étoiles sur 66 avis Google, se classe en position moyenne 5,2 sur Google pour ses mots-clés et a enregistré plus de 8 000 impressions de recherche au cours de ses 3 premiers mois de suivi. De mai à décembre, le site a obtenu 18 600 impressions dans la recherche Google, et sa fiche Google a généré environ 100 appels entre juillet et décembre. La page de réparation des canalisations d\'égout se charge en 1,1 seconde sur mobile et obtient 100 en SEO au test PageSpeed de Google.',
+      results: 'Dès sa première année, Colton a généré plus de 300 000 $ de chiffre d\'affaires brut entre ses interventions de plomberie et le système en ligne. Le site affiche une note de 5,0 étoiles sur 66 avis Google, se classe en position moyenne 5,2 sur Google pour ses mots-clés et a enregistré plus de 8 000 impressions de recherche au cours de ses 3 premiers mois de suivi. De mai à décembre, le site a obtenu 18 600 impressions dans la recherche Google, et sa fiche Google a généré environ 100 appels entre juillet et décembre. La page de réparation des canalisations d\'égout se charge en 1,1 seconde sur mobile et obtient 100 en SEO au test PageSpeed de Google.',
       metrics: [
         {
-          value: '$50k',
-          label: 'De chiffre d\'affaires brut sur les 5 premiers mois',
+          value: '$300k+',
+          label: 'De chiffre d\'affaires brut sur sa première année',
         },
         {
           value: '5.0',
@@ -378,14 +378,14 @@ Encore en dessous, il y a un formulaire de contact. Renseignez simplement vos in
     },
     'plumber-website-design': {
       metaTitle: 'Création de sites pour plombiers | Blok Blok Studio',
-      metaDescription: 'Des sites pour plombiers et entreprises de services à domicile qui transforment les recherches Google et IA en chantiers réservés. Notre client plombier en première année a généré $50k avec son site.',
+      metaDescription: 'Des sites pour plombiers et entreprises de services à domicile qui transforment les recherches Google et IA en chantiers réservés. Notre client plombier a dépassé $300k de chiffre d\'affaires dès sa première année.',
       kicker: 'Artisans et services à domicile',
       h1: 'Des sites pour plombiers qui transforment les recherches en chantiers réservés',
       intro: 'Quand un propriétaire a une canalisation qui éclate, il cherche, appelle le premier résultat fiable et ne revient jamais en arrière. Nous construisons des sites pour plombiers et entreprises de services à domicile qui gagnent ce moment : rapides, prêts pour le SEO local et construits autour du bouton d\'appel.',
       stats: [
         {
-          value: '$50k',
-          label: 'De chiffre d\'affaires généré par notre client plombier sur ses 5 premiers mois',
+          value: '$300k+',
+          label: 'De chiffre d\'affaires généré par notre client plombier sur sa première année',
         },
         {
           value: '5.0',
@@ -422,7 +422,7 @@ Encore en dessous, il y a un formulaire de contact. Renseignez simplement vos in
       caseStudy: {
         heading: 'Étude de cas',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: '$50,000 de chiffre d\'affaires brut sur les 5 premiers mois d\'activité',
+        result: '$300,000+ de chiffre d\'affaires brut sur la première année d\'activité',
         body: 'Colton Staley a lancé Bronco Plumbing sans site et sans présence en ligne. Nous avons construit un site orienté conversion autour de lui : le patron sur chaque intervention, des devis honnêtes, des avis Google en direct et une barre d\'appel fixe pour les recherches en pleine urgence. Le site se classe en position moyenne 5,2 pour ses mots-clés.',
         linkLabel: 'Lire l\'étude de cas complète',
       },
@@ -442,7 +442,7 @@ Encore en dessous, il y a un formulaire de contact. Renseignez simplement vos in
         },
         {
           q: 'Pourquoi ne pas simplement utiliser un constructeur de sites IA ?',
-          a: 'Les constructeurs IA produisent un site générique en quelques minutes, mais ils ne savent pas faire ce qui fait réserver des chantiers de plomberie : le SEO local par zone d\'intervention, les avis Google en direct, une mise en page mobile centrée sur l\'appel et des leads reliés à votre flux de travail. Notre client plombier a généré $50k en 5 mois avec un site construit pour son marché, pas à partir d\'un template.',
+          a: 'Les constructeurs IA produisent un site générique en quelques minutes, mais ils ne savent pas faire ce qui fait réserver des chantiers de plomberie : le SEO local par zone d\'intervention, les avis Google en direct, une mise en page mobile centrée sur l\'appel et des leads reliés à votre flux de travail. Notre client plombier a dépassé $300k de chiffre d\'affaires dès sa première année avec un site construit pour son marché, pas à partir d\'un template.',
         },
         {
           q: 'Pouvez-vous connecter le site à mes outils existants ?',

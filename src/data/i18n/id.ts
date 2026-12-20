@@ -16,11 +16,11 @@ export const id: LocaleBundle = {
       desc: 'Situs web penghasil prospek dan sistem pertumbuhan online untuk perusahaan jasa ledeng di Dallas-Fort Worth.',
       challenge: 'Colton Staley meluncurkan Bronco Plumbing di Dallas-Fort Worth pada 2026 sebagai perusahaan tahun pertama yang dijalankan sendiri oleh pemiliknya. Mulai dari nol: tanpa situs web, tanpa kehadiran online, tanpa cara bagi pemilik rumah di DFW yang mencari tukang ledeng untuk menemukannya. Di dunia jasa pertukangan, siapa yang muncul pertama di Google dengan bukti kerja berkualitas, dialah yang ditelepon.',
       solution: 'Kami membangun situs web berfokus konversi yang berpusat pada sosok Colton sendiri: pemilik yang turun langsung di setiap panggilan, estimasi yang jujur, dan ulasan Google asli yang ditarik secara langsung. Setiap bagian mengarah ke panggilan telepon atau permintaan estimasi, dengan bilah telepon melekat di mobile untuk pemilik rumah yang mencari di tengah keadaan darurat. SEO lokal untuk pencarian jasa ledeng DFW dibangun sejak hari pertama, dan pipeline kontak langsung masuk ke alur kerja pekerjaannya.',
-      results: 'Dalam 5 bulan pertamanya, Colton menghasilkan pendapatan kotor lebih dari $50.000 dari pekerjaan ledeng dan sistem online. Situs ini memegang rating 5,0 bintang dari 66 ulasan Google, berada di posisi rata-rata 5,2 di Google untuk kata kuncinya, dan meraih 8.000+ impresi pencarian dalam 3 bulan pertama pelacakan. Dari Mei hingga Desember, situs ini meraih 18.600 tayangan di penelusuran Google, dan profil Google-nya mendatangkan sekitar 100 panggilan antara Juli dan Desember. Halaman perbaikan saluran pembuangan termuat dalam 1,1 detik di ponsel dan mendapat skor SEO 100 dalam uji PageSpeed Google.',
+      results: 'Di tahun pertamanya, Colton menghasilkan pendapatan kotor lebih dari $300.000 dari pekerjaan ledeng dan sistem online. Situs ini memegang rating 5,0 bintang dari 66 ulasan Google, berada di posisi rata-rata 5,2 di Google untuk kata kuncinya, dan meraih 8.000+ impresi pencarian dalam 3 bulan pertama pelacakan. Dari Mei hingga Desember, situs ini meraih 18.600 tayangan di penelusuran Google, dan profil Google-nya mendatangkan sekitar 100 panggilan antara Juli dan Desember. Halaman perbaikan saluran pembuangan termuat dalam 1,1 detik di ponsel dan mendapat skor SEO 100 dalam uji PageSpeed Google.',
       metrics: [
         {
-          value: '$50k',
-          label: 'Pendapatan kotor dalam 5 bulan pertama',
+          value: '$300k+',
+          label: 'Pendapatan kotor di tahun pertama',
         },
         {
           value: '5,0',
@@ -378,14 +378,14 @@ Di bawahnya lagi, ada formulir prospek. Isi saja semua informasi Anda. Formulir 
     },
     'plumber-website-design': {
       metaTitle: 'Desain Situs Web Tukang Ledeng | Blok Blok Studio',
-      metaDescription: 'Situs web untuk tukang ledeng dan perusahaan jasa perbaikan rumah yang mengubah pencarian Google dan AI menjadi pekerjaan terjadwal. Klien jasa ledeng tahun pertama kami menghasilkan $50k dengan situsnya.',
+      metaDescription: 'Situs web untuk tukang ledeng dan perusahaan jasa perbaikan rumah yang mengubah pencarian Google dan AI menjadi pekerjaan terjadwal. Klien jasa ledeng kami melampaui pendapatan $300k di tahun pertamanya.',
       kicker: 'Jasa Pertukangan dan Perbaikan Rumah',
       h1: 'Situs web untuk tukang ledeng yang mengubah pencarian menjadi pekerjaan terjadwal',
       intro: 'Saat pipa di rumah pecah, pemilik rumah mencari, menelepon hasil tepercaya pertama, dan tidak pernah menggulir kembali. Kami membangun situs web untuk tukang ledeng dan perusahaan jasa perbaikan rumah yang memenangkan momen itu: cepat, siap SEO lokal, dan dibangun di sekitar tombol telepon.',
       stats: [
         {
-          value: '$50k',
-          label: 'Pendapatan yang dihasilkan klien jasa ledeng kami dalam 5 bulan pertama',
+          value: '$300k+',
+          label: 'Pendapatan yang dihasilkan klien jasa ledeng kami di tahun pertamanya',
         },
         {
           value: '5,0',
@@ -422,7 +422,7 @@ Di bawahnya lagi, ada formulir prospek. Isi saja semua informasi Anda. Formulir 
       caseStudy: {
         heading: 'Studi kasus',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: 'Pendapatan kotor $50.000 dalam 5 bulan pertama berbisnis',
+        result: 'Pendapatan kotor lebih dari $300.000 di tahun pertama berbisnis',
         body: 'Colton Staley meluncurkan Bronco Plumbing tanpa situs web dan tanpa kehadiran online. Kami membangun situs berfokus konversi yang berpusat pada dirinya: pemilik yang turun langsung di setiap panggilan, estimasi jujur, ulasan Google langsung, dan bilah telepon melekat untuk pencarian di tengah keadaan darurat. Situs ini berada di posisi rata-rata 5,2 untuk kata kunci pencariannya.',
         linkLabel: 'Baca studi kasus lengkap',
       },
@@ -442,7 +442,7 @@ Di bawahnya lagi, ada formulir prospek. Isi saja semua informasi Anda. Formulir 
         },
         {
           q: 'Mengapa tidak pakai pembuat situs instan berbasis AI saja?',
-          a: 'Pembuat situs AI menghasilkan situs generik dalam hitungan menit, tetapi tidak bisa melakukan hal-hal yang mendatangkan pekerjaan ledeng: SEO lokal per area layanan, ulasan Google langsung, tata letak mobile yang mengutamakan telepon, dan prospek yang tersambung ke alur kerja Anda. Klien jasa ledeng kami menghasilkan $50k dalam 5 bulan dengan situs yang dibangun untuk pasarnya, bukan dari template.',
+          a: 'Pembuat situs AI menghasilkan situs generik dalam hitungan menit, tetapi tidak bisa melakukan hal-hal yang mendatangkan pekerjaan ledeng: SEO lokal per area layanan, ulasan Google langsung, tata letak mobile yang mengutamakan telepon, dan prospek yang tersambung ke alur kerja Anda. Klien jasa ledeng kami melampaui pendapatan $300k di tahun pertamanya dengan situs yang dibangun untuk pasarnya, bukan dari template.',
         },
         {
           q: 'Bisakah Anda menghubungkan situs dengan alat yang sudah saya pakai?',

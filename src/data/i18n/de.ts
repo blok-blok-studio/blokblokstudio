@@ -16,11 +16,11 @@ export const de: LocaleBundle = {
       desc: 'Website zur Lead-Generierung und Online-Wachstumssystem für einen Sanitärbetrieb in Dallas-Fort Worth.',
       challenge: 'Colton Staley gründete Bronco Plumbing 2026 in Dallas-Fort Worth als inhabergeführten Betrieb im ersten Jahr. Start bei null: keine Website, keine Online-Präsenz, kein Weg für Hausbesitzer in DFW, ihn bei der Suche nach einem Klempner zu finden. Im Handwerk bekommt den Anruf, wer bei Google zuerst auftaucht und Qualität belegen kann.',
       solution: 'Wir haben eine Website rund um Colton selbst gebaut: Inhaber bei jedem Einsatz, ehrliche Kostenvoranschläge, echte Google-Bewertungen live eingebunden. Jeder Abschnitt führt zu einem Anruf oder einer Anfrage, mit einer fixierten mobilen Anrufleiste für Hausbesitzer mitten im Notfall. Lokales SEO für Sanitärsuchen in DFW war von Tag eins dabei, und die Kontaktpipeline speist direkt seinen Auftragsablauf.',
-      results: 'In den ersten fünf Monaten erzielte Colton über 50.000 $ Bruttoumsatz aus Sanitärarbeit und Online-System zusammen. Die Seite hält 5,0 Sterne bei 66 Google-Bewertungen, rangiert für ihre Suchbegriffe im Schnitt auf Position 5,2 und erreichte in den ersten drei Monaten der Messung über 8.000 Suchimpressionen. Von Mai bis Dezember erzielte die Seite 18.600 Suchimpressionen bei Google, und sein Google-Unternehmensprofil brachte von Juli bis Dezember rund 100 Anrufe. Die Seite für Abwasserleitungsreparaturen lädt auf dem Handy in 1,1 Sekunden und erreicht im PageSpeed-Test von Google 100 Punkte bei SEO.',
+      results: 'In seinem ersten Jahr erzielte Colton über 300.000 $ Bruttoumsatz aus Sanitärarbeit und Online-System zusammen. Die Seite hält 5,0 Sterne bei 66 Google-Bewertungen, rangiert für ihre Suchbegriffe im Schnitt auf Position 5,2 und erreichte in den ersten drei Monaten der Messung über 8.000 Suchimpressionen. Von Mai bis Dezember erzielte die Seite 18.600 Suchimpressionen bei Google, und sein Google-Unternehmensprofil brachte von Juli bis Dezember rund 100 Anrufe. Die Seite für Abwasserleitungsreparaturen lädt auf dem Handy in 1,1 Sekunden und erreicht im PageSpeed-Test von Google 100 Punkte bei SEO.',
       metrics: [
         {
-          value: '50.000 $',
-          label: 'Bruttoumsatz in den ersten 5 Monaten',
+          value: '300.000+ $',
+          label: 'Bruttoumsatz in seinem ersten Jahr',
         },
         {
           value: '5,0',
@@ -378,14 +378,14 @@ Darunter finden Sie ein Kontaktformular. Tragen Sie einfach Ihre Daten ein. Die 
     },
     'plumber-website-design': {
       metaTitle: 'Websites für Sanitärbetriebe | Blok Blok Studio',
-      metaDescription: 'Websites für Klempner und Handwerksbetriebe, die Google- und KI-Suchen in gebuchte Aufträge verwandeln. Unser Sanitärkunde im ersten Geschäftsjahr erzielte mit seiner Website 50.000 $.',
+      metaDescription: 'Websites für Klempner und Handwerksbetriebe, die Google- und KI-Suchen in gebuchte Aufträge verwandeln. Unser Sanitärkunde überschritt in seinem ersten Jahr 300.000 $ Umsatz.',
       kicker: 'Handwerk und Haustechnik',
       h1: 'Websites für Sanitärbetriebe, die aus Suchanfragen Aufträge machen',
       intro: 'Wenn bei einem Hausbesitzer ein Rohr platzt, sucht er, ruft das erste vertrauenswürdige Ergebnis an und scrollt nie wieder zurück. Wir bauen Websites für Klempner und Handwerksbetriebe, die genau diesen Moment gewinnen: schnell, bereit für lokales SEO und um den Anruf-Button herum gebaut.',
       stats: [
         {
-          value: '50.000 $',
-          label: 'Umsatz unseres Sanitärkunden in seinen ersten 5 Monaten',
+          value: '300.000+ $',
+          label: 'Umsatz unseres Sanitärkunden in seinem ersten Jahr',
         },
         {
           value: '5,0',
@@ -422,7 +422,7 @@ Darunter finden Sie ein Kontaktformular. Tragen Sie einfach Ihre Daten ein. Die 
       caseStudy: {
         heading: 'Fallstudie',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: '50.000 $ Bruttoumsatz in den ersten 5 Monaten nach Gründung',
+        result: 'Über 300.000 $ Bruttoumsatz im ersten Geschäftsjahr',
         body: 'Colton Staley startete Bronco Plumbing ohne Website und ohne Online-Präsenz. Wir haben eine conversion-orientierte Seite rund um ihn gebaut: Inhaber bei jedem Einsatz, ehrliche Kostenvoranschläge, Google-Bewertungen live, und eine fixierte Anrufleiste für Suchen mitten im Notfall. Die Seite rangiert für ihre Suchbegriffe im Schnitt auf Position 5,2.',
         linkLabel: 'Zur vollständigen Fallstudie',
       },
@@ -442,7 +442,7 @@ Darunter finden Sie ein Kontaktformular. Tragen Sie einfach Ihre Daten ein. Die 
         },
         {
           q: 'Warum nicht einfach einen KI-Website-Baukasten nutzen?',
-          a: 'KI-Baukästen liefern in Minuten eine beliebige Website, aber sie können nicht das, was Sanitäraufträge bringt: lokales SEO pro Einsatzgebiet, Google-Bewertungen live, ein mobiles Layout mit dem Anruf im Mittelpunkt und Anfragen, die direkt in Ihren Arbeitsablauf laufen. Unser Sanitärkunde erzielte 50.000 $ in 5 Monaten mit einer Website, die für seinen Markt gebaut wurde, nicht aus einem Template.',
+          a: 'KI-Baukästen liefern in Minuten eine beliebige Website, aber sie können nicht das, was Sanitäraufträge bringt: lokales SEO pro Einsatzgebiet, Google-Bewertungen live, ein mobiles Layout mit dem Anruf im Mittelpunkt und Anfragen, die direkt in Ihren Arbeitsablauf laufen. Unser Sanitärkunde überschritt in seinem ersten Jahr 300.000 $ Umsatz mit einer Website, die für seinen Markt gebaut wurde, nicht aus einem Template.',
         },
         {
           q: 'Können Sie die Website mit meinen bestehenden Tools verbinden?',

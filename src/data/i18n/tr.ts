@@ -16,11 +16,11 @@ export const tr: LocaleBundle = {
       desc: 'Dallas-Fort Worth\'taki bir tesisat şirketi için potansiyel müşteri üreten web sitesi ve çevrimiçi büyüme sistemi.',
       challenge: 'Colton Staley, Bronco Plumbing\'i 2026\'da Dallas-Fort Worth\'ta ilk yılındaki, sahibi tarafından işletilen bir şirket olarak kurdu. Sıfırdan başlıyordu: web sitesi yok, çevrimiçi varlık yok, tesisatçı arayan DFW ev sahiplerinin onu bulmasının bir yolu yok. Bu sektörde, kaliteli iş kanıtıyla Google\'da ilk sırada çıkan kim ise aramayı o alır.',
       solution: 'Colton\'ın kendisi etrafında dönüşüm odaklı bir web sitesi inşa ettik: her aramada sahibi karşınızda, dürüst fiyat teklifleri, canlı çekilen gerçek Google yorumları. Her bölüm bir aramaya veya keşif talebine yönlendiriyor; acil durumun ortasında arama yapan ev sahipleri için sabit bir mobil arama çubuğu var. DFW tesisat aramaları için yerel SEO ilk günden yapının içine işlendi ve iletişim hattı doğrudan iş akışına akıyor.',
-      results: 'Colton ilk 5 ayında tesisat işi ve çevrimiçi sistem arasında 50.000 doların üzerinde brüt gelir elde etti. Site 66 Google yorumunda 5,0 yıldız puana sahip, arama terimlerinde Google\'da ortalama 5,2. sırada yer alıyor ve takibin ilk 3 ayında 8.000\'den fazla arama gösterimi kazandı. Site mayıs ile aralık arasında Google aramada 18.600 gösterim aldı, Google işletme profili de temmuz ile aralık arasında yaklaşık 100 arama getirdi. Kanalizasyon onarımı sayfası telefonda 1,1 saniyede açılıyor ve Google PageSpeed testinde SEO\'dan 100 puan alıyor.',
+      results: 'Colton ilk yılında tesisat işi ve çevrimiçi sistem arasında 300.000 doların üzerinde brüt gelir elde etti. Site 66 Google yorumunda 5,0 yıldız puana sahip, arama terimlerinde Google\'da ortalama 5,2. sırada yer alıyor ve takibin ilk 3 ayında 8.000\'den fazla arama gösterimi kazandı. Site mayıs ile aralık arasında Google aramada 18.600 gösterim aldı, Google işletme profili de temmuz ile aralık arasında yaklaşık 100 arama getirdi. Kanalizasyon onarımı sayfası telefonda 1,1 saniyede açılıyor ve Google PageSpeed testinde SEO\'dan 100 puan alıyor.',
       metrics: [
         {
-          value: '50.000 $',
-          label: 'İlk 5 ayda brüt gelir',
+          value: '300.000+ $',
+          label: 'İlk yılda brüt gelir',
         },
         {
           value: '5,0',
@@ -378,14 +378,14 @@ Onun altında bir iletişim formumuz var. Bilgilerinizi girin yeter. Doğrudan b
     },
     'plumber-website-design': {
       metaTitle: 'Tesisatçılar için Web Sitesi Tasarımı | Blok Blok Studio',
-      metaDescription: 'Google ve yapay zeka aramalarını alınmış işlere dönüştüren, tesisatçılar ve ev hizmetleri şirketleri için web siteleri. İlk yılındaki tesisat müşterimiz sitesiyle 50.000 $ kazandı.',
+      metaDescription: 'Google ve yapay zeka aramalarını alınmış işlere dönüştüren, tesisatçılar ve ev hizmetleri şirketleri için web siteleri. Tesisat müşterimizin geliri ilk yılında 300.000 $\'ı aştı.',
       kicker: 'Teknik Hizmetler ve Ev Hizmetleri',
       h1: 'Aramaları alınmış işlere dönüştüren tesisatçı web siteleri',
       intro: 'Bir ev sahibinin borusu patladığında arama yapar, güvenilir görünen ilk sonucu arar ve bir daha geri kaydırmaz. Tesisatçılar ve ev hizmetleri şirketleri için o anı kazanan web siteleri inşa ediyoruz: hızlı, yerel SEO\'ya hazır ve arama düğmesi etrafında kurulu.',
       stats: [
         {
-          value: '50.000 $',
-          label: 'Tesisat müşterimizin ilk 5 ayında ürettiği gelir',
+          value: '300.000+ $',
+          label: 'Tesisat müşterimizin ilk yılında elde ettiği gelir',
         },
         {
           value: '5,0',
@@ -422,7 +422,7 @@ Onun altında bir iletişim formumuz var. Bilgilerinizi girin yeter. Doğrudan b
       caseStudy: {
         heading: 'Vaka çalışması',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: 'İşin ilk 5 ayında 50.000 $ brüt gelir',
+        result: 'İşin ilk yılında 300.000 $\'dan fazla brüt gelir',
         body: 'Colton Staley, Bronco Plumbing\'i web sitesi ve çevrimiçi varlık olmadan kurdu. Onun etrafında dönüşüm odaklı bir site inşa ettik: her aramada sahibi karşınızda, dürüst fiyat teklifleri, canlı Google yorumları ve acil durum aramaları için sabit bir arama çubuğu. Site, arama terimlerinde ortalama 5,2. sırada yer alıyor.',
         linkLabel: 'Vaka çalışmasının tamamını okuyun',
       },
@@ -442,7 +442,7 @@ Onun altında bir iletişim formumuz var. Bilgilerinizi girin yeter. Doğrudan b
         },
         {
           q: 'Neden yapay zeka destekli bir site oluşturucu kullanmayayım?',
-          a: 'Yapay zeka site oluşturucular dakikalar içinde sıradan bir site üretir ama tesisat işi getiren şeyleri yapamazlar: hizmet bölgesine göre yerel SEO, canlı Google yorumları, arama öncelikli mobil düzen ve iş akışınıza bağlı potansiyel müşteriler. Tesisat müşterimiz, şablondan değil, kendi pazarı için inşa edilmiş bir siteyle 5 ayda 50.000 $ kazandı.',
+          a: 'Yapay zeka site oluşturucular dakikalar içinde sıradan bir site üretir ama tesisat işi getiren şeyleri yapamazlar: hizmet bölgesine göre yerel SEO, canlı Google yorumları, arama öncelikli mobil düzen ve iş akışınıza bağlı potansiyel müşteriler. Tesisat müşterimiz, şablondan değil, kendi pazarı için inşa edilmiş bir siteyle ilk yılında 300.000 $\'dan fazla gelir elde etti.',
         },
         {
           q: 'Siteyi mevcut araçlarıma bağlayabilir misiniz?',

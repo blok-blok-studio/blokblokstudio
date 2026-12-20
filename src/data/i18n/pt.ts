@@ -16,11 +16,11 @@ export const pt: LocaleBundle = {
       desc: 'Site gerador de leads e sistema de crescimento online para uma empresa de encanamento em Dallas-Fort Worth.',
       challenge: 'Colton Staley abriu a Bronco Plumbing em Dallas-Fort Worth em 2026 como uma empresa de primeiro ano, operada pelo próprio dono. Começando do zero: sem site, sem presença online, sem nenhuma forma de os moradores de DFW que procuravam um encanador o encontrarem. Nos serviços residenciais, quem aparece primeiro no Google com prova de trabalho de qualidade é quem recebe a ligação.',
       solution: 'Construímos um site focado em conversão em torno do próprio Colton: o dono em cada atendimento, orçamentos honestos e avaliações reais do Google carregadas ao vivo. Cada seção leva a uma ligação ou a um pedido de orçamento, com uma barra de chamada fixa no celular para quem busca no meio de uma emergência. O SEO local para buscas de encanador em DFW foi incorporado desde o primeiro dia, e o pipeline de contato alimenta diretamente o fluxo de trabalho dele.',
-      results: 'Nos primeiros 5 meses, Colton gerou mais de $50.000 em receita bruta entre o trabalho de encanamento e o sistema online. O site mantém uma nota 5,0 em 66 avaliações no Google, aparece em uma posição média de 5,2 no Google para os seus termos de busca e acumulou mais de 8.000 impressões de busca nos primeiros 3 meses de acompanhamento. De maio a dezembro, o site somou 18.600 impressões na pesquisa do Google, e o perfil dele no Google trouxe cerca de 100 ligações entre julho e dezembro. A página de reparo de esgoto carrega em 1,1 segundo no celular e tira 100 em SEO no teste PageSpeed do Google.',
+      results: 'No primeiro ano, Colton gerou mais de $300.000 em receita bruta entre o trabalho de encanamento e o sistema online. O site mantém uma nota 5,0 em 66 avaliações no Google, aparece em uma posição média de 5,2 no Google para os seus termos de busca e acumulou mais de 8.000 impressões de busca nos primeiros 3 meses de acompanhamento. De maio a dezembro, o site somou 18.600 impressões na pesquisa do Google, e o perfil dele no Google trouxe cerca de 100 ligações entre julho e dezembro. A página de reparo de esgoto carrega em 1,1 segundo no celular e tira 100 em SEO no teste PageSpeed do Google.',
       metrics: [
         {
-          value: '$50 mil',
-          label: 'Receita bruta nos primeiros 5 meses',
+          value: '$300 mil+',
+          label: 'Receita bruta no primeiro ano',
         },
         {
           value: '5,0',
@@ -378,14 +378,14 @@ Abaixo disso, temos um formulário de contato. É só colocar as suas informaç�
     },
     'plumber-website-design': {
       metaTitle: 'Sites para Encanadores | Blok Blok Studio',
-      metaDescription: 'Sites para encanadores e empresas de serviços residenciais que transformam buscas no Google e na IA em serviços agendados. Nosso cliente de encanamento, no primeiro ano, gerou $50 mil com o site.',
+      metaDescription: 'Sites para encanadores e empresas de serviços residenciais que transformam buscas no Google e na IA em serviços agendados. Nosso cliente de encanamento passou de $300 mil em faturamento no primeiro ano.',
       kicker: 'Ofícios e Serviços Residenciais',
       h1: 'Sites para encanadores que transformam buscas em serviços agendados',
       intro: 'Quando um cano estoura, o morador pesquisa, liga para o primeiro resultado confiável e nunca mais volta a rolar a página. Construímos sites para encanadores e empresas de serviços residenciais que vencem esse momento: rápidos, prontos para o SEO local e construídos em torno do botão de ligar.',
       stats: [
         {
-          value: '$50 mil',
-          label: 'Receita gerada pelo nosso cliente de encanamento nos primeiros 5 meses',
+          value: '$300 mil+',
+          label: 'Receita gerada pelo nosso cliente de encanamento no primeiro ano',
         },
         {
           value: '5,0',
@@ -422,7 +422,7 @@ Abaixo disso, temos um formulário de contato. É só colocar as suas informaç�
       caseStudy: {
         heading: 'Estudo de caso',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: '$50.000 de receita bruta nos primeiros 5 meses de atividade',
+        result: 'Mais de $300.000 de receita bruta no primeiro ano de atividade',
         body: 'Colton Staley abriu a Bronco Plumbing sem site e sem presença online. Construímos um site focado em conversão em torno dele: o dono em cada atendimento, orçamentos honestos, avaliações do Google ao vivo e uma barra de chamada fixa para buscas no meio de uma emergência. O site aparece em uma posição média de 5,2 para os seus termos de busca.',
         linkLabel: 'Ler o estudo de caso completo',
       },
@@ -442,7 +442,7 @@ Abaixo disso, temos um formulário de contato. É só colocar as suas informaç�
         },
         {
           q: 'Por que não usar simplesmente um construtor de sites com IA?',
-          a: 'Os construtores com IA produzem um site genérico em minutos, mas não conseguem fazer o que agenda serviços de encanamento: SEO local por área de atendimento, avaliações do Google ao vivo, um layout mobile voltado à ligação e leads conectados ao seu fluxo de trabalho. Nosso cliente de encanamento gerou $50 mil em 5 meses com um site construído para o mercado dele, não a partir de um template.',
+          a: 'Os construtores com IA produzem um site genérico em minutos, mas não conseguem fazer o que agenda serviços de encanamento: SEO local por área de atendimento, avaliações do Google ao vivo, um layout mobile voltado à ligação e leads conectados ao seu fluxo de trabalho. Nosso cliente de encanamento passou de $300 mil em faturamento no primeiro ano com um site construído para o mercado dele, não a partir de um template.',
         },
         {
           q: 'Vocês conseguem conectar o site às minhas ferramentas atuais?',

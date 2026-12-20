@@ -16,11 +16,11 @@ export const vi: LocaleBundle = {
       desc: 'Website tạo khách hàng tiềm năng và hệ thống tăng trưởng trực tuyến cho một công ty sửa ống nước tại Dallas-Fort Worth.',
       challenge: 'Colton Staley thành lập Bronco Plumbing tại Dallas-Fort Worth năm 2026, một công ty năm đầu do chính chủ vận hành. Bắt đầu từ con số không: không website, không hiện diện trực tuyến, không cách nào để chủ nhà ở DFW đang tìm thợ sửa ống nước có thể tìm thấy anh. Trong ngành nghề kỹ thuật, ai xuất hiện đầu tiên trên Google kèm bằng chứng về tay nghề sẽ nhận được cuộc gọi.',
       solution: 'Chúng tôi xây một website tập trung chuyển đổi xoay quanh chính Colton: chủ trực tiếp nhận mọi cuộc gọi, báo giá trung thực, đánh giá Google thật được kéo về theo thời gian thực. Mọi phần đều dẫn đến một cuộc gọi hoặc yêu cầu báo giá, với thanh gọi cố định trên di động cho những chủ nhà đang tìm kiếm giữa lúc khẩn cấp. SEO địa phương cho các truy vấn sửa ống nước tại DFW được tích hợp từ ngày đầu, và luồng liên hệ đổ thẳng vào quy trình nhận việc của anh.',
-      results: 'Trong 5 tháng đầu, Colton tạo ra hơn 50.000 USD doanh thu gộp từ công việc sửa ống nước và hệ thống trực tuyến. Website giữ điểm 5,0 sao trên 66 đánh giá Google, xếp hạng trung bình ở vị trí 5,2 trên Google cho các từ khóa của mình và đạt hơn 8.000 lượt hiển thị tìm kiếm trong 3 tháng theo dõi đầu tiên. Từ tháng 5 đến tháng 12, trang web đạt 18.600 lượt hiển thị trên Google Tìm kiếm, và hồ sơ Google của anh mang về khoảng 100 cuộc gọi từ tháng 7 đến tháng 12. Trang sửa đường ống cống tải trong 1,1 giây trên điện thoại và đạt 100 điểm SEO trong bài kiểm tra PageSpeed của Google.',
+      results: 'Trong năm đầu tiên, Colton tạo ra hơn 300.000 USD doanh thu gộp từ công việc sửa ống nước và hệ thống trực tuyến. Website giữ điểm 5,0 sao trên 66 đánh giá Google, xếp hạng trung bình ở vị trí 5,2 trên Google cho các từ khóa của mình và đạt hơn 8.000 lượt hiển thị tìm kiếm trong 3 tháng theo dõi đầu tiên. Từ tháng 5 đến tháng 12, trang web đạt 18.600 lượt hiển thị trên Google Tìm kiếm, và hồ sơ Google của anh mang về khoảng 100 cuộc gọi từ tháng 7 đến tháng 12. Trang sửa đường ống cống tải trong 1,1 giây trên điện thoại và đạt 100 điểm SEO trong bài kiểm tra PageSpeed của Google.',
       metrics: [
         {
-          value: '50.000 USD',
-          label: 'Doanh thu gộp trong 5 tháng đầu',
+          value: '300.000+ USD',
+          label: 'Doanh thu gộp trong năm đầu tiên',
         },
         {
           value: '5,0',
@@ -378,14 +378,14 @@ Dưới đó nữa là một form liên hệ. Chỉ cần điền thông tin c�
     },
     'plumber-website-design': {
       metaTitle: 'Thiết kế website cho thợ sửa ống nước | Blok Blok Studio',
-      metaDescription: 'Website cho thợ sửa ống nước và công ty dịch vụ gia đình, biến tìm kiếm trên Google và AI thành công việc được đặt. Khách hàng sửa ống nước năm đầu của chúng tôi tạo ra 50.000 USD với website của mình.',
+      metaDescription: 'Website cho thợ sửa ống nước và công ty dịch vụ gia đình, biến tìm kiếm trên Google và AI thành công việc được đặt. Khách hàng sửa ống nước của chúng tôi vượt mốc 300.000 USD doanh thu trong năm đầu tiên.',
       kicker: 'Ngành nghề kỹ thuật và dịch vụ gia đình',
       h1: 'Website cho thợ sửa ống nước, biến tìm kiếm thành công việc được đặt',
       intro: 'Khi một chủ nhà bị vỡ ống nước, họ tìm kiếm, gọi kết quả đáng tin đầu tiên và không bao giờ cuộn lại. Chúng tôi xây website cho thợ sửa ống nước và công ty dịch vụ gia đình để thắng khoảnh khắc đó: nhanh, sẵn sàng cho SEO địa phương và xây quanh nút gọi.',
       stats: [
         {
-          value: '50.000 USD',
-          label: 'Doanh thu khách hàng sửa ống nước của chúng tôi tạo ra trong 5 tháng đầu',
+          value: '300.000+ USD',
+          label: 'Doanh thu khách hàng sửa ống nước của chúng tôi tạo ra trong năm đầu tiên',
         },
         {
           value: '5,0',
@@ -422,7 +422,7 @@ Dưới đó nữa là một form liên hệ. Chỉ cần điền thông tin c�
       caseStudy: {
         heading: 'Nghiên cứu điển hình',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: '50.000 USD doanh thu gộp trong 5 tháng kinh doanh đầu tiên',
+        result: 'Hơn 300.000 USD doanh thu gộp trong năm kinh doanh đầu tiên',
         body: 'Colton Staley khởi nghiệp Bronco Plumbing không có website và không có hiện diện trực tuyến. Chúng tôi xây một website tập trung chuyển đổi xoay quanh anh: chủ nhận mọi cuộc gọi, báo giá trung thực, đánh giá Google trực tiếp và thanh gọi cố định cho tìm kiếm giữa lúc khẩn cấp. Website xếp hạng trung bình ở vị trí 5,2 cho các từ khóa của mình.',
         linkLabel: 'Đọc toàn bộ nghiên cứu điển hình',
       },
@@ -442,7 +442,7 @@ Dưới đó nữa là một form liên hệ. Chỉ cần điền thông tin c�
         },
         {
           q: 'Vì sao không dùng luôn một công cụ tạo website bằng AI?',
-          a: 'Công cụ AI tạo ra một website chung chung trong vài phút, nhưng không làm được những việc mang về đơn sửa ống nước: SEO địa phương theo từng khu vực phục vụ, đánh giá Google trực tiếp, bố cục di động ưu tiên cuộc gọi và khách hàng tiềm năng nối vào quy trình của bạn. Khách hàng sửa ống nước của chúng tôi tạo ra 50.000 USD trong 5 tháng với một website xây cho thị trường của anh, không phải từ template.',
+          a: 'Công cụ AI tạo ra một website chung chung trong vài phút, nhưng không làm được những việc mang về đơn sửa ống nước: SEO địa phương theo từng khu vực phục vụ, đánh giá Google trực tiếp, bố cục di động ưu tiên cuộc gọi và khách hàng tiềm năng nối vào quy trình của bạn. Khách hàng sửa ống nước của chúng tôi vượt mốc 300.000 USD doanh thu trong năm đầu tiên với một website xây cho thị trường của anh, không phải từ template.',
         },
         {
           q: 'Các bạn có thể kết nối website với công cụ tôi đang dùng không?',

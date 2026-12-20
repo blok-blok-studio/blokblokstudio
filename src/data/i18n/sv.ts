@@ -16,11 +16,11 @@ export const sv: LocaleBundle = {
       desc: 'Leadgenererande webbplats och digitalt tillväxtsystem för ett VVS-företag i Dallas-Fort Worth.',
       challenge: 'Colton Staley startade Bronco Plumbing i Dallas-Fort Worth 2026 som ett ägardrivet företag på sitt första år. Starten var från noll: ingen webbplats, ingen närvaro online, inget sätt för husägare i DFW som sökte efter en rörmokare att hitta honom. I hantverksbranschen är det den som dyker upp först på Google med bevis på kvalitetsarbete som får samtalet.',
       solution: 'Vi byggde en konverteringsfokuserad webbplats kring Colton själv: ägaren på varje jobb, ärliga prisuppskattningar, riktiga Google-recensioner som hämtas in live. Varje sektion driver mot ett samtal eller en offertförfrågan, med en fast samtalsknapp i mobilen för husägare som söker mitt i ett akutläge. Lokal SEO för VVS-sökningar i DFW byggdes in från dag ett, och kontaktflödet går rakt in i hans jobbhantering.',
-      results: 'Under sina första 5 månader omsatte Colton över 50 000 $ brutto mellan VVS-arbetet och det digitala systemet. Sajten har ett betyg på 5,0 stjärnor över 66 Google-recensioner, rankar på en genomsnittlig position på 5,2 på Google för sina sökord och fick 8 000+ sökvisningar under de första 3 månaderna av mätning. Från maj till december fick sajten 18 600 visningar i Googles sökresultat, och hans Google-företagsprofil gav runt 100 samtal mellan juli och december. Sidan om avloppsreparationer laddar på 1,1 sekunder i mobilen och får 100 för SEO i Googles PageSpeed-test.',
+      results: 'Under sitt första år omsatte Colton över 300 000 $ brutto mellan VVS-arbetet och det digitala systemet. Sajten har ett betyg på 5,0 stjärnor över 66 Google-recensioner, rankar på en genomsnittlig position på 5,2 på Google för sina sökord och fick 8 000+ sökvisningar under de första 3 månaderna av mätning. Från maj till december fick sajten 18 600 visningar i Googles sökresultat, och hans Google-företagsprofil gav runt 100 samtal mellan juli och december. Sidan om avloppsreparationer laddar på 1,1 sekunder i mobilen och får 100 för SEO i Googles PageSpeed-test.',
       metrics: [
         {
-          value: '50 000 $',
-          label: 'Bruttointäkter de första 5 månaderna',
+          value: '300 000+ $',
+          label: 'Bruttointäkter det första året',
         },
         {
           value: '5,0',
@@ -378,14 +378,14 @@ Under det har vi ett kontaktformulär. Fyll bara i dina uppgifter. Det kommer di
     },
     'plumber-website-design': {
       metaTitle: 'Webbdesign för rörmokare | Blok Blok Studio',
-      metaDescription: 'Webbplatser för rörmokare och hantverksföretag som gör Google- och AI-sökningar till bokade jobb. Vår VVS-kund på sitt första år omsatte 50 000 $ med sin sajt.',
+      metaDescription: 'Webbplatser för rörmokare och hantverksföretag som gör Google- och AI-sökningar till bokade jobb. Vår VVS-kund passerade 300 000 $ i omsättning under sitt första år.',
       kicker: 'Hantverk och hemservice',
       h1: 'Webbplatser för rörmokare som gör sökningar till bokade jobb',
       intro: 'När en husägare har ett sprucket rör söker de, ringer det första pålitliga resultatet och scrollar aldrig tillbaka. Vi bygger webbplatser för rörmokare och hantverksföretag som vinner det ögonblicket: snabba, redo för lokal SEO och byggda kring ringknappen.',
       stats: [
         {
-          value: '50 000 $',
-          label: 'Intäkter som vår VVS-kund genererade under sina första 5 månader',
+          value: '300 000+ $',
+          label: 'Intäkter som vår VVS-kund drog in under sitt första år',
         },
         {
           value: '5,0',
@@ -422,7 +422,7 @@ Under det har vi ett kontaktformulär. Fyll bara i dina uppgifter. Det kommer di
       caseStudy: {
         heading: 'Fallstudie',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: '50 000 $ i bruttointäkter under de första 5 månaderna i verksamheten',
+        result: 'Över 300 000 $ i bruttointäkter under det första året i verksamheten',
         body: 'Colton Staley startade Bronco Plumbing utan webbplats och utan närvaro online. Vi byggde en konverteringsfokuserad sajt kring honom: ägaren på varje jobb, ärliga prisuppskattningar, Google-recensioner live och en fast ringknapp för sökningar mitt i akutlägen. Sajten rankar på en genomsnittlig position på 5,2 för sina sökord.',
         linkLabel: 'Läs hela fallstudien',
       },
@@ -442,7 +442,7 @@ Under det har vi ett kontaktformulär. Fyll bara i dina uppgifter. Det kommer di
         },
         {
           q: 'Varför inte bara använda en AI-sidbyggare?',
-          a: 'AI-byggare producerar en generisk sajt på några minuter, men de klarar inte det som bokar VVS-jobb: lokal SEO per serviceområde, Google-recensioner live, en ringfokuserad mobillayout och leads kopplade till ditt arbetsflöde. Vår VVS-kund omsatte 50 000 $ på 5 månader med en sajt byggd för hans marknad, inte från en mall.',
+          a: 'AI-byggare producerar en generisk sajt på några minuter, men de klarar inte det som bokar VVS-jobb: lokal SEO per serviceområde, Google-recensioner live, en ringfokuserad mobillayout och leads kopplade till ditt arbetsflöde. Vår VVS-kund passerade 300 000 $ i omsättning under sitt första år med en sajt byggd för hans marknad, inte från en mall.',
         },
         {
           q: 'Kan ni koppla sajten till mina befintliga verktyg?',

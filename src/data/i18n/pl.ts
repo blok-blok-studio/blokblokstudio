@@ -16,11 +16,11 @@ export const pl: LocaleBundle = {
       desc: 'Generująca leady strona i system rozwoju online dla firmy hydraulicznej z Dallas-Fort Worth.',
       challenge: 'Colton Staley uruchomił Bronco Plumbing w Dallas-Fort Worth w 2026 roku jako jednoosobową firmę w pierwszym roku działalności. Start od zera: bez strony, bez obecności w sieci, bez szansy, żeby właściciele domów z DFW szukający hydraulika go znaleźli. W branżach usługowych telefon dostaje ten, kto pierwszy pojawi się w Google z dowodami dobrej roboty.',
       solution: 'Zbudowaliśmy nastawioną na konwersję stronę wokół samego Coltona: właściciel na każdym zleceniu, uczciwe wyceny, prawdziwe opinie Google pobierane na żywo. Każda sekcja prowadzi do telefonu lub prośby o wycenę, a przyklejony pasek z numerem na telefonie służy osobom szukającym pomocy w środku awarii. Lokalne SEO dla fraz hydraulicznych w DFW wbudowaliśmy od pierwszego dnia, a zgłoszenia z formularza trafiają prosto do jego systemu zleceń.',
-      results: 'W pierwsze 5 miesięcy Colton wygenerował ponad 50 000 $ przychodu brutto z prac hydraulicznych i systemu online. Strona ma ocenę 5,0 z 66 opinii Google, zajmuje średnio pozycję 5,2 w Google dla swoich fraz i zebrała ponad 8000 wyświetleń w wyszukiwarce w pierwsze 3 miesiące pomiaru. Od maja do grudnia strona zebrała 18 600 wyświetleń w wyszukiwarce Google, a jego profil firmy w Google przyniósł około 100 telefonów między lipcem a grudniem. Strona o naprawie kanalizacji ładuje się na telefonie w 1,1 sekundy i ma 100 punktów za SEO w teście PageSpeed Google.',
+      results: 'W pierwszym roku Colton wygenerował ponad 300 000 $ przychodu brutto z prac hydraulicznych i systemu online. Strona ma ocenę 5,0 z 66 opinii Google, zajmuje średnio pozycję 5,2 w Google dla swoich fraz i zebrała ponad 8000 wyświetleń w wyszukiwarce w pierwsze 3 miesiące pomiaru. Od maja do grudnia strona zebrała 18 600 wyświetleń w wyszukiwarce Google, a jego profil firmy w Google przyniósł około 100 telefonów między lipcem a grudniem. Strona o naprawie kanalizacji ładuje się na telefonie w 1,1 sekundy i ma 100 punktów za SEO w teście PageSpeed Google.',
       metrics: [
         {
-          value: '$50k',
-          label: 'Przychód brutto w pierwsze 5 miesięcy',
+          value: '$300k+',
+          label: 'Przychód brutto w pierwszym roku',
         },
         {
           value: '5.0',
@@ -378,14 +378,14 @@ Pod spodem jest formularz kontaktowy. Po prostu wpisz swoje dane. Trafiają pros
     },
     'plumber-website-design': {
       metaTitle: 'Strony internetowe dla hydraulików | Blok Blok Studio',
-      metaDescription: 'Strony dla hydraulików i firm usług domowych, które zamieniają wyszukiwania w Google i AI w umówione zlecenia. Nasz klient-hydraulik w pierwszym roku działalności wygenerował 50 tys. $ dzięki swojej stronie.',
+      metaDescription: 'Strony dla hydraulików i firm usług domowych, które zamieniają wyszukiwania w Google i AI w umówione zlecenia. Nasz klient-hydraulik przekroczył 300 tys. $ przychodu w pierwszym roku działalności.',
       kicker: 'Rzemiosło i usługi dla domu',
       h1: 'Strony dla hydraulików, które zamieniają wyszukiwania w zlecenia',
       intro: 'Kiedy właścicielowi domu pęknie rura, wpisuje hasło w wyszukiwarkę, dzwoni do pierwszego wiarygodnego wyniku i nigdy nie przewija dalej. Budujemy strony dla hydraulików i firm usług domowych, które wygrywają ten moment: szybkie, gotowe na lokalne SEO i zbudowane wokół przycisku połączenia.',
       stats: [
         {
-          value: '$50k',
-          label: 'Przychód wygenerowany przez naszego klienta-hydraulika w pierwsze 5 miesięcy',
+          value: '$300k+',
+          label: 'Przychód wygenerowany przez naszego klienta-hydraulika w pierwszym roku',
         },
         {
           value: '5.0',
@@ -422,7 +422,7 @@ Pod spodem jest formularz kontaktowy. Po prostu wpisz swoje dane. Trafiają pros
       caseStudy: {
         heading: 'Studium przypadku',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: '50 000 $ przychodu brutto w pierwsze 5 miesięcy działalności',
+        result: 'Ponad 300 000 $ przychodu brutto w pierwszym roku działalności',
         body: 'Colton Staley uruchomił Bronco Plumbing bez strony i bez obecności w sieci. Zbudowaliśmy wokół niego stronę nastawioną na konwersję: właściciel na każdym zleceniu, uczciwe wyceny, opinie Google na żywo i przyklejony pasek z numerem dla osób szukających w środku awarii. Strona zajmuje średnio pozycję 5,2 dla swoich fraz.',
         linkLabel: 'Przeczytaj pełne case study',
       },
@@ -442,7 +442,7 @@ Pod spodem jest formularz kontaktowy. Po prostu wpisz swoje dane. Trafiają pros
         },
         {
           q: 'Dlaczego nie skorzystać po prostu z kreatora stron AI?',
-          a: 'Kreatory AI w kilka minut produkują ogólnikową stronę, ale nie potrafią tego, co przynosi zlecenia hydraulikowi: lokalnego SEO dla każdego obszaru usług, opinii Google na żywo, mobilnego układu zbudowanego wokół telefonu i leadów podpiętych do Twojego systemu pracy. Nasz klient-hydraulik wygenerował 50 tys. $ w 5 miesięcy dzięki stronie zbudowanej pod jego rynek, a nie z szablonu.',
+          a: 'Kreatory AI w kilka minut produkują ogólnikową stronę, ale nie potrafią tego, co przynosi zlecenia hydraulikowi: lokalnego SEO dla każdego obszaru usług, opinii Google na żywo, mobilnego układu zbudowanego wokół telefonu i leadów podpiętych do Twojego systemu pracy. Nasz klient-hydraulik przekroczył 300 tys. $ przychodu w pierwszym roku dzięki stronie zbudowanej pod jego rynek, a nie z szablonu.',
         },
         {
           q: 'Możecie połączyć stronę z narzędziami, których już używam?',

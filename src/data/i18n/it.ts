@@ -16,11 +16,11 @@ export const it: LocaleBundle = {
       desc: 'Sito per la generazione di lead e sistema di crescita online per un\'impresa idraulica di Dallas-Fort Worth.',
       challenge: 'Colton Staley ha avviato Bronco Plumbing a Dallas-Fort Worth nel 2026 come impresa al primo anno, gestita direttamente dal titolare. Partenza da zero: nessun sito, nessuna presenza online, nessun modo per i proprietari di casa della zona DFW in cerca di un idraulico di trovarlo. Nei mestieri artigianali, chi compare per primo su Google con la prova di un lavoro di qualità riceve la chiamata.',
       solution: 'Abbiamo costruito un sito orientato alla conversione attorno a Colton stesso: il titolare a ogni intervento, preventivi onesti, vere recensioni Google caricate in tempo reale. Ogni sezione spinge verso una chiamata o una richiesta di preventivo, con una barra di chiamata fissa su mobile per chi cerca nel pieno di un\'emergenza. La SEO locale per le ricerche di idraulici nella zona DFW è stata integrata dal primo giorno e il flusso dei contatti arriva direttamente nel suo sistema di gestione dei lavori.',
-      results: 'Nei primi 5 mesi Colton ha generato oltre 50.000 $ di fatturato lordo tra il lavoro idraulico e il sistema online. Il sito mantiene una valutazione di 5,0 stelle su 66 recensioni Google, si posiziona in media in posizione 5,2 su Google per i suoi termini di ricerca e ha ottenuto oltre 8.000 impression di ricerca nei primi 3 mesi di tracciamento. Da maggio a dicembre il sito ha ottenuto 18.600 impressioni nella ricerca Google, e il suo profilo Google ha portato circa 100 chiamate tra luglio e dicembre. La pagina sulla riparazione delle fognature si carica in 1,1 secondi su smartphone e ottiene 100 in SEO nel test PageSpeed di Google.',
+      results: 'Nel suo primo anno Colton ha generato oltre 300.000 $ di fatturato lordo tra il lavoro idraulico e il sistema online. Il sito mantiene una valutazione di 5,0 stelle su 66 recensioni Google, si posiziona in media in posizione 5,2 su Google per i suoi termini di ricerca e ha ottenuto oltre 8.000 impression di ricerca nei primi 3 mesi di tracciamento. Da maggio a dicembre il sito ha ottenuto 18.600 impressioni nella ricerca Google, e il suo profilo Google ha portato circa 100 chiamate tra luglio e dicembre. La pagina sulla riparazione delle fognature si carica in 1,1 secondi su smartphone e ottiene 100 in SEO nel test PageSpeed di Google.',
       metrics: [
         {
-          value: '50.000 $',
-          label: 'Fatturato lordo nei primi 5 mesi',
+          value: '300.000+ $',
+          label: 'Fatturato lordo nel primo anno',
         },
         {
           value: '5,0',
@@ -378,14 +378,14 @@ Più in basso c'è un modulo di contatto. Inserite tutte le vostre informazioni.
     },
     'plumber-website-design': {
       metaTitle: 'Siti Web per Idraulici | Blok Blok Studio',
-      metaDescription: 'Siti web per idraulici e imprese di servizi per la casa che trasformano le ricerche su Google e con IA in lavori prenotati. Il nostro cliente idraulico al primo anno ha generato 50.000 $ con il suo sito.',
+      metaDescription: 'Siti web per idraulici e imprese di servizi per la casa che trasformano le ricerche su Google e con IA in lavori prenotati. Il nostro cliente idraulico ha superato i 300.000 $ di fatturato nel suo primo anno.',
       kicker: 'Artigiani e servizi per la casa',
       h1: 'Siti web per idraulici che trasformano le ricerche in lavori prenotati',
       intro: 'Quando a un proprietario di casa scoppia un tubo, cerca, chiama il primo risultato affidabile e non torna più indietro. Costruiamo siti web per idraulici e imprese di servizi per la casa che vincono quel momento: veloci, pronti per la SEO locale e costruiti attorno al pulsante di chiamata.',
       stats: [
         {
-          value: '50.000 $',
-          label: 'Fatturato generato dal nostro cliente idraulico nei primi 5 mesi',
+          value: '300.000+ $',
+          label: 'Fatturato generato dal nostro cliente idraulico nel suo primo anno',
         },
         {
           value: '5,0',
@@ -422,7 +422,7 @@ Più in basso c'è un modulo di contatto. Inserite tutte le vostre informazioni.
       caseStudy: {
         heading: 'Caso studio',
         name: 'Bronco Plumbing, Dallas-Fort Worth',
-        result: '50.000 $ di fatturato lordo nei primi 5 mesi di attività',
+        result: 'Oltre 300.000 $ di fatturato lordo nel primo anno di attività',
         body: 'Colton Staley ha avviato Bronco Plumbing senza sito e senza presenza online. Abbiamo costruito attorno a lui un sito orientato alla conversione: il titolare a ogni intervento, preventivi onesti, recensioni Google in tempo reale e una barra di chiamata fissa per le ricerche in piena emergenza. Il sito si posiziona in media in posizione 5,2 per i suoi termini di ricerca.',
         linkLabel: 'Leggi il caso studio completo',
       },
@@ -442,7 +442,7 @@ Più in basso c'è un modulo di contatto. Inserite tutte le vostre informazioni.
         },
         {
           q: 'Perché non usare semplicemente un site builder con IA?',
-          a: 'I builder con IA producono un sito generico in pochi minuti, ma non sanno fare le cose che fanno prenotare lavori idraulici: SEO locale per ogni zona servita, recensioni Google in tempo reale, un layout mobile pensato per la chiamata e lead collegati al tuo flusso di lavoro. Il nostro cliente idraulico ha generato 50.000 $ in 5 mesi con un sito costruito per il suo mercato, non da un template.',
+          a: 'I builder con IA producono un sito generico in pochi minuti, ma non sanno fare le cose che fanno prenotare lavori idraulici: SEO locale per ogni zona servita, recensioni Google in tempo reale, un layout mobile pensato per la chiamata e lead collegati al tuo flusso di lavoro. Il nostro cliente idraulico ha superato i 300.000 $ di fatturato nel suo primo anno con un sito costruito per il suo mercato, non da un template.',
         },
         {
           q: 'Potete collegare il sito agli strumenti che già uso?',

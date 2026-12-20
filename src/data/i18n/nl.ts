@@ -16,11 +16,11 @@ export const nl: LocaleBundle = {
       desc: `Leadgenererende website en online groeisysteem voor een loodgietersbedrijf in Dallas-Fort Worth.`,
       challenge: `Colton Staley startte Bronco Plumbing in 2026 in Dallas-Fort Worth als eerstejaars eenmanszaak. Vanaf nul: geen website, geen online aanwezigheid, geen manier voor huiseigenaren in DFW die een loodgieter zochten om hem te vinden. In de installatiebranche krijgt wie als eerste op Google verschijnt met bewijs van vakwerk het telefoontje.`,
       solution: `We bouwden een conversiegerichte website rond Colton zelf: de eigenaar op elke klus, eerlijke offertes, echte Google-reviews live ingeladen. Elke sectie stuurt aan op een telefoontje of een offerteaanvraag, met een vaste mobiele belbalk voor huiseigenaren die midden in een noodgeval zoeken. Lokale SEO voor loodgieterszoekopdrachten in DFW zat er vanaf dag één in, en de contactpipeline loopt rechtstreeks zijn klussenworkflow in.`,
-      results: `In zijn eerste 5 maanden haalde Colton meer dan $50.000 bruto-omzet uit zijn loodgieterswerk en het online systeem samen. De site heeft een score van 5,0 sterren over 66 Google-reviews, staat gemiddeld op positie 5,2 in Google voor zijn zoektermen en behaalde 8.000+ zoekvertoningen in de eerste 3 maanden van meting. Van mei tot december haalde de site 18.600 vertoningen in Google Zoeken, en zijn Google-bedrijfsprofiel leverde tussen juli en december zo'n 100 telefoontjes op. De pagina over rioolreparatie laadt in 1,1 seconde op een telefoon en scoort 100 voor SEO in de PageSpeed-test van Google.`,
+      results: `In zijn eerste jaar haalde Colton meer dan $300.000 bruto-omzet uit zijn loodgieterswerk en het online systeem samen. De site heeft een score van 5,0 sterren over 66 Google-reviews, staat gemiddeld op positie 5,2 in Google voor zijn zoektermen en behaalde 8.000+ zoekvertoningen in de eerste 3 maanden van meting. Van mei tot december haalde de site 18.600 vertoningen in Google Zoeken, en zijn Google-bedrijfsprofiel leverde tussen juli en december zo'n 100 telefoontjes op. De pagina over rioolreparatie laadt in 1,1 seconde op een telefoon en scoort 100 voor SEO in de PageSpeed-test van Google.`,
       metrics: [
         {
-          value: '$50k',
-          label: 'Bruto-omzet in de eerste 5 maanden',
+          value: '$300k+',
+          label: 'Bruto-omzet in het eerste jaar',
         },
         {
           value: '5.0',
@@ -378,14 +378,14 @@ Daaronder staat een leadformulier. Vul gewoon al je gegevens in. Het komt rechts
     },
     'plumber-website-design': {
       metaTitle: `Websites voor loodgieters | Blok Blok Studio`,
-      metaDescription: `Websites voor loodgieters en installatiebedrijven die Google- en AI-zoekopdrachten omzetten in geboekte klussen. Onze loodgietersklant haalde in zijn eerste jaar $50k met zijn site.`,
+      metaDescription: `Websites voor loodgieters en installatiebedrijven die Google- en AI-zoekopdrachten omzetten in geboekte klussen. Onze loodgietersklant haalde in zijn eerste jaar meer dan $300k omzet.`,
       kicker: `Vakmensen en installatiebedrijven`,
       h1: `Websites voor loodgieters die zoekopdrachten omzetten in geboekte klussen`,
       intro: `Als een huiseigenaar een gesprongen leiding heeft, zoekt hij, belt hij het eerste betrouwbare resultaat en scrolt hij nooit meer terug. Wij bouwen websites voor loodgieters en installatiebedrijven die dat moment winnen: snel, klaar voor lokale SEO en gebouwd rond de belknop.`,
       stats: [
         {
-          value: '$50k',
-          label: 'Omzet van onze loodgietersklant in zijn eerste 5 maanden',
+          value: '$300k+',
+          label: 'Omzet van onze loodgietersklant in zijn eerste jaar',
         },
         {
           value: '5.0',
@@ -422,7 +422,7 @@ Daaronder staat een leadformulier. Vul gewoon al je gegevens in. Het komt rechts
       caseStudy: {
         heading: `Casestudy`,
         name: `Bronco Plumbing, Dallas-Fort Worth`,
-        result: `$50.000 bruto-omzet in de eerste 5 maanden van het bedrijf`,
+        result: `Meer dan $300.000 bruto-omzet in het eerste jaar van het bedrijf`,
         body: `Colton Staley startte Bronco Plumbing zonder website en zonder online aanwezigheid. We bouwden een conversiegerichte site rond hem: de eigenaar op elke klus, eerlijke offertes, live Google-reviews en een vaste belbalk voor zoekopdrachten midden in een noodgeval. De site staat gemiddeld op positie 5,2 voor zijn zoektermen.`,
         linkLabel: `Lees de volledige casestudy`,
       },
@@ -442,7 +442,7 @@ Daaronder staat een leadformulier. Vul gewoon al je gegevens in. Het komt rechts
         },
         {
           q: `Waarom niet gewoon een AI-websitebouwer gebruiken?`,
-          a: `AI-bouwers leveren in minuten een generieke site, maar ze kunnen niet wat loodgietersklussen boekt: lokale SEO per werkgebied, live Google-reviews, een mobiele lay-out met bellen voorop en leads gekoppeld aan je workflow. Onze loodgietersklant haalde in 5 maanden $50k met een site die voor zijn markt is gebouwd, niet uit een template.`,
+          a: `AI-bouwers leveren in minuten een generieke site, maar ze kunnen niet wat loodgietersklussen boekt: lokale SEO per werkgebied, live Google-reviews, een mobiele lay-out met bellen voorop en leads gekoppeld aan je workflow. Onze loodgietersklant haalde in zijn eerste jaar meer dan $300k omzet met een site die voor zijn markt is gebouwd, niet uit een template.`,
         },
         {
           q: `Kunnen jullie de site koppelen aan mijn bestaande tools?`,
