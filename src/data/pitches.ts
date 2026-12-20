@@ -273,7 +273,7 @@ export const PITCHES: Record<string, PitchData> = {
           {
             name: 'Bronco Plumbing, Dallas-Fort Worth',
             result: '$50k+ gross in the first 5 months',
-            body: 'Colton started his company five months before we built his site. Between his plumbing work and the system we built around it he has done over $50,000 gross, at 5.0 stars across 52 Google reviews.',
+            body: 'Colton started his company five months before we built his site. Between his plumbing work and the system we built around it he has done over $50,000 gross, at 5.0 stars across 66 Google reviews.',
             href: 'https://www.blokblokstudio.com/projects/bronco-plumbing',
             linkLabel: 'Read the case study',
           },
@@ -575,7 +575,7 @@ export const PITCHES: Record<string, PitchData> = {
           {
             name: 'Bronco Plumbing',
             result: '$50k gross revenue in the first five months',
-            body: 'A Dallas plumber five months into his own company, at 5.0 stars across 52 Google reviews.',
+            body: 'A Dallas plumber five months into his own company, at 5.0 stars across 66 Google reviews.',
             href: 'https://www.broncoplumbingdfw.com/',
             linkLabel: 'broncoplumbingdfw.com',
           },

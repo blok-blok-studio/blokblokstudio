@@ -389,7 +389,7 @@ Dưới đó nữa là một form liên hệ. Chỉ cần điền thông tin c�
         },
         {
           value: '5,0',
-          label: 'Điểm sao trên 52 đánh giá Google, kéo trực tiếp vào website',
+          label: 'Điểm sao trên 66 đánh giá Google, kéo trực tiếp vào website',
         },
         {
           value: '8.000+',

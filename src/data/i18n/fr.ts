@@ -389,7 +389,7 @@ Encore en dessous, il y a un formulaire de contact. Renseignez simplement vos in
         },
         {
           value: '5.0',
-          label: 'Étoiles sur 52 avis Google, affichés en direct sur le site',
+          label: 'Étoiles sur 66 avis Google, affichés en direct sur le site',
         },
         {
           value: '8,000+',

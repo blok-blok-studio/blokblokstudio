@@ -389,7 +389,7 @@ Darunter finden Sie ein Kontaktformular. Tragen Sie einfach Ihre Daten ein. Die 
         },
         {
           value: '5,0',
-          label: 'Sterne bei 52 Google-Bewertungen, live in die Website eingebunden',
+          label: 'Sterne bei 66 Google-Bewertungen, live in die Website eingebunden',
         },
         {
           value: '8.000+',

@@ -389,7 +389,7 @@ Más abajo tenemos un formulario de contacto. Rellena tus datos. Me llega direct
         },
         {
           value: '5,0',
-          label: 'Estrellas en 52 reseñas de Google, cargadas en vivo en la web',
+          label: 'Estrellas en 66 reseñas de Google, cargadas en vivo en la web',
         },
         {
           value: '8.000+',

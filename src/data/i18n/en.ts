@@ -389,7 +389,7 @@ Below that, we've got a lead form. Just put all your information in. It comes st
         },
         {
           value: '5.0',
-          label: 'Star rating across 52 Google reviews, pulled live into the site',
+          label: 'Star rating across 66 Google reviews, pulled live into the site',
         },
         {
           value: '8,000+',

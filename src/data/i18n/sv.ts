@@ -389,7 +389,7 @@ Under det har vi ett kontaktformulär. Fyll bara i dina uppgifter. Det kommer di
         },
         {
           value: '5,0',
-          label: 'Stjärnbetyg över 52 Google-recensioner, hämtade live in på sajten',
+          label: 'Stjärnbetyg över 66 Google-recensioner, hämtade live in på sajten',
         },
         {
           value: '8 000+',

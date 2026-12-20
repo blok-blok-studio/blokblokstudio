@@ -389,7 +389,7 @@ Abaixo disso, temos um formulário de contato. É só colocar as suas informaç�
         },
         {
           value: '5,0',
-          label: 'Nota em 52 avaliações no Google, exibidas ao vivo no site',
+          label: 'Nota em 66 avaliações no Google, exibidas ao vivo no site',
         },
         {
           value: '8.000+',

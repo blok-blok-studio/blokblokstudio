@@ -389,7 +389,7 @@ Onun altında bir iletişim formumuz var. Bilgilerinizi girin yeter. Doğrudan b
         },
         {
           value: '5,0',
-          label: '52 Google yorumunda yıldız puanı, siteye canlı çekiliyor',
+          label: '66 Google yorumunda yıldız puanı, siteye canlı çekiliyor',
         },
         {
           value: '8.000+',

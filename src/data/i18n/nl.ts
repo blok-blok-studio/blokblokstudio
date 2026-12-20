@@ -389,7 +389,7 @@ Daaronder staat een leadformulier. Vul gewoon al je gegevens in. Het komt rechts
         },
         {
           value: '5.0',
-          label: 'Sterren over 52 Google-reviews, live in de site geladen',
+          label: 'Sterren over 66 Google-reviews, live in de site geladen',
         },
         {
           value: '8,000+',

@@ -389,7 +389,7 @@ Più in basso c'è un modulo di contatto. Inserite tutte le vostre informazioni.
         },
         {
           value: '5,0',
-          label: 'Stelle su 52 recensioni Google, caricate in tempo reale sul sito',
+          label: 'Stelle su 66 recensioni Google, caricate in tempo reale sul sito',
         },
         {
           value: '8.000+',

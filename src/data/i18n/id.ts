@@ -389,7 +389,7 @@ Di bawahnya lagi, ada formulir prospek. Isi saja semua informasi Anda. Formulir 
         },
         {
           value: '5,0',
-          label: 'Rating bintang dari 52 ulasan Google, ditarik langsung ke situs',
+          label: 'Rating bintang dari 66 ulasan Google, ditarik langsung ke situs',
         },
         {
           value: '8.000+',

@@ -389,7 +389,7 @@ Pod spodem jest formularz kontaktowy. Po prostu wpisz swoje dane. Trafiają pros
         },
         {
           value: '5.0',
-          label: 'Ocena z 52 opinii Google, pobieranych na żywo na stronę',
+          label: 'Ocena z 66 opinii Google, pobieranych na żywo na stronę',
         },
         {
           value: '8,000+',
