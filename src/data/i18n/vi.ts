@@ -16,7 +16,7 @@ export const vi: LocaleBundle = {
       desc: 'Website tạo khách hàng tiềm năng và hệ thống tăng trưởng trực tuyến cho một công ty sửa ống nước tại Dallas-Fort Worth.',
       challenge: 'Colton Staley thành lập Bronco Plumbing tại Dallas-Fort Worth năm 2026, một công ty năm đầu do chính chủ vận hành. Bắt đầu từ con số không: không website, không hiện diện trực tuyến, không cách nào để chủ nhà ở DFW đang tìm thợ sửa ống nước có thể tìm thấy anh. Trong ngành nghề kỹ thuật, ai xuất hiện đầu tiên trên Google kèm bằng chứng về tay nghề sẽ nhận được cuộc gọi.',
       solution: 'Chúng tôi xây một website tập trung chuyển đổi xoay quanh chính Colton: chủ trực tiếp nhận mọi cuộc gọi, báo giá trung thực, đánh giá Google thật được kéo về theo thời gian thực. Mọi phần đều dẫn đến một cuộc gọi hoặc yêu cầu báo giá, với thanh gọi cố định trên di động cho những chủ nhà đang tìm kiếm giữa lúc khẩn cấp. SEO địa phương cho các truy vấn sửa ống nước tại DFW được tích hợp từ ngày đầu, và luồng liên hệ đổ thẳng vào quy trình nhận việc của anh.',
-      results: 'Trong 5 tháng đầu, Colton tạo ra hơn 50.000 USD doanh thu gộp từ công việc sửa ống nước và hệ thống trực tuyến. Website giữ điểm 5,0 sao trên 52 đánh giá Google, xếp hạng trung bình ở vị trí 5,2 trên Google cho các từ khóa của mình và đạt hơn 8.000 lượt hiển thị tìm kiếm trong 3 tháng theo dõi đầu tiên.',
+      results: 'Trong 5 tháng đầu, Colton tạo ra hơn 50.000 USD doanh thu gộp từ công việc sửa ống nước và hệ thống trực tuyến. Website giữ điểm 5,0 sao trên 66 đánh giá Google, xếp hạng trung bình ở vị trí 5,2 trên Google cho các từ khóa của mình và đạt hơn 8.000 lượt hiển thị tìm kiếm trong 3 tháng theo dõi đầu tiên. Từ tháng 5 đến tháng 12, trang web đạt 18.600 lượt hiển thị trên Google Tìm kiếm, và hồ sơ Google của anh mang về khoảng 100 cuộc gọi từ tháng 7 đến tháng 12. Trang sửa đường ống cống tải trong 1,1 giây trên điện thoại và đạt 100 điểm SEO trong bài kiểm tra PageSpeed của Google.',
       metrics: [
         {
           value: '50.000 USD',
@@ -24,7 +24,7 @@ export const vi: LocaleBundle = {
         },
         {
           value: '5,0',
-          label: 'Điểm Google trên 52 đánh giá',
+          label: 'Điểm Google trên 66 đánh giá',
         },
         {
           value: '5,2',

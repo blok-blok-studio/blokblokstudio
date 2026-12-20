@@ -16,7 +16,7 @@ export const de: LocaleBundle = {
       desc: 'Website zur Lead-Generierung und Online-Wachstumssystem für einen Sanitärbetrieb in Dallas-Fort Worth.',
       challenge: 'Colton Staley gründete Bronco Plumbing 2026 in Dallas-Fort Worth als inhabergeführten Betrieb im ersten Jahr. Start bei null: keine Website, keine Online-Präsenz, kein Weg für Hausbesitzer in DFW, ihn bei der Suche nach einem Klempner zu finden. Im Handwerk bekommt den Anruf, wer bei Google zuerst auftaucht und Qualität belegen kann.',
       solution: 'Wir haben eine Website rund um Colton selbst gebaut: Inhaber bei jedem Einsatz, ehrliche Kostenvoranschläge, echte Google-Bewertungen live eingebunden. Jeder Abschnitt führt zu einem Anruf oder einer Anfrage, mit einer fixierten mobilen Anrufleiste für Hausbesitzer mitten im Notfall. Lokales SEO für Sanitärsuchen in DFW war von Tag eins dabei, und die Kontaktpipeline speist direkt seinen Auftragsablauf.',
-      results: 'In den ersten fünf Monaten erzielte Colton über 50.000 $ Bruttoumsatz aus Sanitärarbeit und Online-System zusammen. Die Seite hält 5,0 Sterne bei 52 Google-Bewertungen, rangiert für ihre Suchbegriffe im Schnitt auf Position 5,2 und erreichte in den ersten drei Monaten der Messung über 8.000 Suchimpressionen.',
+      results: 'In den ersten fünf Monaten erzielte Colton über 50.000 $ Bruttoumsatz aus Sanitärarbeit und Online-System zusammen. Die Seite hält 5,0 Sterne bei 66 Google-Bewertungen, rangiert für ihre Suchbegriffe im Schnitt auf Position 5,2 und erreichte in den ersten drei Monaten der Messung über 8.000 Suchimpressionen. Von Mai bis Dezember erzielte die Seite 18.600 Suchimpressionen bei Google, und sein Google-Unternehmensprofil brachte von Juli bis Dezember rund 100 Anrufe. Die Seite für Abwasserleitungsreparaturen lädt auf dem Handy in 1,1 Sekunden und erreicht im PageSpeed-Test von Google 100 Punkte bei SEO.',
       metrics: [
         {
           value: '50.000 $',
@@ -24,7 +24,7 @@ export const de: LocaleBundle = {
         },
         {
           value: '5,0',
-          label: 'Google-Bewertung bei 52 Rezensionen',
+          label: 'Google-Bewertung bei 66 Rezensionen',
         },
         {
           value: '5,2',

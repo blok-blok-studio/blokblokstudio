@@ -16,7 +16,7 @@ export const id: LocaleBundle = {
       desc: 'Situs web penghasil prospek dan sistem pertumbuhan online untuk perusahaan jasa ledeng di Dallas-Fort Worth.',
       challenge: 'Colton Staley meluncurkan Bronco Plumbing di Dallas-Fort Worth pada 2026 sebagai perusahaan tahun pertama yang dijalankan sendiri oleh pemiliknya. Mulai dari nol: tanpa situs web, tanpa kehadiran online, tanpa cara bagi pemilik rumah di DFW yang mencari tukang ledeng untuk menemukannya. Di dunia jasa pertukangan, siapa yang muncul pertama di Google dengan bukti kerja berkualitas, dialah yang ditelepon.',
       solution: 'Kami membangun situs web berfokus konversi yang berpusat pada sosok Colton sendiri: pemilik yang turun langsung di setiap panggilan, estimasi yang jujur, dan ulasan Google asli yang ditarik secara langsung. Setiap bagian mengarah ke panggilan telepon atau permintaan estimasi, dengan bilah telepon melekat di mobile untuk pemilik rumah yang mencari di tengah keadaan darurat. SEO lokal untuk pencarian jasa ledeng DFW dibangun sejak hari pertama, dan pipeline kontak langsung masuk ke alur kerja pekerjaannya.',
-      results: 'Dalam 5 bulan pertamanya, Colton menghasilkan pendapatan kotor lebih dari $50.000 dari pekerjaan ledeng dan sistem online. Situs ini memegang rating 5,0 bintang dari 52 ulasan Google, berada di posisi rata-rata 5,2 di Google untuk kata kuncinya, dan meraih 8.000+ impresi pencarian dalam 3 bulan pertama pelacakan.',
+      results: 'Dalam 5 bulan pertamanya, Colton menghasilkan pendapatan kotor lebih dari $50.000 dari pekerjaan ledeng dan sistem online. Situs ini memegang rating 5,0 bintang dari 66 ulasan Google, berada di posisi rata-rata 5,2 di Google untuk kata kuncinya, dan meraih 8.000+ impresi pencarian dalam 3 bulan pertama pelacakan. Dari Mei hingga Desember, situs ini meraih 18.600 tayangan di penelusuran Google, dan profil Google-nya mendatangkan sekitar 100 panggilan antara Juli dan Desember. Halaman perbaikan saluran pembuangan termuat dalam 1,1 detik di ponsel dan mendapat skor SEO 100 dalam uji PageSpeed Google.',
       metrics: [
         {
           value: '$50k',
@@ -24,7 +24,7 @@ export const id: LocaleBundle = {
         },
         {
           value: '5,0',
-          label: 'Rating Google dari 52 ulasan',
+          label: 'Rating Google dari 66 ulasan',
         },
         {
           value: '5,2',

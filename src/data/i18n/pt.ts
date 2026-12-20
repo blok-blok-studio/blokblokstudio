@@ -16,7 +16,7 @@ export const pt: LocaleBundle = {
       desc: 'Site gerador de leads e sistema de crescimento online para uma empresa de encanamento em Dallas-Fort Worth.',
       challenge: 'Colton Staley abriu a Bronco Plumbing em Dallas-Fort Worth em 2026 como uma empresa de primeiro ano, operada pelo próprio dono. Começando do zero: sem site, sem presença online, sem nenhuma forma de os moradores de DFW que procuravam um encanador o encontrarem. Nos serviços residenciais, quem aparece primeiro no Google com prova de trabalho de qualidade é quem recebe a ligação.',
       solution: 'Construímos um site focado em conversão em torno do próprio Colton: o dono em cada atendimento, orçamentos honestos e avaliações reais do Google carregadas ao vivo. Cada seção leva a uma ligação ou a um pedido de orçamento, com uma barra de chamada fixa no celular para quem busca no meio de uma emergência. O SEO local para buscas de encanador em DFW foi incorporado desde o primeiro dia, e o pipeline de contato alimenta diretamente o fluxo de trabalho dele.',
-      results: 'Nos primeiros 5 meses, Colton gerou mais de $50.000 em receita bruta entre o trabalho de encanamento e o sistema online. O site mantém uma nota 5,0 em 52 avaliações no Google, aparece em uma posição média de 5,2 no Google para os seus termos de busca e acumulou mais de 8.000 impressões de busca nos primeiros 3 meses de acompanhamento.',
+      results: 'Nos primeiros 5 meses, Colton gerou mais de $50.000 em receita bruta entre o trabalho de encanamento e o sistema online. O site mantém uma nota 5,0 em 66 avaliações no Google, aparece em uma posição média de 5,2 no Google para os seus termos de busca e acumulou mais de 8.000 impressões de busca nos primeiros 3 meses de acompanhamento. De maio a dezembro, o site somou 18.600 impressões na pesquisa do Google, e o perfil dele no Google trouxe cerca de 100 ligações entre julho e dezembro. A página de reparo de esgoto carrega em 1,1 segundo no celular e tira 100 em SEO no teste PageSpeed do Google.',
       metrics: [
         {
           value: '$50 mil',
@@ -24,7 +24,7 @@ export const pt: LocaleBundle = {
         },
         {
           value: '5,0',
-          label: 'Nota no Google em 52 avaliações',
+          label: 'Nota no Google em 66 avaliações',
         },
         {
           value: '5,2',

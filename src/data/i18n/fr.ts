@@ -16,7 +16,7 @@ export const fr: LocaleBundle = {
       desc: 'Site générateur de leads et système de croissance en ligne pour une entreprise de plomberie de Dallas-Fort Worth.',
       challenge: 'Colton Staley a lancé Bronco Plumbing à Dallas-Fort Worth en 2026, en première année d\'activité et en tant qu\'artisan indépendant. Il partait de zéro : pas de site, aucune présence en ligne, aucun moyen pour les propriétaires de la région DFW à la recherche d\'un plombier de le trouver. Dans les métiers du bâtiment, celui qui apparaît en premier sur Google avec des preuves d\'un travail de qualité décroche l\'appel.',
       solution: 'Nous avons construit un site orienté conversion autour de Colton lui-même : le patron sur chaque intervention, des devis honnêtes, de vrais avis Google affichés en direct. Chaque section mène vers un appel ou une demande de devis, avec une barre d\'appel fixe sur mobile pour les propriétaires qui cherchent en pleine urgence. Le SEO local pour les recherches de plomberie à DFW a été intégré dès le premier jour, et le pipeline de contact alimente directement son flux de chantiers.',
-      results: 'En 5 mois, Colton a généré plus de 50 000 $ de chiffre d\'affaires brut entre ses interventions de plomberie et le système en ligne. Le site affiche une note de 5,0 étoiles sur 52 avis Google, se classe en position moyenne 5,2 sur Google pour ses mots-clés et a enregistré plus de 8 000 impressions de recherche au cours de ses 3 premiers mois de suivi.',
+      results: 'En 5 mois, Colton a généré plus de 50 000 $ de chiffre d\'affaires brut entre ses interventions de plomberie et le système en ligne. Le site affiche une note de 5,0 étoiles sur 66 avis Google, se classe en position moyenne 5,2 sur Google pour ses mots-clés et a enregistré plus de 8 000 impressions de recherche au cours de ses 3 premiers mois de suivi. De mai à décembre, le site a obtenu 18 600 impressions dans la recherche Google, et sa fiche Google a généré environ 100 appels entre juillet et décembre. La page de réparation des canalisations d\'égout se charge en 1,1 seconde sur mobile et obtient 100 en SEO au test PageSpeed de Google.',
       metrics: [
         {
           value: '$50k',
@@ -24,7 +24,7 @@ export const fr: LocaleBundle = {
         },
         {
           value: '5.0',
-          label: 'Note Google sur 52 avis',
+          label: 'Note Google sur 66 avis',
         },
         {
           value: '5.2',

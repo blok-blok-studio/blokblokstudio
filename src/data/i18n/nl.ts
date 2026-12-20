@@ -16,7 +16,7 @@ export const nl: LocaleBundle = {
       desc: `Leadgenererende website en online groeisysteem voor een loodgietersbedrijf in Dallas-Fort Worth.`,
       challenge: `Colton Staley startte Bronco Plumbing in 2026 in Dallas-Fort Worth als eerstejaars eenmanszaak. Vanaf nul: geen website, geen online aanwezigheid, geen manier voor huiseigenaren in DFW die een loodgieter zochten om hem te vinden. In de installatiebranche krijgt wie als eerste op Google verschijnt met bewijs van vakwerk het telefoontje.`,
       solution: `We bouwden een conversiegerichte website rond Colton zelf: de eigenaar op elke klus, eerlijke offertes, echte Google-reviews live ingeladen. Elke sectie stuurt aan op een telefoontje of een offerteaanvraag, met een vaste mobiele belbalk voor huiseigenaren die midden in een noodgeval zoeken. Lokale SEO voor loodgieterszoekopdrachten in DFW zat er vanaf dag één in, en de contactpipeline loopt rechtstreeks zijn klussenworkflow in.`,
-      results: `In zijn eerste 5 maanden haalde Colton meer dan $50.000 bruto-omzet uit zijn loodgieterswerk en het online systeem samen. De site heeft een score van 5,0 sterren over 52 Google-reviews, staat gemiddeld op positie 5,2 in Google voor zijn zoektermen en behaalde 8.000+ zoekvertoningen in de eerste 3 maanden van meting.`,
+      results: `In zijn eerste 5 maanden haalde Colton meer dan $50.000 bruto-omzet uit zijn loodgieterswerk en het online systeem samen. De site heeft een score van 5,0 sterren over 66 Google-reviews, staat gemiddeld op positie 5,2 in Google voor zijn zoektermen en behaalde 8.000+ zoekvertoningen in de eerste 3 maanden van meting. Van mei tot december haalde de site 18.600 vertoningen in Google Zoeken, en zijn Google-bedrijfsprofiel leverde tussen juli en december zo'n 100 telefoontjes op. De pagina over rioolreparatie laadt in 1,1 seconde op een telefoon en scoort 100 voor SEO in de PageSpeed-test van Google.`,
       metrics: [
         {
           value: '$50k',
@@ -24,7 +24,7 @@ export const nl: LocaleBundle = {
         },
         {
           value: '5.0',
-          label: 'Google-score over 52 reviews',
+          label: 'Google-score over 66 reviews',
         },
         {
           value: '5.2',

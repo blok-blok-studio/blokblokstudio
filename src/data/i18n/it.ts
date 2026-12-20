@@ -16,7 +16,7 @@ export const it: LocaleBundle = {
       desc: 'Sito per la generazione di lead e sistema di crescita online per un\'impresa idraulica di Dallas-Fort Worth.',
       challenge: 'Colton Staley ha avviato Bronco Plumbing a Dallas-Fort Worth nel 2026 come impresa al primo anno, gestita direttamente dal titolare. Partenza da zero: nessun sito, nessuna presenza online, nessun modo per i proprietari di casa della zona DFW in cerca di un idraulico di trovarlo. Nei mestieri artigianali, chi compare per primo su Google con la prova di un lavoro di qualità riceve la chiamata.',
       solution: 'Abbiamo costruito un sito orientato alla conversione attorno a Colton stesso: il titolare a ogni intervento, preventivi onesti, vere recensioni Google caricate in tempo reale. Ogni sezione spinge verso una chiamata o una richiesta di preventivo, con una barra di chiamata fissa su mobile per chi cerca nel pieno di un\'emergenza. La SEO locale per le ricerche di idraulici nella zona DFW è stata integrata dal primo giorno e il flusso dei contatti arriva direttamente nel suo sistema di gestione dei lavori.',
-      results: 'Nei primi 5 mesi Colton ha generato oltre 50.000 $ di fatturato lordo tra il lavoro idraulico e il sistema online. Il sito mantiene una valutazione di 5,0 stelle su 52 recensioni Google, si posiziona in media in posizione 5,2 su Google per i suoi termini di ricerca e ha ottenuto oltre 8.000 impression di ricerca nei primi 3 mesi di tracciamento.',
+      results: 'Nei primi 5 mesi Colton ha generato oltre 50.000 $ di fatturato lordo tra il lavoro idraulico e il sistema online. Il sito mantiene una valutazione di 5,0 stelle su 66 recensioni Google, si posiziona in media in posizione 5,2 su Google per i suoi termini di ricerca e ha ottenuto oltre 8.000 impression di ricerca nei primi 3 mesi di tracciamento. Da maggio a dicembre il sito ha ottenuto 18.600 impressioni nella ricerca Google, e il suo profilo Google ha portato circa 100 chiamate tra luglio e dicembre. La pagina sulla riparazione delle fognature si carica in 1,1 secondi su smartphone e ottiene 100 in SEO nel test PageSpeed di Google.',
       metrics: [
         {
           value: '50.000 $',
@@ -24,7 +24,7 @@ export const it: LocaleBundle = {
         },
         {
           value: '5,0',
-          label: 'Valutazione Google su 52 recensioni',
+          label: 'Valutazione Google su 66 recensioni',
         },
         {
           value: '5,2',

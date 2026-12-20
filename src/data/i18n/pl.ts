@@ -16,7 +16,7 @@ export const pl: LocaleBundle = {
       desc: 'Generująca leady strona i system rozwoju online dla firmy hydraulicznej z Dallas-Fort Worth.',
       challenge: 'Colton Staley uruchomił Bronco Plumbing w Dallas-Fort Worth w 2026 roku jako jednoosobową firmę w pierwszym roku działalności. Start od zera: bez strony, bez obecności w sieci, bez szansy, żeby właściciele domów z DFW szukający hydraulika go znaleźli. W branżach usługowych telefon dostaje ten, kto pierwszy pojawi się w Google z dowodami dobrej roboty.',
       solution: 'Zbudowaliśmy nastawioną na konwersję stronę wokół samego Coltona: właściciel na każdym zleceniu, uczciwe wyceny, prawdziwe opinie Google pobierane na żywo. Każda sekcja prowadzi do telefonu lub prośby o wycenę, a przyklejony pasek z numerem na telefonie służy osobom szukającym pomocy w środku awarii. Lokalne SEO dla fraz hydraulicznych w DFW wbudowaliśmy od pierwszego dnia, a zgłoszenia z formularza trafiają prosto do jego systemu zleceń.',
-      results: 'W pierwsze 5 miesięcy Colton wygenerował ponad 50 000 $ przychodu brutto z prac hydraulicznych i systemu online. Strona ma ocenę 5,0 z 52 opinii Google, zajmuje średnio pozycję 5,2 w Google dla swoich fraz i zebrała ponad 8000 wyświetleń w wyszukiwarce w pierwsze 3 miesiące pomiaru.',
+      results: 'W pierwsze 5 miesięcy Colton wygenerował ponad 50 000 $ przychodu brutto z prac hydraulicznych i systemu online. Strona ma ocenę 5,0 z 66 opinii Google, zajmuje średnio pozycję 5,2 w Google dla swoich fraz i zebrała ponad 8000 wyświetleń w wyszukiwarce w pierwsze 3 miesiące pomiaru. Od maja do grudnia strona zebrała 18 600 wyświetleń w wyszukiwarce Google, a jego profil firmy w Google przyniósł około 100 telefonów między lipcem a grudniem. Strona o naprawie kanalizacji ładuje się na telefonie w 1,1 sekundy i ma 100 punktów za SEO w teście PageSpeed Google.',
       metrics: [
         {
           value: '$50k',
@@ -24,7 +24,7 @@ export const pl: LocaleBundle = {
         },
         {
           value: '5.0',
-          label: 'Ocena Google z 52 opinii',
+          label: 'Ocena Google z 66 opinii',
         },
         {
           value: '5.2',

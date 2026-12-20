@@ -16,7 +16,7 @@ export const tr: LocaleBundle = {
       desc: 'Dallas-Fort Worth\'taki bir tesisat şirketi için potansiyel müşteri üreten web sitesi ve çevrimiçi büyüme sistemi.',
       challenge: 'Colton Staley, Bronco Plumbing\'i 2026\'da Dallas-Fort Worth\'ta ilk yılındaki, sahibi tarafından işletilen bir şirket olarak kurdu. Sıfırdan başlıyordu: web sitesi yok, çevrimiçi varlık yok, tesisatçı arayan DFW ev sahiplerinin onu bulmasının bir yolu yok. Bu sektörde, kaliteli iş kanıtıyla Google\'da ilk sırada çıkan kim ise aramayı o alır.',
       solution: 'Colton\'ın kendisi etrafında dönüşüm odaklı bir web sitesi inşa ettik: her aramada sahibi karşınızda, dürüst fiyat teklifleri, canlı çekilen gerçek Google yorumları. Her bölüm bir aramaya veya keşif talebine yönlendiriyor; acil durumun ortasında arama yapan ev sahipleri için sabit bir mobil arama çubuğu var. DFW tesisat aramaları için yerel SEO ilk günden yapının içine işlendi ve iletişim hattı doğrudan iş akışına akıyor.',
-      results: 'Colton ilk 5 ayında tesisat işi ve çevrimiçi sistem arasında 50.000 doların üzerinde brüt gelir elde etti. Site 52 Google yorumunda 5,0 yıldız puana sahip, arama terimlerinde Google\'da ortalama 5,2. sırada yer alıyor ve takibin ilk 3 ayında 8.000\'den fazla arama gösterimi kazandı.',
+      results: 'Colton ilk 5 ayında tesisat işi ve çevrimiçi sistem arasında 50.000 doların üzerinde brüt gelir elde etti. Site 66 Google yorumunda 5,0 yıldız puana sahip, arama terimlerinde Google\'da ortalama 5,2. sırada yer alıyor ve takibin ilk 3 ayında 8.000\'den fazla arama gösterimi kazandı. Site mayıs ile aralık arasında Google aramada 18.600 gösterim aldı, Google işletme profili de temmuz ile aralık arasında yaklaşık 100 arama getirdi. Kanalizasyon onarımı sayfası telefonda 1,1 saniyede açılıyor ve Google PageSpeed testinde SEO\'dan 100 puan alıyor.',
       metrics: [
         {
           value: '50.000 $',
@@ -24,7 +24,7 @@ export const tr: LocaleBundle = {
         },
         {
           value: '5,0',
-          label: '52 yorumda Google puanı',
+          label: '66 yorumda Google puanı',
         },
         {
           value: '5,2',

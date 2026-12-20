@@ -16,7 +16,7 @@ export const sv: LocaleBundle = {
       desc: 'Leadgenererande webbplats och digitalt tillväxtsystem för ett VVS-företag i Dallas-Fort Worth.',
       challenge: 'Colton Staley startade Bronco Plumbing i Dallas-Fort Worth 2026 som ett ägardrivet företag på sitt första år. Starten var från noll: ingen webbplats, ingen närvaro online, inget sätt för husägare i DFW som sökte efter en rörmokare att hitta honom. I hantverksbranschen är det den som dyker upp först på Google med bevis på kvalitetsarbete som får samtalet.',
       solution: 'Vi byggde en konverteringsfokuserad webbplats kring Colton själv: ägaren på varje jobb, ärliga prisuppskattningar, riktiga Google-recensioner som hämtas in live. Varje sektion driver mot ett samtal eller en offertförfrågan, med en fast samtalsknapp i mobilen för husägare som söker mitt i ett akutläge. Lokal SEO för VVS-sökningar i DFW byggdes in från dag ett, och kontaktflödet går rakt in i hans jobbhantering.',
-      results: 'Under sina första 5 månader omsatte Colton över 50 000 $ brutto mellan VVS-arbetet och det digitala systemet. Sajten har ett betyg på 5,0 stjärnor över 52 Google-recensioner, rankar på en genomsnittlig position på 5,2 på Google för sina sökord och fick 8 000+ sökvisningar under de första 3 månaderna av mätning.',
+      results: 'Under sina första 5 månader omsatte Colton över 50 000 $ brutto mellan VVS-arbetet och det digitala systemet. Sajten har ett betyg på 5,0 stjärnor över 66 Google-recensioner, rankar på en genomsnittlig position på 5,2 på Google för sina sökord och fick 8 000+ sökvisningar under de första 3 månaderna av mätning. Från maj till december fick sajten 18 600 visningar i Googles sökresultat, och hans Google-företagsprofil gav runt 100 samtal mellan juli och december. Sidan om avloppsreparationer laddar på 1,1 sekunder i mobilen och får 100 för SEO i Googles PageSpeed-test.',
       metrics: [
         {
           value: '50 000 $',
@@ -24,7 +24,7 @@ export const sv: LocaleBundle = {
         },
         {
           value: '5,0',
-          label: 'Google-betyg över 52 recensioner',
+          label: 'Google-betyg över 66 recensioner',
         },
         {
           value: '5,2',
