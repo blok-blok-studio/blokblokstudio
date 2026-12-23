@@ -41,7 +41,7 @@ const CASES: CaseEntry[] = [
   },
   {
     key: 'ripz', name: 'Exotic Ripz',
-    href: '/projects/exotic-ripz', label: null,
+    href: '/work/exotic-ripz', label: null,
     image: '/images/projects/exoticripz-card.webp',
   },
 ];

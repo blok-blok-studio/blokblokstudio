@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // positioned as web-design-only.
   const mainRoutes = [
     '',
-    '/projects',
+    '/work',
     '/about',
     '/services',
     '/faq',
@@ -78,12 +78,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     // Individual project pages
     ...projectSlugs.map((slug) => ({
-      url: `${baseUrl}/projects/${slug}`,
+      url: `${baseUrl}/work/${slug}`,
       lastModified: SITE_UPDATED,
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      ...(videosByPath.has(`/projects/${slug}`)
-        ? { videos: videosByPath.get(`/projects/${slug}`) }
+      ...(videosByPath.has(`/work/${slug}`)
+        ? { videos: videosByPath.get(`/work/${slug}`) }
         : {}),
     })),
     // Blog posts (HTML). Markdown twins are deliberately NOT listed:

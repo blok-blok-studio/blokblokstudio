@@ -141,7 +141,7 @@ export function Navbar() {
    * -------------------------------------------------------------------------- */
   const links = [
     { href: '/', label: t('home') },
-    { href: '/projects', label: t('projects') },
+    { href: '/work', label: t('projects') },
     { href: '/about', label: t('about') },
     { href: '/services', label: t('services') },
     { href: '/blog', label: t('blog') },

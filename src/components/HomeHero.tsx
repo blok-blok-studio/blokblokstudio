@@ -95,7 +95,7 @@ export function HomeHero() {
         {/* ── CTA BUTTONS ──
             Two buttons side by side (stacked on mobile).
             Button 1: White filled → links to /contact
-            Button 2: Outlined → links to /projects */}
+            Button 2: Outlined → links to /work */}
         <div
           className="hero-enter flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4"
           style={{ animationDelay: '0.8s' }}
@@ -127,7 +127,7 @@ export function HomeHero() {
           {/* Secondary CTA, "View All Projects" button (outlined) */}
           <MagneticButton as="div">
             <Link
-              href="/projects"
+              href="/work"
               className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-full border border-white/20 text-white hover:bg-white/5 transition-colors text-sm sm:text-base"
             >
               {t('projects_cta')}

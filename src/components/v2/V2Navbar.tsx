@@ -41,7 +41,7 @@ export function V2Navbar() {
   }, [open]);
 
   const links = [
-    { href: '/projects', label: t('v2_work') },
+    { href: '/work', label: t('v2_work') },
     { href: '/about', label: t('about') },
     { href: '/team', label: t('team') },
     { href: '/blog', label: t('v2_ideas') },

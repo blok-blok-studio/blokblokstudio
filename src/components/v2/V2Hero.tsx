@@ -101,7 +101,7 @@ export async function V2Hero() {
             <span aria-hidden="true">→</span>
           </Link>
           <Link
-            href="/projects"
+            href="/work"
             data-bb-event="See our work (hero)"
             className="inline-flex items-center rounded-full border border-white/60 px-7 py-3.5 text-sm text-white transition-colors hover:border-white hover:bg-white/10"
           >

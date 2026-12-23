@@ -4,9 +4,9 @@
  * ============================================================================
  *
  * This file contains all project data used by both:
- *   - /projects page (ProjectsContent.tsx) — filterable grid
- *   - /projects/[slug] page (ProjectDetail.tsx) — individual case study
- *   - /projects/[slug]/page.tsx — static params generation (server-side)
+ *   - /work page (ProjectsContent.tsx) — filterable grid
+ *   - /work/[slug] page (ProjectDetail.tsx) — individual case study
+ *   - /work/[slug]/page.tsx — static params generation (server-side)
  *   - Homepage work grid (V2Work.tsx), in this order
  *   - Funnel page project showcase (FunnelContent.tsx)
  *

@@ -15,7 +15,7 @@ export async function V2Footer() {
   const tp = await getTranslations('places');
 
   const pages = [
-    { href: '/projects', label: nav('projects') },
+    { href: '/work', label: nav('projects') },
     { href: '/about', label: nav('about') },
     { href: '/services', label: nav('services') },
     { href: '/pricing', label: nav('pricing') },

@@ -21,7 +21,7 @@ export async function V2Work() {
       <div className="mx-auto max-w-[1600px]">
         <div className="mb-10 flex items-center justify-between border-b border-white/10 pb-4 t-eyebrow text-gray-500">
           <h2>{t('v2_work_label')}</h2>
-          <Link href="/projects" className="text-gray-400 transition-colors hover:text-white">
+          <Link href="/work" className="text-gray-400 transition-colors hover:text-white">
             {t('v2_work_link')}
           </Link>
         </div>
@@ -33,7 +33,7 @@ export async function V2Work() {
             const wide = i === 0;
             return (
               <li key={slug} className={wide ? 'md:col-span-2' : ''}>
-                <Link href={`/projects/${slug}`} className="group block">
+                <Link href={`/work/${slug}`} className="group block">
                   <div className={`relative overflow-hidden rounded-2xl bg-gray-950 ${wide ? 'aspect-[16/9]' : 'aspect-[4/3]'}`}>
                     {img ? (
                       <Image

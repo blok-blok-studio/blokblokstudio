@@ -53,7 +53,7 @@ export async function GET() {
 
   push('# Work: case studies');
   for (const [slug, p] of Object.entries(projectsData)) {
-    push(`## ${p.title} (${p.category}, ${p.year})`, `${site}/projects/${slug}`, p.desc, `**Challenge.** ${p.challenge}`, `**Solution.** ${p.solution}`, `**Results.** ${p.results}`, ...(p.metrics ?? []).map((m) => `- ${m.value} ${m.label}`), ...(p.sources ?? []).map((src) => `- Source: ${src}`));
+    push(`## ${p.title} (${p.category}, ${p.year})`, `${site}/work/${slug}`, p.desc, `**Challenge.** ${p.challenge}`, `**Solution.** ${p.solution}`, `**Results.** ${p.results}`, ...(p.metrics ?? []).map((m) => `- ${m.value} ${m.label}`), ...(p.sources ?? []).map((src) => `- Source: ${src}`));
   }
 
   push('# Articles');

@@ -29,7 +29,7 @@ export function V2ProjectsContent({ projects }: { projects: (ProjectData & { slu
     const m = p.metrics?.[0];
     return (
       <li key={slug}>
-        <Link href={`/projects/${slug}`} className="group block">
+        <Link href={`/work/${slug}`} className="group block">
           <div className={`relative overflow-hidden rounded-2xl bg-gray-950 ${wide ? 'aspect-[16/9]' : 'aspect-[4/3]'}`}>
             {img ? (
               <Image

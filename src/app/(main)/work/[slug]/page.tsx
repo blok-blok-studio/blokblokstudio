@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * /projects/[slug] — Individual Project Case Study Page
+ * /work/[slug] — Individual Project Case Study Page
  * ============================================================================
  *
  * PURPOSE:
@@ -63,7 +63,7 @@ export async function generateMetadata({
   return pageMeta({
     title: t('case_study_title', { title: project.title }),
     description: project.desc,
-    path: `/projects/${slug}`,
+    path: `/work/${slug}`,
     image: project.heroImage ?? undefined,
     keywords: [project.title, t('case_study_title', { title: project.title }), `${project.title} website`, `${category.toLowerCase()} case study`, t('meta_title'), 'Blok Blok Studio'],
   });
@@ -90,8 +90,8 @@ export default async function ProjectPage({
     <div className="page-transition">
       <BreadcrumbSchema items={[
         { name: nav('home'), url: '/' },
-        { name: nav('v2_work'), url: '/projects' },
-        { name: p.title, url: `/projects/${slug}` },
+        { name: nav('v2_work'), url: '/work' },
+        { name: p.title, url: `/work/${slug}` },
       ]} />
       <CaseStudySchema name={p.title} description={p.desc} slug={slug} image={p.heroImage} year={p.year} category={p.category} clientUrl={p.url} results={p.results} />
       {video && <VideoSchema videos={[localizeVideo(video.id as SiteVideoKey, locale)]} />}

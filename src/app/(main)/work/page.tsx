@@ -7,7 +7,7 @@ import { pageMeta } from '@/lib/page-meta';
 import { PROJECT_IMAGES } from '@/data/project-cards';
 
 /**
- * /projects is the "Work" page in the navigation: every public case study.
+ * /work is the "Work" page in the navigation: every public case study.
  * Title, description and keywords come from the projects.meta_* messages.
  */
 export async function generateMetadata(): Promise<Metadata> {
@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMeta({
     title: t('meta_title'),
     description: t('meta_description'),
-    path: '/projects',
+    path: '/work',
     keywords: t('meta_keywords').split(',').map((k) => k.trim()).filter(Boolean),
   });
 }
@@ -28,12 +28,12 @@ export default async function ProjectsPage() {
     <div className="page-transition">
       <BreadcrumbSchema items={[
         { name: nav('home'), url: '/' },
-        { name: nav('v2_work'), url: '/projects' },
+        { name: nav('v2_work'), url: '/work' },
       ]} />
       <WorkCollectionSchema
         name={t('meta_title')}
         description={t('meta_description')}
-        items={projects.map((p) => ({ name: p.title, url: `/projects/${p.slug}`, description: p.desc, image: PROJECT_IMAGES[p.slug] ?? p.heroImage }))}
+        items={projects.map((p) => ({ name: p.title, url: `/work/${p.slug}`, description: p.desc, image: PROJECT_IMAGES[p.slug] ?? p.heroImage }))}
       />
       <V2ProjectsContent projects={projects} />
     </div>

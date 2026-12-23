@@ -78,7 +78,7 @@ export function Footer() {
    * -------------------------------------------------------------------------- */
   const links = [
     { href: '/', label: nav('home') },
-    { href: '/projects', label: nav('projects') },
+    { href: '/work', label: nav('projects') },
     { href: '/about', label: nav('about') },
     { href: '/services', label: nav('services') },
     { href: '/blog', label: nav('blog') },

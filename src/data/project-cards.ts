@@ -1,6 +1,6 @@
 /**
  * project-cards.ts — card artwork and result-line keys for the case studies,
- * shared by the homepage work grid (V2Work) and /projects (V2ProjectsContent).
+ * shared by the homepage work grid (V2Work) and /work (V2ProjectsContent).
  * The result lines live under home.v2_result_<slug with underscores>.
  */
 export const PROJECT_IMAGES: Record<string, string> = {

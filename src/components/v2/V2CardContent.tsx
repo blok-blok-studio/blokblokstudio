@@ -39,7 +39,7 @@ export async function V2CardContent() {
                 {t('save_contact')} <span aria-hidden="true">↓</span>
               </a>
               <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className={secondary}>{t('book')}</a>
-              <Link href="/projects" className={secondary}>{t('see_work')}</Link>
+              <Link href="/work" className={secondary}>{t('see_work')}</Link>
               <Link href="/start" className={secondary}>{t('start')}</Link>
             </div>
             <p className="mt-10 t-eyebrow text-gray-500">{t('where_label')}</p>

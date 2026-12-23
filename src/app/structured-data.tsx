@@ -301,8 +301,8 @@ export function WorkCollectionSchema({ name, description, items }: { name: strin
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    '@id': `${site}/projects#work`,
-    url: `${site}/projects`,
+    '@id': `${site}/work#work`,
+    url: `${site}/work`,
     name,
     description,
     about: { '@id': `${site}/#organization` },
@@ -328,8 +328,8 @@ export function CaseStudySchema({ name, description, slug, image, year, category
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'CreativeWork',
-    '@id': `${site}/projects/${slug}#case-study`,
-    url: `${site}/projects/${slug}`,
+    '@id': `${site}/work/${slug}#case-study`,
+    url: `${site}/work/${slug}`,
     name: `${name} case study`,
     headline: name,
     description,
@@ -340,7 +340,7 @@ export function CaseStudySchema({ name, description, slug, image, year, category
     publisher: { '@id': `${site}/#organization` },
     ...(clientUrl ? { about: { '@type': 'WebSite', name, url: clientUrl } } : {}),
     ...(results ? { abstract: results } : {}),
-    isPartOf: { '@id': `${site}/projects#work` },
+    isPartOf: { '@id': `${site}/work#work` },
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
 }
