@@ -39,7 +39,7 @@ export async function V2ProjectDetail({ slug }: { slug: string }) {
       {/* Header */}
       <section className="px-5 pt-32 pb-14 sm:px-8 sm:pt-40 sm:pb-16 lg:px-12">
         <div className="mx-auto max-w-[1600px]">
-          <Link href="/work" className="inline-flex items-center gap-2 text-sm text-gray-500 transition-colors hover:text-white">
+          <Link href="/projects" className="inline-flex items-center gap-2 text-sm text-gray-500 transition-colors hover:text-white">
             <span aria-hidden="true">←</span> {t('proj_back')}
           </Link>
           <p className={`mt-10 ${LABEL}`}>
@@ -212,7 +212,7 @@ export async function V2ProjectDetail({ slug }: { slug: string }) {
       {next && project.nextSlug && (
         <section className="px-5 pb-32 sm:px-8 lg:px-12 lg:pb-44">
           <Link
-            href={`/work/${project.nextSlug}`}
+            href={`/projects/${project.nextSlug}`}
             className="group mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-6 rounded-3xl border border-white/10 p-8 transition-colors hover:bg-white/[0.03] sm:p-12"
           >
             <span>

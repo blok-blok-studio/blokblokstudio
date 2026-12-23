@@ -50,7 +50,7 @@ export const SITE_VIDEOS = {
     duration: 'PT46S',
     seconds: 46,
     uploadDate: '2026-08-22',
-    page: '/work/coach-kofi',
+    page: '/projects/coach-kofi',
   },
   luki: {
     id: 'luki',
@@ -63,7 +63,7 @@ export const SITE_VIDEOS = {
     duration: 'PT2M15S',
     seconds: 135,
     uploadDate: '2026-08-22',
-    page: '/work/coach-luki',
+    page: '/projects/coach-luki',
   },
   founder: {
     id: 'founder',
@@ -111,5 +111,5 @@ export const INDEXED_VIDEOS: SiteVideo[] = [
  * each claiming the same recording.
  */
 export function videoForProject(slug: string): SiteVideo | undefined {
-  return INDEXED_VIDEOS.find((v) => v.page === `/work/${slug}`);
+  return INDEXED_VIDEOS.find((v) => v.page === `/projects/${slug}`);
 }

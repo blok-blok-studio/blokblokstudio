@@ -10,13 +10,13 @@ import { getAllBlogSlugs } from '@/data/blog';
 // crawlers saw a soft 404 (verified live 2026-11-02).
 const PROJECT_SLUGS = new Set(getAllProjectSlugs());
 const BLOG_SLUGS = new Set(getAllBlogSlugs());
-const SLUG_ROUTE = /^\/(work|blog)\/([^/]+)\/?$/;
+const SLUG_ROUTE = /^\/(projects|blog)\/([^/]+)\/?$/;
 
 function isUnknownSlug(pathname: string): boolean {
   const m = SLUG_ROUTE.exec(pathname);
   if (!m) return false;
   const slug = decodeURIComponent(m[2]);
-  return m[1] === 'work' ? !PROJECT_SLUGS.has(slug) : !BLOG_SLUGS.has(slug);
+  return m[1] === 'projects' ? !PROJECT_SLUGS.has(slug) : !BLOG_SLUGS.has(slug);
 }
 
 /**

@@ -120,15 +120,15 @@ const nextConfig: NextConfig = {
       { source: '/de-de', destination: '/', permanent: true },
 
       // Old portfolio slugs with a known new home
-      { source: '/portfolio-details/the-new-school-website-design', destination: '/work/military-newschool', permanent: true },
-      { source: '/portfolio-details/exotic-ripz', destination: '/work/exotic-ripz', permanent: true },
-      { source: '/portfolio-details/public-affair', destination: '/work/public-affair', permanent: true },
-      { source: '/portfolio-details/:slug*', destination: '/work', permanent: true },
-      { source: '/our-projects', destination: '/work', permanent: true },
-      { source: '/projects/nanny-and-nest', destination: '/work', permanent: true },
-      // The Work section moved from /projects to /work (Dec 2026): keep old links and rankings.
-      { source: '/projects', destination: '/work', permanent: true },
-      { source: '/projects/:slug', destination: '/work/:slug', permanent: true },
+      { source: '/portfolio-details/the-new-school-website-design', destination: '/projects/military-newschool', permanent: true },
+      { source: '/portfolio-details/exotic-ripz', destination: '/projects/exotic-ripz', permanent: true },
+      { source: '/portfolio-details/public-affair', destination: '/projects/public-affair', permanent: true },
+      { source: '/portfolio-details/:slug*', destination: '/projects', permanent: true },
+      { source: '/our-projects', destination: '/projects', permanent: true },
+      { source: '/projects/nanny-and-nest', destination: '/projects', permanent: true },
+      // The section was briefly at /work on Dec 22 2026; send those links back to /projects.
+      { source: '/work', destination: '/projects', permanent: true },
+      { source: '/work/:slug', destination: '/projects/:slug', permanent: true },
 
       // Old blog structure
       { source: '/blog-details/:slug*', destination: '/blog', permanent: true },

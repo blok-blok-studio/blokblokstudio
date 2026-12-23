@@ -3,7 +3,7 @@
  *
  * Every locale file is imported here, so this module is server-only: a
  * client component that needs localized copy gets it as props from its
- * server parent (see /work and /blog pages). Any field a locale file is
+ * server parent (see /projects and /blog pages). Any field a locale file is
  * missing falls back to English, so a partial translation never 404s.
  */
 import 'server-only';
