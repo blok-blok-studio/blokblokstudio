@@ -67,7 +67,7 @@ export interface ProjectData {
   testimonialName?: string;
 }
 
-export const projectsData: Record<string, ProjectData> = {
+const allProjects: Record<string, ProjectData> = {
   'coach-luki': {
     title: 'Coach Luki',
     category: 'Web Design',
@@ -287,6 +287,33 @@ export const projectsData: Record<string, ProjectData> = {
     livePreview: false,
   },
 };
+
+/**
+ * Case studies kept in the code but off the public site. The social and ads
+ * studies stay hidden until KSK accepts the studio's information (Dec 2026):
+ * the public offer is websites and e-commerce only. Set to false to publish.
+ */
+const HIDE_SOCIAL_AND_ADS = true;
+const HIDDEN_SLUGS = new Set<string>(
+  HIDE_SOCIAL_AND_ADS ? ['sales-motivation', 'bronco-plumbing-ads', 'real-texas-properties'] : [],
+);
+
+/** Follow the nextSlug chain past hidden case studies. */
+function visibleNext(slug: string | null): string | null {
+  let next = slug;
+  for (let i = 0; next && HIDDEN_SLUGS.has(next) && i < 50; i++) next = allProjects[next]?.nextSlug ?? null;
+  return next;
+}
+
+/**
+ * Every public case study, in site order. Hidden ones are left out here, so
+ * grids, project pages, the sitemap and llms.txt all drop them together.
+ */
+export const projectsData: Record<string, ProjectData> = Object.fromEntries(
+  Object.entries(allProjects)
+    .filter(([slug]) => !HIDDEN_SLUGS.has(slug))
+    .map(([slug, p]) => [slug, { ...p, nextSlug: visibleNext(p.nextSlug) }]),
+);
 
 /**
  * Get all valid project slugs (used by generateStaticParams on the server)

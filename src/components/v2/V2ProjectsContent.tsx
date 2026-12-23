@@ -77,7 +77,7 @@ export function V2ProjectsContent({ projects }: { projects: (ProjectData & { slu
         <div className="mx-auto max-w-[1600px]">
           <div className="mb-12 flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
             <div className="flex flex-wrap gap-2">
-              {CATS.map((c) => (
+              {CATS.filter((c) => c.id === 'all' || projects.some((p) => p.category === c.id)).map((c) => (
                 <button
                   key={c.id}
                   type="button"
