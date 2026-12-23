@@ -61,6 +61,11 @@
         "answer": "Beş aşama: Keşif (hedefleriniz ve kitleniz), Strateji (size özel yol haritası), Tasarım (görsel konseptler ve prototipler), Geliştirme (modern, performanslı kod) ve Lansman ve Optimizasyon (yayına alma, izleme, iyileştirme). Haftalık güncellemeler ve her kilometre taşında bir Loom videosu alırsınız; siz istemedikçe canlı durum toplantısı yapılmaz."
       },
       {
+        "category": "process",
+        "question": "Benden neye ihtiyacınız var?",
+        "answer": "Üç şeye: erişim, gerçek materyal ve hızlı yanıtlar. Alan adınıza ve Google Business Profile hesabınıza erişim. Sizin ve işinizin gerçek fotoğrafları ve telefonla çekilmiş kısa videolar, çünkü gerçek yüzler stok fotoğraflardan daha fazla güven kazanır. Sorularımıza yanıtlar ve onaylar iki iş günü içinde. Bir şey eksik olduğunda tam olarak neyin eksik olduğunu ve nedenini söyleriz; böylece hiçbir şey sessizce takılıp kalmaz."
+      },
+      {
         "category": "capabilities",
         "question": "Web sitelerini Next.js, WordPress veya Webflow ile mi geliştiriyorsunuz?",
         "answer": "Varsayılan olarak Next.js ile TypeScript ve Tailwind CSS kullanarak elle kodlar, saniyenin altında yüklenme süreleri için Vercel üzerinde barındırırız. Hız, özel animasyonlar ve SEO sonuçları buradan gelir. Durumunuz gerektiriyorsa, örneğin ekibiniz zaten WordPress kullanıyorsa veya pazarlama siteniz Webflow'un düzenleyicisine ihtiyaç duyuyorsa, orada da geliştiririz."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Web sitemin kodu bana mı ait oluyor?",
-        "answer": "Evet, tamamen. Proje tamamlandığında kodun ve tasarım dosyalarının tam mülkiyetini alırsınız. Site, kendi faturalandırmanız altında kendi Vercel hesabınıza dağıtılır ve alan adı ilk günden itibaren sizin adınıza kalır. Müşterileri asla kendi sistemlerimize bağımlı kılmayız."
+        "answer": "Evet. Kod ve tasarım dosyaları size aittir. Sitenizi izleyebilmek ve sorunları hızla çözebilmek için kendi Vercel ekibimizde barındırırız; bir gün yolunuzu ayırmak isterseniz GitHub deposunu teslim eder, ya kendi hesaplarınıza taşır ya da geçiş boyunca yeni geliştiricinizle birlikte çalışırız. Kodunuz bize bağlı kalmaz."
+      },
+      {
+        "category": "trust",
+        "question": "Faturaya sürekli yeni kalemler ekleyecek misiniz?",
+        "answer": "Hayır. Başlamadan önce tek bir yazılı kapsam, tek bir hedef ve tek bir fiyat alırsınız. İleride yapmaya değer bir şey görürsek bunu maliyetiyle ve potansiyel müşterileriniz için ne sağlaması gerektiğiyle birlikte bir kez yazarız, kararı siz verirsiniz. Çalışma görüşmeleri yeni hizmetlerle değil, hedefinizle ilgili kalır."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Menüyü aç",
     "v2_close_menu": "Menüyü kapat",
     "v2_rights": "Tüm hakları saklıdır.",
-    "v2_services_sub": "Siteyi tasarlayıp geliştiriyor, ardından barındırıyor ve çalışır halde tutuyoruz.",
+    "v2_services_sub": "Siteyi tasarlayıp geliştiriyor, size getirdiği her aramayı ve formu takip ediyor, ardından barındırıyor ve çalışır halde tutuyoruz.",
     "v2_quiz_label": "Nereden başlayacağınızdan emin değil misiniz?",
     "v2_quiz_title": "İşletmenizin müşterileri nerede kaybettiğini öğrenin.",
     "v2_quiz_sub": "Beş soru, bir dakika. Size önce neyi düzelteceğimizi gösteriyoruz.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "{title} mobil önizleme",
     "alt_gallery": "{title} galeri görseli {n}",
     "alt_card": "{title} web sitesi, Blok Blok Studio tarafından tasarlanıp geliştirildi",
-    "meta_description": "ABD, Almanya ve Filipinler'deki müşteriler için tasarladığımız siteler ve sonuçları: 191 bin $ satış, Google'da 5,0 puan, %200 daha fazla danışma talebi.",
+    "meta_description": "ABD, Almanya ve Filipinler'deki müşteriler için web tasarımı ve e-ticaret vaka çalışmaları: 191 bin $ mağaza satışı, Google'da 5,0 puan, %200 daha fazla danışmanlık görüşmesi.",
     "meta_title": "Web tasarım işleri ve vaka çalışmaları",
     "case_study_title": "{title} vaka çalışması",
     "meta_keywords": "web tasarım portföyü, web tasarım vaka çalışmaları, web sitesi örnekleri, e-ticaret sitesi örnekleri, Next.js web siteleri, Blok Blok Studio işleri"
@@ -338,7 +348,7 @@
     "step_5_title": "Lansman ve Optimizasyon",
     "step_5_desc": "Yayına alır, rakamları izler ve çalışmayanı düzeltiriz.",
     "v2_label": "Hizmetler",
-    "v2_intro": "Tek paket, hakkıyla yapılmış. Siteyi tasarlayıp geliştiriyor, ardından barındırıyor ve çalışır halde tutuyoruz.",
+    "v2_intro": "Tek hedef: web sitenizden daha fazla arama ve alınmış iş. Siteyi tasarlayıp geliştiriyor, size getirdiği her potansiyel müşteriyi takip ediyor, ardından barındırıyor ve çalışır halde tutuyoruz.",
     "v2_process_label": "Bir proje nasıl ilerler",
     "v2_cta_label": "Hangisine ihtiyacınız olduğundan emin değil misiniz?",
     "v2_cta": "1 dakikalık teste başlayın",
@@ -951,8 +961,8 @@
               "l": "Gelen kutunuza düşen, spam korumalı bir form; ziyaretçiye de bir onay mesajı gösterilir."
             },
             {
-              "i": "Analitik ve takip",
-              "l": "Google Analytics 4 ve Search Console bağlanır; formda dönüşüm olayları tanımlanır, böylece sayfanın ne ürettiğini görebilirsiniz."
+              "i": "Potansiyel müşteri takibi, lansmandan önce test edilir",
+              "l": "Her telefon dokunuşu, form ve randevu Google Analytics 4'te takip edilir ve Search Console bağlanır. Yayına almadan önce bir test araması yapar ve bir test formu göndeririz; böylece ilk günden itibaren sitenin size getirdiği potansiyel müşterileri görürsünüz."
             },
             {
               "i": "Tasarım revizyonları (2 tur)",
@@ -996,8 +1006,8 @@
               "l": "Meta başlıkları ve açıklamaları, Open Graph etiketleri, işletmeniz için yapılandırılmış veri, XML site haritası ve robots.txt; lansmanda Google Search Console'a gönderilir."
             },
             {
-              "i": "Analitik ve takip",
-              "l": "Google Analytics 4 ve Search Console bağlanır; formlarda ve randevularda dönüşüm olayları tanımlanır."
+              "i": "Potansiyel müşteri takibi, lansmandan önce test edilir",
+              "l": "Her telefon dokunuşu, form ve randevu Google Analytics 4'te takip edilir ve Search Console bağlanır. Yayına almadan önce bir test araması yapar ve bir test formu göndeririz; böylece ilk günden itibaren sitenin size getirdiği potansiyel müşterileri görürsünüz."
             },
             {
               "i": "Tasarım revizyonları (2 tur)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Analitik panosu",
-              "l": "Google Analytics 4 ve Search Console bağlanır; trafik, potansiyel müşteriler ve en çok ziyaret edilen sayfalar için sade bir aylık görünüm."
+              "l": "Her arama, form ve randevu lansmandan önce takip edilip test edilir; Google Analytics 4 ve Search Console bağlanır; trafik, potansiyel müşteriler ve en çok ziyaret edilen sayfalar için sade bir aylık görünüm."
             },
             {
               "i": "Tasarım revizyonları (3 tur)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Analitik panosu",
-              "l": "E-ticaret olaylarıyla Google Analytics 4, Search Console ve trafik, siparişler ve en çok satan ürünler için aylık bir görünüm."
+              "l": "Her arama, form ve randevu lansmandan önce takip edilip test edilir; e-ticaret olaylarıyla Google Analytics 4, Search Console ve trafik, siparişler ve en çok satan ürünler için aylık bir görünüm."
             },
             {
               "i": "Tasarım revizyonları (3 tur)",
@@ -1157,8 +1167,8 @@
               "l": "SSL sertifikası otomatik yenilemesi izlenir. Alan adı sona erme uyarıları 60 gün önceden. DNS sağlığı çeyrekte bir kontrol edilir."
             },
             {
-              "i": "Aylık çalışma süresi + hız raporu",
-              "l": "1 sayfalık aylık rapor: çalışma süresi yüzdesi, ortalama sayfa yükleme süreleri, güvenlik olayları ve yapılan işlemler. Ayın 1'inde teslim edilir."
+              "i": "Aylık potansiyel müşteri + site sağlığı raporu",
+              "l": "1 sayfalık aylık rapor: sitenin size getirdiği aramalar, formlar ve randevular, ayrıca çalışma süresi, sayfa hızı, güvenlik olayları ve yapılan işlemler. Ayın 1'inde teslim edilir."
             }
           ],
           "ov": [

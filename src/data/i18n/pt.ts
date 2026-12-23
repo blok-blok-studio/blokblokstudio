@@ -416,7 +416,7 @@ Abaixo disso, temos um formulário de contato. É só colocar as suas informaç�
         },
         {
           title: 'Leads direto no seu fluxo de trabalho',
-          desc: 'Pedidos de orçamento e contatos chegam na sua caixa de entrada e no seu pipeline de serviços na hora. Nos serviços residenciais, quem responde primeiro fica com o trabalho.',
+          desc: 'Os pedidos de orçamento chegam no seu celular e no software de serviços que você já usa para tocar o seu negócio, marcados com a origem de cada um. Nenhum sistema novo para aprender, e nos serviços residenciais quem responde primeiro fica com o trabalho.',
         },
       ],
       caseStudy: {

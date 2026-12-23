@@ -416,7 +416,7 @@ Dưới đó nữa là một form liên hệ. Chỉ cần điền thông tin c�
         },
         {
           title: 'Khách hàng tiềm năng đổ thẳng vào quy trình của bạn',
-          desc: 'Yêu cầu báo giá và form liên hệ đến hộp thư và luồng công việc của bạn ngay lập tức. Tốc độ tiếp cận khách hàng quyết định ai nhận được việc trong ngành kỹ thuật.',
+          desc: 'Yêu cầu báo giá đổ về điện thoại của bạn và phần mềm quản lý công việc bạn đang dùng để điều hành doanh nghiệp, kèm nhãn cho biết nguồn đến. Không phải học hệ thống mới, và trong ngành kỹ thuật, tốc độ tiếp cận khách hàng quyết định ai nhận được việc.',
         },
       ],
       caseStudy: {

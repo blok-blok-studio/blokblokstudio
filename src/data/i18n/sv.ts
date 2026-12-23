@@ -416,7 +416,7 @@ Under det har vi ett kontaktformulär. Fyll bara i dina uppgifter. Det kommer di
         },
         {
           title: 'Leads rakt in i ditt arbetsflöde',
-          desc: 'Offertförfrågningar och kontaktformulär landar i din inkorg och din jobbpipeline direkt. I hantverksbranschen är det den som svarar först på ett lead som får jobbet.',
+          desc: 'Offertförfrågningar landar i din mobil och i det jobbsystem du redan driver ditt företag i, märkta med var de kom ifrån. Inget nytt system att lära sig, och i hantverksbranschen är det den som svarar först på ett lead som får jobbet.',
         },
       ],
       caseStudy: {

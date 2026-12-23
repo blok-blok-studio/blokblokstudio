@@ -61,6 +61,11 @@
         "answer": "Cinq phases : Découverte (vos objectifs et votre audience), Stratégie (une feuille de route sur mesure), Design (concepts visuels et prototypes), Développement (un code moderne et performant) et Lancement et optimisation (déploiement, suivi, ajustements). Vous recevez des points hebdomadaires et une vidéo Loom à chaque jalon, sans réunion de suivi en direct sauf si vous en souhaitez une."
       },
       {
+        "category": "process",
+        "question": "De quoi avez-vous besoin de ma part ?",
+        "answer": "Trois choses : des accès, du vrai contenu et des réponses rapides. L'accès à votre domaine et à votre Google Business Profile. De vraies photos et de courtes vidéos tournées au téléphone, de vous et de votre travail, car de vrais visages inspirent plus confiance que des photos de banque d'images. Des réponses à nos questions et vos validations sous deux jours ouvrés. Quand quelque chose manque, nous vous disons exactement quoi et pourquoi, pour que rien ne reste bloqué en silence."
+      },
+      {
         "category": "capabilities",
         "question": "Développez-vous des sites en Next.js, WordPress ou Webflow ?",
         "answer": "Par défaut, nous codons à la main en Next.js avec TypeScript et Tailwind CSS, avec un hébergement sur Vercel pour des temps de chargement inférieurs à la seconde. C'est de là que viennent la vitesse, les animations personnalisées et les résultats SEO. Si votre situation l'exige, par exemple une équipe qui travaille déjà sur WordPress ou un site marketing qui a besoin de l'éditeur de Webflow, nous développons aussi sur ces plateformes."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Suis-je propriétaire du code de mon site ?",
-        "answer": "Oui, entièrement. À la fin du projet, vous recevez la pleine propriété du code et des fichiers de design. Le site est déployé sur votre propre compte Vercel, facturé à votre nom, et le domaine reste à votre nom dès le premier jour. Nous n'enfermons jamais nos clients dans nos systèmes."
+        "answer": "Oui. Le code et les fichiers de design vous appartiennent. Nous hébergeons votre site sur notre équipe Vercel pour pouvoir le surveiller et corriger les problèmes rapidement, et si vous décidez un jour de partir, nous vous remettons le dépôt GitHub et le transférons sur vos propres comptes, ou nous accompagnons votre nouveau développeur pendant la transition. Votre code n'est jamais captif."
+      },
+      {
+        "category": "trust",
+        "question": "Allez-vous sans cesse ajouter des choses à la facture ?",
+        "answer": "Non. Avant de commencer, vous recevez un périmètre écrit, un objectif et un prix. Si nous repérons plus tard quelque chose qui en vaut la peine, nous le décrivons une seule fois, avec le coût et ce que cela devrait apporter à vos prospects, et c'est vous qui décidez. Nos points de travail portent sur votre objectif, pas sur de nouveaux services."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Ouvrir le menu",
     "v2_close_menu": "Fermer le menu",
     "v2_rights": "Tous droits réservés.",
-    "v2_services_sub": "Nous concevons et développons le site, puis nous l'hébergeons et le faisons tourner.",
+    "v2_services_sub": "Nous concevons et développons le site, suivons chaque appel et chaque formulaire qu'il vous envoie, puis nous l'hébergeons et veillons à ce qu'il tourne.",
     "v2_quiz_label": "Vous ne savez pas par où commencer ?",
     "v2_quiz_title": "Découvrez où votre entreprise perd des clients.",
     "v2_quiz_sub": "Cinq questions, une minute. Nous vous montrons ce que nous corrigerions en premier.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Aperçu mobile de {title}",
     "alt_gallery": "Image {n} de la galerie de {title}",
     "alt_card": "Site web de {title}, conçu et développé par Blok Blok Studio",
-    "meta_description": "Les sites que nous avons conçus pour des clients aux États-Unis, en Allemagne et aux Philippines, et leurs résultats : 191 000 $ de ventes, 5,0 sur Google, 200 % de demandes en plus.",
+    "meta_description": "Études de cas en webdesign et e-commerce pour des clients aux États-Unis, en Allemagne et aux Philippines : 191 000 $ de ventes en boutique, une note Google de 5,0, 200 % de consultations en plus.",
     "meta_title": "Réalisations et études de cas en web design",
     "case_study_title": "{title} : étude de cas",
     "meta_keywords": "portfolio web design, études de cas web design, exemples de sites web, exemples de sites e-commerce, sites Next.js, réalisations Blok Blok Studio"
@@ -338,7 +348,7 @@
     "step_5_title": "Lancement et optimisation",
     "step_5_desc": "Nous mettons en ligne, suivons les chiffres et corrigeons ce qui ne fonctionne pas.",
     "v2_label": "Services",
-    "v2_intro": "Une seule formule, bien faite. Nous concevons et développons le site, puis nous l'hébergeons et veillons à ce qu'il tourne.",
+    "v2_intro": "Un seul objectif : plus d'appels et de missions réservées grâce à votre site. Nous concevons et développons le site, suivons chaque prospect qu'il vous envoie, puis nous l'hébergeons et veillons à ce qu'il tourne.",
     "v2_process_label": "Comment se déroule un projet",
     "v2_cta_label": "Vous hésitez sur ce qu'il vous faut ?",
     "v2_cta": "Faire le quiz d'une minute",
@@ -951,8 +961,8 @@
               "l": "Un formulaire protégé contre le spam qui arrive dans votre boîte de réception, avec un message de confirmation pour le visiteur."
             },
             {
-              "i": "Analytique et suivi",
-              "l": "Google Analytics 4 et Search Console connectés, avec des événements de conversion sur le formulaire pour que vous voyiez ce que la page produit."
+              "i": "Suivi des prospects, testé avant le lancement",
+              "l": "Chaque appui sur le numéro, chaque formulaire et chaque réservation est suivi dans Google Analytics 4, et Search Console est connecté. Avant la mise en ligne, nous passons un appel test et envoyons un formulaire test : dès le premier jour, vous voyez les prospects que le site vous envoie."
             },
             {
               "i": "Révisions du design (2 cycles)",
@@ -996,8 +1006,8 @@
               "l": "Méta-titres et descriptions, balises Open Graph, données structurées pour votre entreprise, sitemap XML et robots.txt, soumis à Google Search Console à la mise en ligne."
             },
             {
-              "i": "Analytique et suivi",
-              "l": "Google Analytics 4 et Search Console connectés, avec des événements de conversion sur les formulaires et les réservations."
+              "i": "Suivi des prospects, testé avant le lancement",
+              "l": "Chaque appui sur le numéro, chaque formulaire et chaque réservation est suivi dans Google Analytics 4, et Search Console est connecté. Avant la mise en ligne, nous passons un appel test et envoyons un formulaire test : dès le premier jour, vous voyez les prospects que le site vous envoie."
             },
             {
               "i": "Révisions du design (2 cycles)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Tableau de bord analytique",
-              "l": "Google Analytics 4 et Search Console connectés, et une vue mensuelle simple du trafic, des prospects et des pages les plus consultées."
+              "l": "Chaque appel, formulaire et réservation suivi et testé avant le lancement, Google Analytics 4 et Search Console connectés, et une vue mensuelle simple du trafic, des prospects et des pages les plus consultées."
             },
             {
               "i": "Révisions du design (3 cycles)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Tableau de bord analytique",
-              "l": "Google Analytics 4 avec événements e-commerce, Search Console et une vue mensuelle du trafic, des commandes et des meilleurs produits."
+              "l": "Chaque appel, formulaire et réservation suivi et testé avant le lancement, Google Analytics 4 avec événements e-commerce, Search Console et une vue mensuelle du trafic, des commandes et des meilleurs produits."
             },
             {
               "i": "Révisions du design (3 cycles)",
@@ -1157,8 +1167,8 @@
               "l": "Renouvellement automatique du certificat SSL surveillé. Alertes d'expiration du domaine 60 jours à l'avance. Santé du DNS vérifiée chaque trimestre."
             },
             {
-              "i": "Rapport mensuel disponibilité + vitesse",
-              "l": "Rapport mensuel d'1 page : taux de disponibilité, temps de chargement moyens, événements de sécurité et actions menées. Livré le 1er du mois."
+              "i": "Rapport mensuel prospects + santé du site",
+              "l": "Rapport mensuel d'1 page : les appels, formulaires et réservations que le site vous a envoyés, plus la disponibilité, la vitesse des pages, les événements de sécurité et les actions menées. Livré le 1er du mois."
             }
           ],
           "ov": [

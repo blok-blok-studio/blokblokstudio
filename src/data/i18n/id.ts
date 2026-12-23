@@ -416,7 +416,7 @@ Di bawahnya lagi, ada formulir prospek. Isi saja semua informasi Anda. Formulir 
         },
         {
           title: 'Prospek langsung masuk ke alur kerja Anda',
-          desc: 'Permintaan estimasi dan pengiriman formulir kontak langsung masuk ke kotak masuk dan pipeline pekerjaan Anda. Di dunia pertukangan, yang paling cepat merespons prospeklah yang memenangkan pekerjaan.',
+          desc: 'Permintaan estimasi masuk ke ponsel Anda dan ke software pekerjaan yang sudah Anda pakai untuk menjalankan bisnis, lengkap dengan tag asal datangnya. Tidak ada sistem baru yang perlu dipelajari, dan di dunia pertukangan, yang paling cepat merespons prospeklah yang memenangkan pekerjaan.',
         },
       ],
       caseStudy: {

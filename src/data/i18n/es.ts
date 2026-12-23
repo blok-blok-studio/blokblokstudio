@@ -416,7 +416,7 @@ Más abajo tenemos un formulario de contacto. Rellena tus datos. Me llega direct
         },
         {
           title: 'Leads directos a tu flujo de trabajo',
-          desc: 'Las solicitudes de presupuesto y los formularios de contacto llegan al instante a tu bandeja de entrada y a tu pipeline de trabajos. En los oficios, la rapidez en responder al lead gana el trabajo.',
+          desc: 'Las solicitudes de presupuesto llegan a tu teléfono y al software de trabajos con el que ya gestionas tu negocio, etiquetadas según su origen. Sin sistemas nuevos que aprender, y en los oficios, la rapidez en responder al lead gana el trabajo.',
         },
       ],
       caseStudy: {

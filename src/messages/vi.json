@@ -61,6 +61,11 @@
         "answer": "Năm giai đoạn: Tìm hiểu (mục tiêu và đối tượng của bạn), Chiến lược (lộ trình riêng biệt), Thiết kế (concept và prototype), Phát triển (code hiện đại, hiệu suất cao), và Ra mắt & Tối ưu (triển khai, giám sát, tinh chỉnh). Bạn nhận được cập nhật hàng tuần và một video Loom tại mỗi cột mốc, không họp trực tiếp trừ khi bạn muốn."
       },
       {
+        "category": "process",
+        "question": "Bạn cần gì từ tôi?",
+        "answer": "Ba thứ: quyền truy cập, tư liệu thật và phản hồi nhanh. Quyền truy cập tên miền và Google Business Profile của bạn. Ảnh thật và video ngắn quay bằng điện thoại về bạn và công việc của bạn, vì gương mặt thật tạo niềm tin hơn ảnh stock. Trả lời câu hỏi và duyệt nội dung trong vòng hai ngày làm việc. Khi thiếu thứ gì, chúng tôi nói rõ thiếu gì và vì sao, để không có gì bị đình trệ âm thầm."
+      },
+      {
         "category": "capabilities",
         "question": "Bạn xây dựng trên Next.js, WordPress hay Webflow?",
         "answer": "Mặc định chúng tôi code thủ công bằng Next.js với TypeScript và Tailwind CSS, host trên Vercel để có tốc độ tải dưới một giây. Tốc độ, hiệu ứng tùy chỉnh và kết quả SEO đều đến từ đó. Nếu tình huống của bạn đòi hỏi, ví dụ đội ngũ của bạn đã quen dùng WordPress hoặc website marketing cần trình chỉnh sửa của Webflow, chúng tôi cũng xây trên các nền tảng đó."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Tôi có sở hữu code website của mình không?",
-        "answer": "Có, hoàn toàn. Khi hoàn thành dự án, bạn nhận quyền sở hữu đầy đủ code và file thiết kế. Website được triển khai trên tài khoản Vercel của chính bạn, do bạn thanh toán, và tên miền đứng tên bạn từ ngày đầu. Chúng tôi không bao giờ khóa khách hàng vào hệ thống của mình."
+        "answer": "Có. Bạn sở hữu code và các file thiết kế. Chúng tôi host website của bạn trên team Vercel của mình để có thể giám sát và sửa lỗi nhanh, và nếu một ngày bạn muốn chuyển đi, chúng tôi bàn giao repository GitHub và hoặc chuyển nó sang tài khoản của bạn, hoặc phối hợp với lập trình viên mới của bạn trong quá trình chuyển giao. Code của bạn không bị khóa chặt."
+      },
+      {
+        "category": "trust",
+        "question": "Bạn có liên tục cộng thêm vào hóa đơn không?",
+        "answer": "Không. Trước khi bắt đầu, bạn nhận một phạm vi công việc bằng văn bản, một mục tiêu và một mức giá. Nếu sau này chúng tôi thấy việc gì đáng làm, chúng tôi viết ra một lần kèm chi phí và tác dụng của nó với lượng lead, rồi bạn quyết định. Các cuộc gọi làm việc chỉ xoay quanh mục tiêu của bạn, không phải để chào dịch vụ mới."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Mở menu",
     "v2_close_menu": "Đóng menu",
     "v2_rights": "Bảo lưu mọi quyền.",
-    "v2_services_sub": "Chúng tôi thiết kế và xây dựng website, rồi host và duy trì vận hành.",
+    "v2_services_sub": "Chúng tôi thiết kế và xây dựng website, theo dõi mọi cuộc gọi và form mà nó mang về, rồi host và duy trì vận hành.",
     "v2_quiz_label": "Chưa biết bắt đầu từ đâu?",
     "v2_quiz_title": "Tìm xem doanh nghiệp của bạn đang mất khách ở đâu.",
     "v2_quiz_sub": "Năm câu hỏi, một phút. Chúng tôi chỉ ra điều sẽ sửa trước tiên.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Bản xem trước trên di động của {title}",
     "alt_gallery": "Ảnh thư viện {n} của {title}",
     "alt_card": "Website {title}, do Blok Blok Studio thiết kế và xây dựng",
-    "meta_description": "Các website chúng tôi thiết kế cho khách hàng tại Mỹ, Đức và Philippines, cùng kết quả: 191 nghìn USD doanh số, 5,0 trên Google, tăng 200% yêu cầu tư vấn.",
+    "meta_description": "Các dự án thiết kế web và thương mại điện tử cho khách hàng tại Mỹ, Đức và Philippines: 191 nghìn USD doanh số cửa hàng, 5,0 sao trên Google, tăng 200% lượt tư vấn.",
     "meta_title": "Dự án thiết kế web và case study",
     "case_study_title": "Case study {title}",
     "meta_keywords": "portfolio thiết kế web, case study thiết kế web, mẫu website, mẫu website thương mại điện tử, website Next.js, dự án Blok Blok Studio"
@@ -338,7 +348,7 @@
     "step_5_title": "Ra mắt & Tối ưu",
     "step_5_desc": "Chúng tôi ra mắt, theo dõi số liệu và sửa những gì chưa hiệu quả.",
     "v2_label": "Dịch vụ",
-    "v2_intro": "Một gói duy nhất, làm đến nơi đến chốn. Chúng tôi thiết kế và xây dựng website, rồi host và duy trì để nó luôn vận hành.",
+    "v2_intro": "Một mục tiêu duy nhất: thêm cuộc gọi và thêm việc được đặt lịch từ website của bạn. Chúng tôi thiết kế và xây dựng website, theo dõi mọi lead mà nó mang về, rồi host và duy trì để nó luôn vận hành.",
     "v2_process_label": "Một dự án diễn ra thế nào",
     "v2_cta_label": "Chưa chắc mình cần gói nào?",
     "v2_cta": "Làm bài trắc nghiệm 1 phút",
@@ -951,8 +961,8 @@
               "l": "Form chống spam gửi thẳng vào hộp thư của bạn, kèm thông báo xác nhận cho người truy cập."
             },
             {
-              "i": "Phân tích & theo dõi",
-              "l": "Kết nối Google Analytics 4 và Search Console, kèm sự kiện chuyển đổi trên form để bạn thấy trang mang lại kết quả gì."
+              "i": "Theo dõi lead, kiểm tra trước khi ra mắt",
+              "l": "Mọi lần chạm gọi điện, mọi form và lượt đặt lịch đều được theo dõi trong Google Analytics 4, và Search Console được kết nối. Trước khi ra mắt, chúng tôi gọi thử một cuộc và gửi thử một form, để ngay từ ngày đầu bạn thấy được những lead mà website mang về."
             },
             {
               "i": "Chỉnh sửa thiết kế (2 vòng)",
@@ -996,8 +1006,8 @@
               "l": "Meta title và mô tả, thẻ Open Graph, dữ liệu có cấu trúc cho doanh nghiệp của bạn, sitemap XML và robots.txt, gửi lên Google Search Console khi ra mắt."
             },
             {
-              "i": "Phân tích & theo dõi",
-              "l": "Kết nối Google Analytics 4 và Search Console, kèm sự kiện chuyển đổi trên form và đặt lịch."
+              "i": "Theo dõi lead, kiểm tra trước khi ra mắt",
+              "l": "Mọi lần chạm gọi điện, mọi form và lượt đặt lịch đều được theo dõi trong Google Analytics 4, và Search Console được kết nối. Trước khi ra mắt, chúng tôi gọi thử một cuộc và gửi thử một form, để ngay từ ngày đầu bạn thấy được những lead mà website mang về."
             },
             {
               "i": "Chỉnh sửa thiết kế (2 vòng)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Dashboard phân tích",
-              "l": "Kết nối Google Analytics 4 và Search Console cùng một báo cáo hàng tháng đơn giản về lưu lượng, lead và các trang nổi bật."
+              "l": "Mọi cuộc gọi, form và lượt đặt lịch được theo dõi và kiểm tra trước khi ra mắt, kết nối Google Analytics 4 và Search Console, cùng một báo cáo hàng tháng đơn giản về lưu lượng, lead và các trang nổi bật."
             },
             {
               "i": "Chỉnh sửa thiết kế (3 vòng)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Dashboard phân tích",
-              "l": "Google Analytics 4 với sự kiện thương mại điện tử, Search Console và báo cáo hàng tháng về lưu lượng, đơn hàng và sản phẩm bán chạy."
+              "l": "Mọi cuộc gọi, form và lượt đặt lịch được theo dõi và kiểm tra trước khi ra mắt, Google Analytics 4 với sự kiện thương mại điện tử, Search Console và báo cáo hàng tháng về lưu lượng, đơn hàng và sản phẩm bán chạy."
             },
             {
               "i": "Chỉnh sửa thiết kế (3 vòng)",
@@ -1157,8 +1167,8 @@
               "l": "Giám sát gia hạn tự động chứng chỉ SSL. Cảnh báo tên miền hết hạn trước 60 ngày. Kiểm tra tình trạng DNS hàng quý."
             },
             {
-              "i": "Báo cáo uptime + tốc độ hàng tháng",
-              "l": "Báo cáo 1 trang hàng tháng: tỷ lệ uptime, thời gian tải trang trung bình, sự kiện bảo mật và các hành động đã thực hiện. Bàn giao ngày 1."
+              "i": "Báo cáo lead + tình trạng website hàng tháng",
+              "l": "Báo cáo 1 trang hàng tháng: các cuộc gọi, form và lượt đặt lịch website mang về cho bạn, cùng uptime, tốc độ trang, sự kiện bảo mật và các hành động đã thực hiện. Bàn giao ngày 1."
             }
           ],
           "ov": [

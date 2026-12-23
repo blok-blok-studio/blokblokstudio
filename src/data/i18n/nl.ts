@@ -416,7 +416,7 @@ Daaronder staat een leadformulier. Vul gewoon al je gegevens in. Het komt rechts
         },
         {
           title: `Leads rechtstreeks in je workflow`,
-          desc: `Offerteaanvragen en contactberichten landen direct in je inbox en je klussenpipeline. In de vakwereld wint wie het snelst op een lead reageert de klus.`,
+          desc: `Offerteaanvragen landen op je telefoon en in de klussoftware waarmee je je bedrijf al runt, gelabeld met waar ze vandaan komen. Geen nieuw systeem om te leren, en in de vakwereld wint wie het snelst op een lead reageert de klus.`,
         },
       ],
       caseStudy: {

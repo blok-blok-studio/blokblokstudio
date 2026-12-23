@@ -416,7 +416,7 @@ Onun altında bir iletişim formumuz var. Bilgilerinizi girin yeter. Doğrudan b
         },
         {
           title: 'Potansiyel müşteriler doğrudan iş akışınıza',
-          desc: 'Keşif talepleri ve iletişim gönderimleri anında gelen kutunuza ve iş hattınıza düşer. Bu sektörde işi, potansiyel müşteriye en hızlı dönen alır.',
+          desc: 'Keşif talepleri telefonunuza ve işinizi zaten yürüttüğünüz iş yazılımına, nereden geldikleri etiketlenmiş olarak düşer. Öğrenilecek yeni bir sistem yok; bu sektörde işi, potansiyel müşteriye en hızlı dönen alır.',
         },
       ],
       caseStudy: {

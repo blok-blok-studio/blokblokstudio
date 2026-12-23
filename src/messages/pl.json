@@ -61,6 +61,11 @@
         "answer": "Pięć etapów: Analiza (Twoje cele i odbiorcy), Strategia (plan dopasowany do Ciebie), Projekt (koncepcje wizualne i prototypy), Programowanie (nowoczesny, wydajny kod) oraz Start i optymalizacja (wdrożenie, monitoring, dopracowanie). Dostajesz cotygodniowe aktualizacje i nagranie Loom na każdym etapie, bez spotkań statusowych, chyba że ich chcesz."
       },
       {
+        "category": "process",
+        "question": "Czego potrzebujecie ode mnie?",
+        "answer": "Trzech rzeczy: dostępów, prawdziwych materiałów i szybkich odpowiedzi. Dostępu do Twojej domeny i Profilu Firmy w Google. Prawdziwych zdjęć i krótkich filmów z telefonu, na których widać Ciebie i Twoją pracę, bo prawdziwe twarze budzą więcej zaufania niż zdjęcia stockowe. Odpowiedzi na nasze pytania i akceptacji w ciągu dwóch dni roboczych. Gdy czegoś brakuje, mówimy dokładnie czego i dlaczego, żeby nic nie utknęło po cichu."
+      },
+      {
         "category": "capabilities",
         "question": "Budujecie w Next.js, WordPressie czy Webflow?",
         "answer": "Domyślnie kodujemy ręcznie w Next.js z TypeScriptem i Tailwind CSS, z hostingiem na Vercel i czasami ładowania poniżej sekundy. Stąd bierze się szybkość, autorskie animacje i wyniki SEO. Jeśli Twoja sytuacja tego wymaga, na przykład zespół pracuje już na WordPressie albo strona marketingowa potrzebuje edytora Webflow, budujemy też tam."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Czy kod mojej strony należy do mnie?",
-        "answer": "Tak, w całości. Po zakończeniu projektu otrzymujesz pełną własność kodu i plików projektowych. Strona jest wdrażana na Twoje własne konto Vercel i rozliczana na Ciebie, a domena od pierwszego dnia jest zarejestrowana na Ciebie. Nigdy nie uzależniamy klientów od naszych systemów."
+        "answer": "Tak. Kod i pliki projektowe należą do Ciebie. Hostujemy Twoją stronę w naszym zespole Vercel, żeby ją monitorować i szybko naprawiać problemy, a jeśli kiedyś zechcesz odejść, przekazujemy repozytorium GitHub i przenosimy je na Twoje własne konta albo współpracujemy z Twoim nowym programistą przy zmianie. Twój kod nie jest od nas uzależniony."
+      },
+      {
+        "category": "trust",
+        "question": "Czy będziecie ciągle dopisywać coś do rachunku?",
+        "answer": "Nie. Przed startem dostajesz jeden pisemny zakres prac, jeden cel i jedną cenę. Jeśli później zauważymy coś, co warto zrobić, opisujemy to raz, z kosztem i tym, co ma dać Twoim leadom, a decyzja należy do Ciebie. Rozmowy robocze dotyczą Twojego celu, nie nowych usług."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Otwórz menu",
     "v2_close_menu": "Zamknij menu",
     "v2_rights": "Wszelkie prawa zastrzeżone.",
-    "v2_services_sub": "Projektujemy i budujemy stronę, a potem hostujemy ją i dbamy, żeby działała.",
+    "v2_services_sub": "Projektujemy i budujemy stronę, śledzimy każdy telefon i formularz, który Ci przynosi, a potem hostujemy ją i dbamy, żeby działała.",
     "v2_quiz_label": "Nie wiesz, od czego zacząć?",
     "v2_quiz_title": "Sprawdź, gdzie Twoja firma traci klientów.",
     "v2_quiz_sub": "Pięć pytań, jedna minuta. Pokażemy Ci, co naprawilibyśmy w pierwszej kolejności.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Podgląd mobilny: {title}",
     "alt_gallery": "Zdjęcie {n} z galerii: {title}",
     "alt_card": "Strona {title}, zaprojektowana i zbudowana przez Blok Blok Studio",
-    "meta_description": "Strony, które zaprojektowaliśmy dla klientów w USA, Niemczech i na Filipinach, oraz ich wyniki: 191 tys. $ sprzedaży, 5,0 w Google, o 200% więcej zapytań.",
+    "meta_description": "Case studies z projektowania stron i e-commerce dla klientów w USA, Niemczech i na Filipinach: 191 tys. $ sprzedaży w sklepie, ocena 5,0 w Google, o 200% więcej konsultacji.",
     "meta_title": "Realizacje stron internetowych i case studies",
     "case_study_title": "{title}: case study",
     "meta_keywords": "portfolio projektowania stron, case studies stron internetowych, przykłady stron www, przykłady sklepów internetowych, strony Next.js, realizacje Blok Blok Studio"
@@ -338,7 +348,7 @@
     "step_5_title": "Start i optymalizacja",
     "step_5_desc": "Wdrażamy, patrzymy na liczby i naprawiamy to, co nie działa.",
     "v2_label": "Usługi",
-    "v2_intro": "Jeden pakiet, zrobiony porządnie. Projektujemy i budujemy stronę, a potem ją hostujemy i utrzymujemy.",
+    "v2_intro": "Jeden cel: więcej telefonów i umówionych zleceń z Twojej strony. Projektujemy i budujemy stronę, śledzimy każdy lead, który Ci przynosi, a potem ją hostujemy i dbamy, żeby działała.",
     "v2_process_label": "Jak przebiega projekt",
     "v2_cta_label": "Nie wiesz, czego potrzebujesz?",
     "v2_cta": "Zrób 1-minutowy quiz",
@@ -951,8 +961,8 @@
               "l": "Formularz zabezpieczony przed spamem, który trafia do Twojej skrzynki, z wiadomością potwierdzającą dla odwiedzającego."
             },
             {
-              "i": "Analityka i śledzenie",
-              "l": "Podłączone Google Analytics 4 i Search Console, ze zdarzeniami konwersji na formularzu, dzięki czemu widzisz, co strona przynosi."
+              "i": "Śledzenie leadów, przetestowane przed startem",
+              "l": "Każde kliknięcie numeru telefonu, każdy formularz i każda rezerwacja są śledzone w Google Analytics 4, a Search Console jest podłączone. Przed startem wykonujemy testowe połączenie i wysyłamy testowy formularz, więc od pierwszego dnia widzisz leady, które przynosi Ci strona."
             },
             {
               "i": "Poprawki projektu (2 rundy)",
@@ -996,8 +1006,8 @@
               "l": "Meta tytuły i opisy, tagi Open Graph, dane strukturalne Twojej firmy, mapa XML i robots.txt, zgłoszone do Google Search Console przy starcie."
             },
             {
-              "i": "Analityka i śledzenie",
-              "l": "Podłączone Google Analytics 4 i Search Console, ze zdarzeniami konwersji na formularzach i rezerwacjach."
+              "i": "Śledzenie leadów, przetestowane przed startem",
+              "l": "Każde kliknięcie numeru telefonu, każdy formularz i każda rezerwacja są śledzone w Google Analytics 4, a Search Console jest podłączone. Przed startem wykonujemy testowe połączenie i wysyłamy testowy formularz, więc od pierwszego dnia widzisz leady, które przynosi Ci strona."
             },
             {
               "i": "Poprawki projektu (2 rundy)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Panel analityczny",
-              "l": "Podłączone Google Analytics 4 i Search Console oraz prosty miesięczny widok ruchu, leadów i najczęściej odwiedzanych podstron."
+              "l": "Każdy telefon, formularz i rezerwacja śledzone i przetestowane przed startem, podłączone Google Analytics 4 i Search Console oraz prosty miesięczny widok ruchu, leadów i najczęściej odwiedzanych podstron."
             },
             {
               "i": "Poprawki projektu (3 rundy)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Panel analityczny",
-              "l": "Google Analytics 4 ze zdarzeniami e-commerce, Search Console i miesięczny widok ruchu, zamówień i najlepiej sprzedających się produktów."
+              "l": "Każdy telefon, formularz i rezerwacja śledzone i przetestowane przed startem, Google Analytics 4 ze zdarzeniami e-commerce, Search Console i miesięczny widok ruchu, zamówień i najlepiej sprzedających się produktów."
             },
             {
               "i": "Poprawki projektu (3 rundy)",
@@ -1157,8 +1167,8 @@
               "l": "Monitoring automatycznego odnawiania certyfikatu SSL. Ostrzeżenia o wygaśnięciu domeny 60 dni wcześniej. Kwartalna kontrola kondycji DNS."
             },
             {
-              "i": "Miesięczny raport dostępności + szybkości",
-              "l": "Jednostronicowy raport miesięczny: procent dostępności, średni czas ładowania, zdarzenia bezpieczeństwa i podjęte działania. Dostarczany 1. dnia miesiąca."
+              "i": "Miesięczny raport leadów + stanu strony",
+              "l": "Jednostronicowy raport miesięczny: telefony, formularze i rezerwacje, które przyniosła Ci strona, a do tego dostępność, szybkość strony, zdarzenia bezpieczeństwa i podjęte działania. Dostarczany 1. dnia miesiąca."
             }
           ],
           "ov": [

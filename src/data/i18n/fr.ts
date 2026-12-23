@@ -416,7 +416,7 @@ Encore en dessous, il y a un formulaire de contact. Renseignez simplement vos in
         },
         {
           title: 'Des leads directement dans votre flux de travail',
-          desc: 'Les demandes de devis et les messages de contact arrivent instantanément dans votre boîte mail et votre pipeline de chantiers. Dans l\'artisanat, la rapidité de réponse fait gagner le chantier.',
+          desc: 'Les demandes de devis arrivent sur votre téléphone et dans le logiciel de gestion de chantiers que vous utilisez déjà pour votre entreprise, étiquetées selon leur provenance. Aucun nouvel outil à apprendre, et dans l\'artisanat, la rapidité de réponse fait gagner le chantier.',
         },
       ],
       caseStudy: {

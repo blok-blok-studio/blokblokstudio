@@ -61,6 +61,11 @@
         "answer": "Lima fase: Eksplorasi (tujuan dan audiens Anda), Strategi (peta jalan yang disesuaikan), Desain (konsep visual dan prototipe), Pengembangan (kode modern berperforma tinggi), serta Peluncuran & Optimasi (terapkan, pantau, sempurnakan). Anda mendapat pembaruan mingguan dan video penjelasan Loom di setiap tahap, tanpa rapat status langsung kecuali Anda menginginkannya."
       },
       {
+        "category": "process",
+        "question": "Apa yang Anda butuhkan dari saya?",
+        "answer": "Tiga hal: akses, materi asli, dan jawaban cepat. Akses ke domain dan Google Business Profile Anda. Foto asli dan video pendek dari ponsel tentang Anda dan pekerjaan Anda, karena wajah asli lebih dipercaya daripada foto stok. Jawaban atas pertanyaan kami dan persetujuan dalam dua hari kerja. Jika ada yang kurang, kami memberi tahu persis apa dan mengapa, sehingga tidak ada yang macet diam-diam."
+      },
+      {
         "category": "capabilities",
         "question": "Apakah Anda membangun di Next.js, WordPress, atau Webflow?",
         "answer": "Secara default kami menulis kode secara manual di Next.js dengan TypeScript dan Tailwind CSS, di-host di Vercel untuk waktu muat di bawah satu detik. Dari situlah kecepatan, animasi kustom, dan hasil SEO berasal. Jika situasi Anda membutuhkannya, misalnya tim yang sudah menjalankan WordPress atau situs marketing yang memerlukan editor Webflow, kami juga membangun di sana."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Apakah saya memiliki kode situs web saya?",
-        "answer": "Ya, sepenuhnya. Saat proyek selesai, Anda menerima kepemilikan penuh atas kode dan file desain. Situs di-deploy ke akun Vercel Anda sendiri dengan tagihan atas nama Anda, dan domain tetap atas nama Anda sejak hari pertama. Kami tidak pernah mengunci klien ke dalam sistem kami."
+        "answer": "Ya. Anda memiliki kode dan file desainnya. Kami meng-host situs Anda di tim Vercel kami agar bisa memantau dan memperbaiki masalah dengan cepat, dan jika suatu saat Anda pindah, kami menyerahkan repositori GitHub lalu memindahkannya ke akun Anda sendiri atau bekerja sama dengan developer baru Anda selama peralihan. Kode Anda tidak terkunci pada kami."
+      },
+      {
+        "category": "trust",
+        "question": "Apakah Anda akan terus menambah tagihan?",
+        "answer": "Tidak. Sebelum mulai, Anda mendapat satu lingkup kerja tertulis, satu tujuan, dan satu harga. Jika nanti kami melihat sesuatu yang layak dikerjakan, kami menuliskannya sekali beserta biayanya dan dampak yang diharapkan pada lead Anda, lalu Anda yang memutuskan. Panggilan kerja tetap membahas tujuan Anda, bukan layanan baru."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Buka menu",
     "v2_close_menu": "Tutup menu",
     "v2_rights": "Hak cipta dilindungi.",
-    "v2_services_sub": "Kami mendesain dan membangun situs, lalu meng-host dan menjaganya tetap berjalan.",
+    "v2_services_sub": "Kami mendesain dan membangun situs, melacak setiap telepon dan formulir yang dikirimkannya kepada Anda, lalu meng-host dan menjaganya tetap berjalan.",
     "v2_quiz_label": "Belum tahu harus mulai dari mana?",
     "v2_quiz_title": "Cari tahu di mana bisnis Anda kehilangan pelanggan.",
     "v2_quiz_sub": "Lima pertanyaan, satu menit. Kami tunjukkan apa yang akan kami perbaiki lebih dulu.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Pratinjau {title} di perangkat mobile",
     "alt_gallery": "Gambar galeri {n} dari {title}",
     "alt_card": "Situs web {title}, dirancang dan dibangun oleh Blok Blok Studio",
-    "meta_description": "Situs yang kami rancang untuk klien di AS, Jerman, dan Filipina, beserta hasilnya: penjualan $191 ribu, rating 5,0 di Google, dan 200% lebih banyak permintaan konsultasi.",
+    "meta_description": "Studi kasus desain web dan e-commerce untuk klien di AS, Jerman, dan Filipina: penjualan toko $191 ribu, rating 5,0 di Google, dan 200% lebih banyak konsultasi.",
     "meta_title": "Karya desain web dan studi kasus",
     "case_study_title": "Studi kasus {title}",
     "meta_keywords": "portofolio desain web, studi kasus desain web, contoh situs web, contoh toko online, situs Next.js, karya Blok Blok Studio"
@@ -338,7 +348,7 @@
     "step_5_title": "Peluncuran & Optimasi",
     "step_5_desc": "Kami meluncurkan, memantau angkanya, dan memperbaiki yang tidak berjalan.",
     "v2_label": "Layanan",
-    "v2_intro": "Satu paket, dikerjakan dengan benar. Kami mendesain dan membangun situs, lalu meng-host dan menjaganya tetap berjalan.",
+    "v2_intro": "Satu tujuan: lebih banyak telepon dan pekerjaan yang dipesan dari situs Anda. Kami mendesain dan membangun situs, melacak setiap lead yang dikirimkannya kepada Anda, lalu meng-host dan menjaganya tetap berjalan.",
     "v2_process_label": "Bagaimana proyek berjalan",
     "v2_cta_label": "Belum yakin mana yang Anda butuhkan?",
     "v2_cta": "Ikuti kuis 1 menit",
@@ -951,8 +961,8 @@
               "l": "Formulir anti-spam yang masuk langsung ke kotak masuk Anda, dengan pesan konfirmasi untuk pengunjung."
             },
             {
-              "i": "Analitik & pelacakan",
-              "l": "Google Analytics 4 dan Search Console terhubung, dengan event konversi pada formulir sehingga Anda bisa melihat apa yang dihasilkan halaman tersebut."
+              "i": "Pelacakan lead, diuji sebelum peluncuran",
+              "l": "Setiap ketukan nomor telepon, formulir, dan pemesanan dilacak di Google Analytics 4, dan Search Console terhubung. Sebelum situs tayang, kami melakukan panggilan uji dan mengirim formulir uji, sehingga sejak hari pertama Anda bisa melihat lead yang dikirimkan situs."
             },
             {
               "i": "Revisi desain (2 putaran)",
@@ -996,8 +1006,8 @@
               "l": "Meta title dan deskripsi, tag Open Graph, data terstruktur untuk bisnis Anda, sitemap XML dan robots.txt, dikirimkan ke Google Search Console saat peluncuran."
             },
             {
-              "i": "Analitik & pelacakan",
-              "l": "Google Analytics 4 dan Search Console terhubung, dengan event konversi pada formulir dan pemesanan."
+              "i": "Pelacakan lead, diuji sebelum peluncuran",
+              "l": "Setiap ketukan nomor telepon, formulir, dan pemesanan dilacak di Google Analytics 4, dan Search Console terhubung. Sebelum situs tayang, kami melakukan panggilan uji dan mengirim formulir uji, sehingga sejak hari pertama Anda bisa melihat lead yang dikirimkan situs."
             },
             {
               "i": "Revisi desain (2 putaran)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Dasbor analitik",
-              "l": "Google Analytics 4 dan Search Console terhubung, plus tampilan bulanan sederhana untuk trafik, lead, dan halaman teratas."
+              "l": "Setiap telepon, formulir, dan pemesanan dilacak dan diuji sebelum peluncuran, Google Analytics 4 dan Search Console terhubung, plus tampilan bulanan sederhana untuk trafik, lead, dan halaman teratas."
             },
             {
               "i": "Revisi desain (3 putaran)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Dasbor analitik",
-              "l": "Google Analytics 4 dengan event e-commerce, Search Console, dan tampilan bulanan untuk trafik, pesanan, dan produk teratas."
+              "l": "Setiap telepon, formulir, dan pemesanan dilacak dan diuji sebelum peluncuran, Google Analytics 4 dengan event e-commerce, Search Console, dan tampilan bulanan untuk trafik, pesanan, dan produk teratas."
             },
             {
               "i": "Revisi desain (3 putaran)",
@@ -1157,8 +1167,8 @@
               "l": "Perpanjangan otomatis sertifikat SSL dipantau. Peringatan kedaluwarsa domain 60 hari sebelumnya. Kesehatan DNS dicek setiap kuartal."
             },
             {
-              "i": "Laporan uptime + kecepatan bulanan",
-              "l": "Laporan bulanan 1 halaman: persentase uptime, rata-rata waktu muat halaman, insiden keamanan, dan tindakan yang diambil. Diserahkan tanggal 1."
+              "i": "Laporan lead + kesehatan situs bulanan",
+              "l": "Laporan bulanan 1 halaman: telepon, formulir, dan pemesanan yang dikirimkan situs kepada Anda, plus uptime, kecepatan halaman, insiden keamanan, dan tindakan yang diambil. Diserahkan tanggal 1."
             }
           ],
           "ov": [

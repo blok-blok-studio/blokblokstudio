@@ -416,7 +416,7 @@ Pod spodem jest formularz kontaktowy. Po prostu wpisz swoje dane. Trafiają pros
         },
         {
           title: 'Leady prosto do Twojego systemu pracy',
-          desc: 'Prośby o wycenę i zgłoszenia z formularza natychmiast trafiają do Twojej skrzynki i Twojego systemu zleceń. W rzemiośle zlecenie wygrywa ten, kto pierwszy oddzwoni.',
+          desc: 'Prośby o wycenę trafiają na Twój telefon i do programu do zleceń, w którym już prowadzisz firmę, z oznaczeniem, skąd przyszły. Żadnego nowego systemu do nauki, a w rzemiośle zlecenie wygrywa ten, kto pierwszy odpowie.',
         },
       ],
       caseStudy: {

@@ -289,13 +289,18 @@ const allProjects: Record<string, ProjectData> = {
 };
 
 /**
- * Case studies kept in the code but off the public site. The social and ads
- * studies stay hidden until KSK accepts the studio's information (Dec 2026):
- * the public offer is websites and e-commerce only. Set to false to publish.
+ * The public offer is websites and e-commerce only, so only case studies in
+ * these categories are shown. Everything else (Branding, Social & Ads) stays
+ * in the code but off the site. The social and ads studies wait for KSK to
+ * accept the studio's information (Dec 2026): set SHOW_SOCIAL_AND_ADS to true
+ * once it does.
  */
-const HIDE_SOCIAL_AND_ADS = true;
+const SHOW_SOCIAL_AND_ADS = false;
+const PUBLIC_CATEGORIES = new Set<string>(['Web Design', 'E-Commerce', ...(SHOW_SOCIAL_AND_ADS ? ['Social & Ads'] : [])]);
 const HIDDEN_SLUGS = new Set<string>(
-  HIDE_SOCIAL_AND_ADS ? ['sales-motivation', 'bronco-plumbing-ads', 'real-texas-properties'] : [],
+  Object.entries(allProjects)
+    .filter(([, p]) => !PUBLIC_CATEGORIES.has(p.category))
+    .map(([slug]) => slug),
 );
 
 /** Follow the nextSlug chain past hidden case studies. */

@@ -61,6 +61,11 @@
         "answer": "Fem faser: Förstudie (dina mål och din målgrupp), Strategi (en skräddarsydd plan), Design (visuella koncept och prototyper), Utveckling (modern, snabb kod) och Lansering och optimering (driftsätta, övervaka, finjustera). Du får uppdateringar varje vecka och en inspelad Loom-genomgång vid varje delmål, inga statusmöten live om du inte vill ha ett."
       },
       {
+        "category": "process",
+        "question": "Vad behöver ni från mig?",
+        "answer": "Tre saker: åtkomst, riktigt material och snabba svar. Åtkomst till din domän och din Google Business Profile. Riktiga foton och korta mobilvideor av dig och ditt arbete, eftersom riktiga ansikten väcker mer förtroende än bildbanksfoton. Svar på våra frågor och godkännanden inom två arbetsdagar. När något saknas säger vi exakt vad och varför, så att inget tyst blir stående."
+      },
+      {
         "category": "capabilities",
         "question": "Bygger ni i Next.js, WordPress eller Webflow?",
         "answer": "Som standard handkodar vi i Next.js med TypeScript och Tailwind CSS, hostat på Vercel för laddtider under en sekund. Det är därifrån snabbheten, de skräddarsydda animationerna och SEO-resultaten kommer. Om din situation kräver det, till exempel ett team som redan kör WordPress eller en marknadsföringssajt som behöver Webflows redigerare, bygger vi där också."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Äger jag koden till min webbplats?",
-        "answer": "Ja, helt och hållet. När projektet är klart får du full äganderätt till koden och designfilerna. Sajten driftsätts på ditt eget Vercel-konto med din fakturering, och domänen står i ditt namn från dag ett. Vi låser aldrig in kunder i våra system."
+        "answer": "Ja. Du äger koden och designfilerna. Vi hostar din sajt i vårt Vercel-team så att vi kan övervaka den och åtgärda problem snabbt, och om du någon gång går vidare lämnar vi över GitHub-repot och flyttar det antingen till dina egna konton eller samarbetar med din nya utvecklare under bytet. Ingen inlåsning av din kod."
+      },
+      {
+        "category": "trust",
+        "question": "Kommer ni att fortsätta lägga till saker på fakturan?",
+        "answer": "Nej. Du får en skriftlig omfattning, ett mål och ett pris innan vi börjar. Om vi ser något som är värt att göra senare skriver vi ner det en gång, med kostnaden och vad det ska göra för dina leads, och du bestämmer. Arbetsmötena handlar om ditt mål, inte om nya tjänster."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Öppna menyn",
     "v2_close_menu": "Stäng menyn",
     "v2_rights": "Alla rättigheter förbehållna.",
-    "v2_services_sub": "Vi designar och bygger sajten, sedan hostar vi den och håller den igång.",
+    "v2_services_sub": "Vi designar och bygger sajten, spårar varje samtal och formulär den ger dig, och sedan hostar vi den och håller den igång.",
     "v2_quiz_label": "Vet du inte var du ska börja?",
     "v2_quiz_title": "Ta reda på var ditt företag tappar kunder.",
     "v2_quiz_sub": "Fem frågor, en minut. Vi visar vad vi skulle åtgärda först.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Mobil förhandsvisning av {title}",
     "alt_gallery": "Galleribild {n} för {title}",
     "alt_card": "Webbplats för {title}, designad och byggd av Blok Blok Studio",
-    "meta_description": "Webbplatser vi har byggt åt kunder i USA, Tyskland och Filippinerna, och vad de gav: 191 000 $ i försäljning, 5,0 på Google, 200 % fler förfrågningar.",
+    "meta_description": "Kundcase inom webbdesign och e-handel för kunder i USA, Tyskland och Filippinerna: 191 000 $ i butiksförsäljning, 5,0 i betyg på Google, 200 % fler konsultationer.",
     "meta_title": "Webbdesignarbeten och kundcase",
     "case_study_title": "{title}: kundcase",
     "meta_keywords": "webbdesign portfolio, webbdesign kundcase, exempel på webbplatser, exempel på e-handel, Next.js webbplatser, Blok Blok Studio arbeten"
@@ -338,7 +348,7 @@
     "step_5_title": "Lansering och optimering",
     "step_5_desc": "Vi lanserar, följer siffrorna och åtgärdar det som inte fungerar.",
     "v2_label": "Tjänster",
-    "v2_intro": "Ett paket, ordentligt gjort. Vi designar och bygger sajten, sedan hostar vi den och håller den igång.",
+    "v2_intro": "Ett mål: fler samtal och bokade jobb från din webbplats. Vi designar och bygger sajten, spårar varje lead den ger dig, och sedan hostar vi den och håller den igång.",
     "v2_process_label": "Så går ett projekt till",
     "v2_cta_label": "Osäker på vad du behöver?",
     "v2_cta": "Gör 1-minutstestet",
@@ -951,8 +961,8 @@
               "l": "Ett spamskyddat formulär som landar i din inkorg, med ett bekräftelsemeddelande till besökaren."
             },
             {
-              "i": "Analys och spårning",
-              "l": "Google Analytics 4 och Search Console kopplade, med konverteringshändelser på formuläret så att du ser vad sidan ger."
+              "i": "Leadspårning, testad före lansering",
+              "l": "Varje tryck på telefonnumret, varje formulär och varje bokning spåras i Google Analytics 4, och Search Console kopplas. Före lansering ringer vi ett testsamtal och skickar ett testformulär, så att du från dag ett ser vilka leads sajten ger dig."
             },
             {
               "i": "Designrevideringar (2 rundor)",
@@ -996,8 +1006,8 @@
               "l": "Metatitlar och beskrivningar, Open Graph-taggar, strukturerad data för ditt företag, XML-sitemap och robots.txt, inskickat till Google Search Console vid lansering."
             },
             {
-              "i": "Analys och spårning",
-              "l": "Google Analytics 4 och Search Console kopplade, med konverteringshändelser på formulär och bokningar."
+              "i": "Leadspårning, testad före lansering",
+              "l": "Varje tryck på telefonnumret, varje formulär och varje bokning spåras i Google Analytics 4, och Search Console kopplas. Före lansering ringer vi ett testsamtal och skickar ett testformulär, så att du från dag ett ser vilka leads sajten ger dig."
             },
             {
               "i": "Designrevideringar (2 rundor)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Analysdashboard",
-              "l": "Google Analytics 4 och Search Console kopplade samt en enkel månadsvy över trafik, leads och toppsidor."
+              "l": "Varje samtal, formulär och bokning spåras och testas före lansering, Google Analytics 4 och Search Console kopplade samt en enkel månadsvy över trafik, leads och toppsidor."
             },
             {
               "i": "Designrevideringar (3 rundor)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Analysdashboard",
-              "l": "Google Analytics 4 med e-handelshändelser, Search Console och en månadsvy över trafik, beställningar och mest sålda produkter."
+              "l": "Varje samtal, formulär och bokning spåras och testas före lansering, Google Analytics 4 med e-handelshändelser, Search Console och en månadsvy över trafik, beställningar och mest sålda produkter."
             },
             {
               "i": "Designrevideringar (3 rundor)",
@@ -1157,8 +1167,8 @@
               "l": "Automatisk förnyelse av SSL-certifikat övervakas. Varning om domänens utgång 60 dagar i förväg. DNS-hälsa kontrolleras kvartalsvis."
             },
             {
-              "i": "Månatlig rapport om drifttid + hastighet",
-              "l": "1-sidig månadsrapport: drifttid i procent, genomsnittliga sidladdningstider, säkerhetshändelser och vidtagna åtgärder. Levereras den 1:a."
+              "i": "Månatlig rapport om leads + sajthälsa",
+              "l": "1-sidig månadsrapport: samtalen, formulären och bokningarna sajten gav dig, plus drifttid, sidhastighet, säkerhetshändelser och vidtagna åtgärder. Levereras den 1:a."
             }
           ],
           "ov": [

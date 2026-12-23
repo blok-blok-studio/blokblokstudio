@@ -416,7 +416,7 @@ Più in basso c'è un modulo di contatto. Inserite tutte le vostre informazioni.
         },
         {
           title: 'Lead direttamente nel tuo flusso di lavoro',
-          desc: 'Richieste di preventivo e messaggi di contatto arrivano all\'istante nella tua casella e nella tua pipeline di lavori. Nei mestieri artigianali, la rapidità nel rispondere a un lead è ciò che fa vincere il lavoro.',
+          desc: 'Le richieste di preventivo arrivano sul tuo telefono e nel gestionale con cui già porti avanti la tua attività, etichettate con la loro provenienza. Nessun nuovo sistema da imparare, e nei mestieri artigianali la rapidità nel rispondere a un lead è ciò che fa vincere il lavoro.',
         },
       ],
       caseStudy: {

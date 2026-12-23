@@ -416,7 +416,7 @@ Darunter finden Sie ein Kontaktformular. Tragen Sie einfach Ihre Daten ein. Die 
         },
         {
           title: 'Anfragen direkt in Ihren Arbeitsablauf',
-          desc: 'Kostenvoranschlagsanfragen und Kontaktformulare landen sofort in Ihrem Postfach und Ihrer Auftragspipeline. Im Handwerk bekommt den Auftrag, wer zuerst reagiert.',
+          desc: 'Anfragen für Kostenvoranschläge landen auf Ihrem Handy und in der Auftragssoftware, mit der Sie Ihren Betrieb bereits führen, markiert mit ihrer Herkunft. Kein neues System, das Sie lernen müssen, und im Handwerk bekommt den Auftrag, wer zuerst reagiert.',
         },
       ],
       caseStudy: {

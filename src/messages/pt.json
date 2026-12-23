@@ -61,6 +61,11 @@
         "answer": "Cinco fases: Descoberta (seus objetivos e público), Estratégia (um roteiro sob medida), Design (conceitos visuais e protótipos), Desenvolvimento (código moderno e performático) e Lançamento e Otimização (publicar, monitorar, refinar). Você recebe atualizações semanais e um vídeo explicativo no Loom a cada etapa, sem reuniões de status ao vivo, a menos que você queira."
       },
       {
+        "category": "process",
+        "question": "Do que vocês precisam de mim?",
+        "answer": "Três coisas: acessos, material real e respostas rápidas. Acesso ao seu domínio e ao seu Perfil da Empresa no Google. Fotos reais e vídeos curtos gravados no celular, de você e do seu trabalho, porque rostos reais conquistam mais confiança do que fotos de banco de imagens. Respostas às nossas perguntas e aprovações em até dois dias úteis. Quando falta algo, dizemos exatamente o quê e por quê, para que nada fique parado sem ninguém perceber."
+      },
+      {
         "category": "capabilities",
         "question": "Vocês constroem sites em Next.js, WordPress ou Webflow?",
         "answer": "Por padrão, codificamos à mão em Next.js com TypeScript e Tailwind CSS, com hospedagem na Vercel para carregamento em menos de um segundo. É daí que vêm a velocidade, as animações personalizadas e os resultados de SEO. Se a sua situação pedir, por exemplo uma equipe que já usa WordPress ou um site de marketing que precisa do editor do Webflow, também construímos nessas plataformas."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "O código do meu site é meu?",
-        "answer": "Sim, totalmente. Ao final do projeto você recebe a propriedade completa do código e dos arquivos de design. O site é publicado na sua própria conta Vercel, com a cobrança em seu nome, e o domínio fica no seu nome desde o primeiro dia. Nunca prendemos clientes aos nossos sistemas."
+        "answer": "Sim. O código e os arquivos de design são seus. Hospedamos o seu site no nosso time na Vercel para monitorá-lo e corrigir problemas rápido, e se um dia você quiser seguir outro caminho, entregamos o repositório do GitHub e o transferimos para as suas próprias contas ou trabalhamos com o seu novo desenvolvedor durante a troca. Seu código não fica preso a nós."
+      },
+      {
+        "category": "trust",
+        "question": "Vocês vão ficar adicionando coisas à conta?",
+        "answer": "Não. Antes de começar, você recebe um escopo por escrito, um objetivo e um preço. Se depois virmos algo que valha a pena, descrevemos uma única vez, com o custo e o que isso deve trazer para os seus leads, e você decide. As reuniões de trabalho ficam focadas no seu objetivo, não em novos serviços."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Abrir menu",
     "v2_close_menu": "Fechar menu",
     "v2_rights": "Todos os direitos reservados.",
-    "v2_services_sub": "Projetamos e construímos o site, depois hospedamos e mantemos tudo funcionando.",
+    "v2_services_sub": "Projetamos e construímos o site, rastreamos cada ligação e cada formulário que ele envia para você, depois hospedamos e mantemos tudo funcionando.",
     "v2_quiz_label": "Não sabe por onde começar?",
     "v2_quiz_title": "Descubra onde o seu negócio está perdendo clientes.",
     "v2_quiz_sub": "Cinco perguntas, um minuto. Mostramos o que corrigiríamos primeiro.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Prévia mobile de {title}",
     "alt_gallery": "Imagem {n} da galeria de {title}",
     "alt_card": "Site de {title}, criado e desenvolvido pela Blok Blok Studio",
-    "meta_description": "Sites que criámos para clientes nos EUA, na Alemanha e nas Filipinas, com os resultados: 191 mil dólares em vendas, 5,0 no Google e 200% mais pedidos de consulta.",
+    "meta_description": "Estudos de caso de web design e e-commerce para clientes nos EUA, na Alemanha e nas Filipinas: 191 mil dólares em vendas na loja, nota 5,0 no Google e 200% mais consultas.",
     "meta_title": "Trabalhos de web design e estudos de caso",
     "case_study_title": "{title}: estudo de caso",
     "meta_keywords": "portfólio de web design, estudos de caso de web design, exemplos de sites, exemplos de lojas virtuais, sites em Next.js, trabalhos Blok Blok Studio"
@@ -338,7 +348,7 @@
     "step_5_title": "Lançamento e Otimização",
     "step_5_desc": "Lançamos, acompanhamos os números e corrigimos o que não está funcionando.",
     "v2_label": "Serviços",
-    "v2_intro": "Um pacote, feito como deve ser. Projetamos e construímos o site, depois hospedamos e mantemos tudo funcionando.",
+    "v2_intro": "Um objetivo: mais ligações e serviços agendados pelo seu site. Projetamos e construímos o site, rastreamos cada lead que ele envia para você, depois hospedamos e mantemos tudo funcionando.",
     "v2_process_label": "Como um projeto funciona",
     "v2_cta_label": "Não sabe do que precisa?",
     "v2_cta": "Fazer o quiz de 1 minuto",
@@ -951,8 +961,8 @@
               "l": "Um formulário protegido contra spam que chega na sua caixa de entrada, com uma mensagem de confirmação para o visitante."
             },
             {
-              "i": "Analytics e rastreamento",
-              "l": "Google Analytics 4 e Search Console conectados, com eventos de conversão no formulário para você ver o que a página gera."
+              "i": "Rastreamento de leads, testado antes do lançamento",
+              "l": "Cada toque no telefone, cada formulário e cada agendamento é rastreado no Google Analytics 4, e o Search Console fica conectado. Antes de colocar no ar, fazemos uma ligação de teste e enviamos um formulário de teste, para que desde o primeiro dia você veja os leads que o site envia."
             },
             {
               "i": "Revisões de design (2 rodadas)",
@@ -996,8 +1006,8 @@
               "l": "Meta títulos e descrições, tags Open Graph, dados estruturados do seu negócio, sitemap XML e robots.txt, enviados ao Google Search Console no lançamento."
             },
             {
-              "i": "Analytics e rastreamento",
-              "l": "Google Analytics 4 e Search Console conectados, com eventos de conversão em formulários e agendamentos."
+              "i": "Rastreamento de leads, testado antes do lançamento",
+              "l": "Cada toque no telefone, cada formulário e cada agendamento é rastreado no Google Analytics 4, e o Search Console fica conectado. Antes de colocar no ar, fazemos uma ligação de teste e enviamos um formulário de teste, para que desde o primeiro dia você veja os leads que o site envia."
             },
             {
               "i": "Revisões de design (2 rodadas)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Dashboard de analytics",
-              "l": "Google Analytics 4 e Search Console conectados e uma visão mensal simples de tráfego, leads e páginas mais acessadas."
+              "l": "Cada ligação, formulário e agendamento rastreado e testado antes do lançamento, Google Analytics 4 e Search Console conectados e uma visão mensal simples de tráfego, leads e páginas mais acessadas."
             },
             {
               "i": "Revisões de design (3 rodadas)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Dashboard de analytics",
-              "l": "Google Analytics 4 com eventos de e-commerce, Search Console e uma visão mensal de tráfego, pedidos e produtos mais vendidos."
+              "l": "Cada ligação, formulário e agendamento rastreado e testado antes do lançamento, Google Analytics 4 com eventos de e-commerce, Search Console e uma visão mensal de tráfego, pedidos e produtos mais vendidos."
             },
             {
               "i": "Revisões de design (3 rodadas)",
@@ -1157,8 +1167,8 @@
               "l": "Renovação automática do certificado SSL monitorada. Avisos de expiração do domínio com 60 dias de antecedência. Saúde do DNS verificada trimestralmente."
             },
             {
-              "i": "Relatório mensal de disponibilidade + velocidade",
-              "l": "Relatório mensal de 1 página: percentual de disponibilidade, tempos médios de carregamento, eventos de segurança e ações tomadas. Entregue no dia 1."
+              "i": "Relatório mensal de leads + saúde do site",
+              "l": "Relatório mensal de 1 página: as ligações, formulários e agendamentos que o site enviou para você, além de disponibilidade, velocidade das páginas, eventos de segurança e ações tomadas. Entregue no dia 1."
             }
           ],
           "ov": [

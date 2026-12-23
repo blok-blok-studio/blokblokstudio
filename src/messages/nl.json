@@ -61,6 +61,11 @@
         "answer": "Vijf fases: Verkenning (je doelen en doelgroep), Strategie (een routekaart op maat), Ontwerp (visuele concepten en prototypes), Ontwikkeling (moderne, snelle code) en Lancering en optimalisatie (live zetten, monitoren, verfijnen). Je krijgt wekelijkse updates en bij elke mijlpaal een Loom-walkthrough, geen live statusmeetings tenzij je die wilt."
       },
       {
+        "category": "process",
+        "question": "Wat hebben jullie van mij nodig?",
+        "answer": "Drie dingen: toegang, echt materiaal en snelle antwoorden. Toegang tot je domein en je Google-bedrijfsprofiel. Echte foto's en korte telefoonvideo's van jou en je werk, want echte gezichten wekken meer vertrouwen dan stockfoto's. Antwoorden op onze vragen en akkoord binnen twee werkdagen. Ontbreekt er iets, dan vertellen we je precies wat en waarom, zodat niets ongemerkt blijft liggen."
+      },
+      {
         "category": "capabilities",
         "question": "Bouwen jullie in Next.js, WordPress of Webflow?",
         "answer": "Standaard coderen we met de hand in Next.js met TypeScript en Tailwind CSS, gehost op Vercel voor laadtijden onder een seconde. Daar komen de snelheid, de custom animaties en de SEO-resultaten vandaan. Als jouw situatie erom vraagt, bijvoorbeeld een team dat al op WordPress draait of een marketingsite die de editor van Webflow nodig heeft, bouwen we ook daar."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Ben ik eigenaar van mijn websitecode?",
-        "answer": "Ja, volledig. Bij oplevering krijg je het volledige eigendom van de code en designbestanden. De site wordt uitgerold op je eigen Vercel-account, op jouw factuur, en het domein staat vanaf dag één op jouw naam. We sluiten klanten nooit op in onze systemen."
+        "answer": "Ja. De code en designbestanden zijn van jou. We hosten je site in ons Vercel-team, zodat we hem kunnen monitoren en problemen snel kunnen oplossen. Ga je ooit verder zonder ons, dan dragen we de GitHub-repository over en zetten we die op je eigen accounts, of we werken tijdens de overstap samen met je nieuwe developer. Geen lock-in op je code."
+      },
+      {
+        "category": "trust",
+        "question": "Komen er steeds nieuwe dingen op de rekening?",
+        "answer": "Nee. Voordat we beginnen krijg je één schriftelijke scope, één doel en één prijs. Zien we later iets dat de moeite waard is, dan schrijven we het één keer uit, met de kosten en wat het voor je leads moet opleveren, en jij beslist. Werkoverleggen gaan over jouw doel, niet over nieuwe diensten."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Menu openen",
     "v2_close_menu": "Menu sluiten",
     "v2_rights": "Alle rechten voorbehouden.",
-    "v2_services_sub": "Wij ontwerpen en bouwen de site, hosten hem en houden hem draaiend.",
+    "v2_services_sub": "Wij ontwerpen en bouwen de site, meten elk telefoontje en elk formulier dat hij je oplevert, en hosten hem daarna en houden hem draaiend.",
     "v2_quiz_label": "Weet je niet waar je moet beginnen?",
     "v2_quiz_title": "Ontdek waar je bedrijf klanten verliest.",
     "v2_quiz_sub": "Vijf vragen, één minuut. We laten zien wat wij als eerste zouden aanpakken.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Mobiele preview van {title}",
     "alt_gallery": "Galerijafbeelding {n} van {title}",
     "alt_card": "Website van {title}, ontworpen en gebouwd door Blok Blok Studio",
-    "meta_description": "Websites die we bouwden voor klanten in de VS, Duitsland en de Filipijnen, en wat ze opleverden: $191k aan omzet, 5,0 op Google, 200% meer aanvragen.",
+    "meta_description": "Webdesign- en e-commercecases voor klanten in de VS, Duitsland en de Filipijnen: $191k aan webshopomzet, een 5,0 op Google, 200% meer adviesgesprekken.",
     "meta_title": "Webdesign-werk en cases",
     "case_study_title": "{title}: case",
     "meta_keywords": "webdesign portfolio, webdesign cases, voorbeelden van websites, voorbeelden van webshops, Next.js websites, werk van Blok Blok Studio"
@@ -338,7 +348,7 @@
     "step_5_title": "Lancering en optimalisatie",
     "step_5_desc": "We lanceren, houden de cijfers in de gaten en repareren wat niet werkt.",
     "v2_label": "Diensten",
-    "v2_intro": "Eén pakket, zoals het hoort. Wij ontwerpen en bouwen de site, hosten hem en houden hem draaiend.",
+    "v2_intro": "Eén doel: meer telefoontjes en geboekte opdrachten via je website. Wij ontwerpen en bouwen de site, meten elke lead die hij je oplevert, en hosten hem daarna en houden hem draaiend.",
     "v2_process_label": "Hoe een project verloopt",
     "v2_cta_label": "Weet je niet wat je nodig hebt?",
     "v2_cta": "Doe de quiz van 1 minuut",
@@ -951,8 +961,8 @@
               "l": "Een spambeveiligd formulier dat in je inbox landt, met een bevestigingsbericht voor de bezoeker."
             },
             {
-              "i": "Analytics en tracking",
-              "l": "Google Analytics 4 en Search Console gekoppeld, met conversie-events op het formulier zodat je ziet wat de pagina oplevert."
+              "i": "Leadtracking, getest vóór de lancering",
+              "l": "Elke tik op het telefoonnummer, elk formulier en elke boeking wordt gemeten in Google Analytics 4, en Search Console is gekoppeld. Vóór de livegang doen we een testoproep en sturen we een testformulier, zodat je vanaf dag één ziet welke leads de site je oplevert."
             },
             {
               "i": "Designrevisies (2 rondes)",
@@ -996,8 +1006,8 @@
               "l": "Metatitels en -beschrijvingen, Open Graph-tags, gestructureerde data voor je bedrijf, XML-sitemap en robots.txt, bij livegang ingediend bij Google Search Console."
             },
             {
-              "i": "Analytics en tracking",
-              "l": "Google Analytics 4 en Search Console gekoppeld, met conversie-events op formulieren en boekingen."
+              "i": "Leadtracking, getest vóór de lancering",
+              "l": "Elke tik op het telefoonnummer, elk formulier en elke boeking wordt gemeten in Google Analytics 4, en Search Console is gekoppeld. Vóór de livegang doen we een testoproep en sturen we een testformulier, zodat je vanaf dag één ziet welke leads de site je oplevert."
             },
             {
               "i": "Designrevisies (2 rondes)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Analyticsdashboard",
-              "l": "Google Analytics 4 en Search Console gekoppeld en een eenvoudig maandoverzicht van verkeer, leads en toppagina's."
+              "l": "Elk telefoontje, elk formulier en elke boeking gemeten en getest vóór de lancering, Google Analytics 4 en Search Console gekoppeld en een eenvoudig maandoverzicht van verkeer, leads en toppagina's."
             },
             {
               "i": "Designrevisies (3 rondes)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Analyticsdashboard",
-              "l": "Google Analytics 4 met e-commerce-events, Search Console en een maandoverzicht van verkeer, bestellingen en topproducten."
+              "l": "Elk telefoontje, elk formulier en elke boeking gemeten en getest vóór de lancering, Google Analytics 4 met e-commerce-events, Search Console en een maandoverzicht van verkeer, bestellingen en topproducten."
             },
             {
               "i": "Designrevisies (3 rondes)",
@@ -1157,8 +1167,8 @@
               "l": "Automatische vernieuwing van het SSL-certificaat gemonitord. Waarschuwing 60 dagen vóór het verlopen van het domein. DNS-gezondheid per kwartaal gecontroleerd."
             },
             {
-              "i": "Maandelijks uptime- + snelheidsrapport",
-              "l": "Maandrapport van 1 pagina: uptimepercentage, gemiddelde laadtijden, beveiligingsgebeurtenissen en ondernomen acties. Geleverd op de 1e."
+              "i": "Maandelijks leads- + gezondheidsrapport",
+              "l": "Maandrapport van 1 pagina: de telefoontjes, formulieren en boekingen die de site je heeft opgeleverd, plus uptime, paginasnelheid, beveiligingsgebeurtenissen en ondernomen acties. Geleverd op de 1e."
             }
           ],
           "ov": [

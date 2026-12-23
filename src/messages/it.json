@@ -61,6 +61,11 @@
         "answer": "Cinque fasi: Analisi (i tuoi obiettivi e il tuo pubblico), Strategia (una roadmap su misura), Design (concept visivi e prototipi), Sviluppo (codice moderno e performante) e Lancio e Ottimizzazione (messa online, monitoraggio, perfezionamento). Ricevi aggiornamenti settimanali e un video Loom di spiegazione a ogni milestone, nessuna riunione di avanzamento dal vivo a meno che tu non la voglia."
       },
       {
+        "category": "process",
+        "question": "Di cosa avete bisogno da me?",
+        "answer": "Tre cose: accessi, materiale vero e risposte rapide. Accesso al tuo dominio e al tuo Profilo dell'attività su Google. Foto vere e brevi video girati col telefono, di te e del tuo lavoro, perché i volti veri conquistano più fiducia delle foto stock. Risposte alle nostre domande e approvazioni entro due giorni lavorativi. Quando manca qualcosa, ti diciamo esattamente cosa e perché, così niente si blocca in silenzio."
+      },
+      {
         "category": "capabilities",
         "question": "Costruite siti web in Next.js, WordPress o Webflow?",
         "answer": "Di default scriviamo il codice a mano in Next.js con TypeScript e Tailwind CSS, con hosting su Vercel per tempi di caricamento inferiori al secondo. È da lì che arrivano la velocità, le animazioni personalizzate e i risultati SEO. Se la tua situazione lo richiede, per esempio un team che lavora già con WordPress o un sito marketing che ha bisogno dell'editor di Webflow, costruiamo anche lì."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Il codice del mio sito è di mia proprietà?",
-        "answer": "Sì, completamente. Al termine del progetto ricevi la piena proprietà del codice e dei file di design. Il sito viene pubblicato sul tuo account Vercel, con fatturazione a tuo nome, e il dominio resta intestato a te dal primo giorno. Non vincoliamo mai i clienti ai nostri sistemi."
+        "answer": "Sì. Il codice e i file di design sono tuoi. Ospitiamo il tuo sito sul nostro team Vercel per poterlo monitorare e risolvere i problemi in fretta, e se un giorno decidi di cambiare, ti consegniamo il repository GitHub e lo trasferiamo sui tuoi account oppure lavoriamo con il tuo nuovo sviluppatore durante il passaggio. Nessun vincolo sul tuo codice."
+      },
+      {
+        "category": "trust",
+        "question": "Continuerete ad aggiungere voci al conto?",
+        "answer": "No. Prima di iniziare ricevi un perimetro scritto, un obiettivo e un prezzo. Se più avanti notiamo qualcosa che vale la pena fare, lo mettiamo per iscritto una sola volta, con il costo e quello che dovrebbe portare ai tuoi lead, e decidi tu. Le call di lavoro restano sul tuo obiettivo, non su nuovi servizi."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Apri il menu",
     "v2_close_menu": "Chiudi il menu",
     "v2_rights": "Tutti i diritti riservati.",
-    "v2_services_sub": "Progettiamo e costruiamo il sito, poi lo ospitiamo e lo teniamo in funzione.",
+    "v2_services_sub": "Progettiamo e costruiamo il sito, tracciamo ogni chiamata e ogni modulo che ti porta, poi lo ospitiamo e lo teniamo in funzione.",
     "v2_quiz_label": "Non sai da dove iniziare?",
     "v2_quiz_title": "Scopri dove la tua attività sta perdendo clienti.",
     "v2_quiz_sub": "Cinque domande, un minuto. Ti mostriamo cosa sistemeremmo per primo.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Anteprima mobile di {title}",
     "alt_gallery": "Immagine {n} della galleria di {title}",
     "alt_card": "Sito web di {title}, progettato e sviluppato da Blok Blok Studio",
-    "meta_description": "Siti che abbiamo progettato per clienti negli Stati Uniti, in Germania e nelle Filippine, con i risultati: 191.000 $ di vendite, 5,0 su Google, il 200% di richieste in più.",
+    "meta_description": "Casi studio di web design ed e-commerce per clienti negli Stati Uniti, in Germania e nelle Filippine: 191.000 $ di vendite online, valutazione 5,0 su Google, il 200% di consulenze in più.",
     "meta_title": "Lavori di web design e casi studio",
     "case_study_title": "{title}: caso studio",
     "meta_keywords": "portfolio web design, casi studio web design, esempi di siti web, esempi di e-commerce, siti Next.js, lavori Blok Blok Studio"
@@ -338,7 +348,7 @@
     "step_5_title": "Lancio e ottimizzazione",
     "step_5_desc": "Mettiamo online, teniamo d'occhio i numeri e sistemiamo ciò che non funziona.",
     "v2_label": "Servizi",
-    "v2_intro": "Un pacchetto unico, fatto come si deve. Progettiamo e costruiamo il sito, poi lo ospitiamo e lo teniamo in funzione.",
+    "v2_intro": "Un obiettivo: più chiamate e più lavori prenotati dal tuo sito. Progettiamo e costruiamo il sito, tracciamo ogni lead che ti porta, poi lo ospitiamo e lo teniamo in funzione.",
     "v2_process_label": "Come si svolge un progetto",
     "v2_cta_label": "Non sai quale ti serve?",
     "v2_cta": "Fai il quiz da 1 minuto",
@@ -951,8 +961,8 @@
               "l": "Un modulo protetto dallo spam che arriva nella tua casella di posta, con un messaggio di conferma per il visitatore."
             },
             {
-              "i": "Analytics e tracciamento",
-              "l": "Google Analytics 4 e Search Console collegati, con eventi di conversione sul modulo così puoi vedere cosa produce la pagina."
+              "i": "Tracciamento dei lead, testato prima del lancio",
+              "l": "Ogni tocco sul numero di telefono, ogni modulo e ogni prenotazione viene tracciato in Google Analytics 4, e Search Console è collegato. Prima della messa online facciamo una chiamata di prova e inviamo un modulo di prova, così dal primo giorno vedi i lead che il sito ti porta."
             },
             {
               "i": "Revisioni del design (2 round)",
@@ -996,8 +1006,8 @@
               "l": "Meta title e description, tag Open Graph, dati strutturati per la tua attività, sitemap XML e robots.txt, inviati a Google Search Console al lancio."
             },
             {
-              "i": "Analytics e tracciamento",
-              "l": "Google Analytics 4 e Search Console collegati, con eventi di conversione su moduli e prenotazioni."
+              "i": "Tracciamento dei lead, testato prima del lancio",
+              "l": "Ogni tocco sul numero di telefono, ogni modulo e ogni prenotazione viene tracciato in Google Analytics 4, e Search Console è collegato. Prima della messa online facciamo una chiamata di prova e inviamo un modulo di prova, così dal primo giorno vedi i lead che il sito ti porta."
             },
             {
               "i": "Revisioni del design (2 round)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Dashboard analytics",
-              "l": "Google Analytics 4 e Search Console collegati, più una semplice vista mensile di traffico, lead e pagine più visitate."
+              "l": "Ogni chiamata, modulo e prenotazione tracciati e testati prima del lancio, Google Analytics 4 e Search Console collegati, più una semplice vista mensile di traffico, lead e pagine più visitate."
             },
             {
               "i": "Revisioni del design (3 round)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Dashboard analytics",
-              "l": "Google Analytics 4 con eventi e-commerce, Search Console e una vista mensile di traffico, ordini e prodotti più venduti."
+              "l": "Ogni chiamata, modulo e prenotazione tracciati e testati prima del lancio, Google Analytics 4 con eventi e-commerce, Search Console e una vista mensile di traffico, ordini e prodotti più venduti."
             },
             {
               "i": "Revisioni del design (3 round)",
@@ -1157,8 +1167,8 @@
               "l": "Rinnovo automatico del certificato SSL monitorato. Avvisi di scadenza del dominio con 60 giorni di anticipo. Stato del DNS controllato ogni trimestre."
             },
             {
-              "i": "Report mensile uptime + velocità",
-              "l": "Report mensile di 1 pagina: percentuale di uptime, tempi medi di caricamento, eventi di sicurezza e azioni intraprese. Consegnato il 1° del mese."
+              "i": "Report mensile lead + stato del sito",
+              "l": "Report mensile di 1 pagina: le chiamate, i moduli e le prenotazioni che il sito ti ha portato, più uptime, velocità delle pagine, eventi di sicurezza e azioni intraprese. Consegnato il 1° del mese."
             }
           ],
           "ov": [

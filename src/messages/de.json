@@ -61,6 +61,11 @@
         "answer": "Fünf Phasen: Analyse (Ihre Ziele und Zielgruppe), Strategie (ein maßgeschneiderter Fahrplan), Design (visuelle Konzepte und Prototypen), Entwicklung (moderner, performanter Code) und Launch & Optimierung (live gehen, beobachten, verfeinern). Sie bekommen wöchentliche Updates und zu jedem Meilenstein ein Loom-Video, keine Statusmeetings, außer Sie wünschen sie."
       },
       {
+        "category": "process",
+        "question": "Was brauchen Sie von mir?",
+        "answer": "Drei Dinge: Zugänge, echtes Material und schnelle Antworten. Zugang zu Ihrer Domain und Ihrem Google Unternehmensprofil. Echte Fotos und kurze Handyvideos von Ihnen und Ihrer Arbeit, denn echte Gesichter schaffen mehr Vertrauen als Stockfotos. Antworten auf unsere Fragen und Freigaben innerhalb von zwei Werktagen. Wenn etwas fehlt, sagen wir Ihnen genau, was und warum, damit nichts unbemerkt ins Stocken gerät."
+      },
+      {
         "category": "capabilities",
         "question": "Bauen Sie mit Next.js, WordPress oder Webflow?",
         "answer": "Standardmäßig programmieren wir von Hand in Next.js mit TypeScript und Tailwind CSS, gehostet auf Vercel mit Ladezeiten unter einer Sekunde. Daher kommen die Geschwindigkeit, die individuellen Animationen und die SEO-Ergebnisse. Wenn Ihre Situation es verlangt, etwa ein Team, das bereits mit WordPress arbeitet, oder eine Marketing-Website, die den Webflow-Editor braucht, bauen wir auch dort."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Gehört mir der Code meiner Website?",
-        "answer": "Ja, vollständig. Nach Projektabschluss erhalten Sie das komplette Eigentum an Code und Designdateien. Die Website läuft in Ihrem eigenen Vercel-Konto auf Ihre Rechnung, und die Domain läuft von Tag eins auf Ihren Namen. Wir binden niemanden an unsere Systeme."
+        "answer": "Ja. Code und Designdateien gehören Ihnen. Wir hosten Ihre Seite in unserem Vercel-Team, damit wir sie überwachen und Probleme schnell beheben können. Falls Sie irgendwann weiterziehen, übergeben wir das GitHub-Repository und ziehen es entweder in Ihre eigenen Konten um oder begleiten Ihren neuen Entwickler durch den Wechsel. Kein Lock-in bei Ihrem Code."
+      },
+      {
+        "category": "trust",
+        "question": "Kommen laufend neue Posten auf die Rechnung?",
+        "answer": "Nein. Bevor wir starten, bekommen Sie einen schriftlichen Leistungsumfang, ein Ziel und einen Preis. Wenn wir später etwas entdecken, das sich lohnt, schreiben wir es einmal auf, mit den Kosten und dem, was es für Ihre Anfragen bringen soll, und Sie entscheiden. In unseren Arbeitsgesprächen geht es um Ihr Ziel, nicht um neue Leistungen."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Menü öffnen",
     "v2_close_menu": "Menü schließen",
     "v2_rights": "Alle Rechte vorbehalten.",
-    "v2_services_sub": "Wir gestalten und bauen die Seite, hosten sie und halten sie am Laufen.",
+    "v2_services_sub": "Wir gestalten und bauen die Seite, erfassen jeden Anruf und jedes Formular, das sie Ihnen bringt, und hosten sie danach und halten sie am Laufen.",
     "v2_quiz_label": "Sie wissen nicht, wo Sie anfangen sollen?",
     "v2_quiz_title": "Finden Sie heraus, wo Ihr Unternehmen Kunden verliert.",
     "v2_quiz_sub": "Fünf Fragen, eine Minute. Wir zeigen Ihnen, was wir zuerst anpacken würden.",
@@ -218,7 +228,7 @@
     "alt_mobile_preview": "Mobile Vorschau von {title}",
     "alt_gallery": "Galeriebild {n} von {title}",
     "alt_card": "Website von {title}, gestaltet und entwickelt von Blok Blok Studio",
-    "meta_description": "Websites, die wir für Kunden in den USA, Deutschland und den Philippinen gebaut haben, mit Ergebnissen: 191.000 $ Shop-Umsatz, 5,0 bei Google, 200 % mehr Anfragen.",
+    "meta_description": "Webdesign- und E-Commerce-Fallstudien für Kunden in den USA, Deutschland und den Philippinen: 191.000 $ Shop-Umsatz, eine Google-Bewertung von 5,0, 200 % mehr Beratungsanfragen.",
     "meta_title": "Webdesign-Projekte und Fallstudien",
     "case_study_title": "{title}: Fallstudie",
     "meta_keywords": "Webdesign Portfolio, Webdesign Fallstudien, Website Beispiele, Onlineshop Beispiele, Next.js Websites, Blok Blok Studio Projekte"
@@ -338,7 +348,7 @@
     "step_5_title": "Launch & Optimierung",
     "step_5_desc": "Wir gehen live, beobachten die Zahlen und beheben, was nicht funktioniert.",
     "v2_label": "Leistungen",
-    "v2_intro": "Ein Paket, richtig gemacht: Wir gestalten und bauen Ihre Seite, hosten sie und halten sie am Laufen.",
+    "v2_intro": "Ein Ziel: mehr Anrufe und gebuchte Aufträge über Ihre Website. Wir gestalten und bauen die Seite, erfassen jede Anfrage, die sie Ihnen bringt, und hosten sie danach und halten sie am Laufen.",
     "v2_process_label": "So läuft ein Projekt ab",
     "v2_cta_label": "Unsicher, was Sie brauchen?",
     "v2_cta": "1-Minuten-Quiz starten",
@@ -951,8 +961,8 @@
               "l": "Ein spamgeschütztes Formular, das in Ihrem Posteingang landet, mit Bestätigungsnachricht für den Besucher."
             },
             {
-              "i": "Analytics & Tracking",
-              "l": "Google Analytics 4 und Search Console verbunden, mit Conversion-Events auf dem Formular, damit Sie sehen, was die Seite bringt."
+              "i": "Lead-Tracking, vor dem Launch getestet",
+              "l": "Jeder Tipp auf die Telefonnummer, jedes Formular und jede Buchung wird in Google Analytics 4 erfasst, und die Search Console ist verbunden. Vor dem Go-live machen wir einen Testanruf und senden ein Testformular ab, damit Sie ab dem ersten Tag sehen, welche Anfragen die Seite Ihnen bringt."
             },
             {
               "i": "Design-Korrekturen (2 Runden)",
@@ -996,8 +1006,8 @@
               "l": "Meta-Titel und -Beschreibungen, Open-Graph-Tags, strukturierte Daten für Ihr Unternehmen, XML-Sitemap und robots.txt, beim Launch bei der Google Search Console eingereicht."
             },
             {
-              "i": "Analytics & Tracking",
-              "l": "Google Analytics 4 und Search Console verbunden, mit Conversion-Events auf Formularen und Buchungen."
+              "i": "Lead-Tracking, vor dem Launch getestet",
+              "l": "Jeder Tipp auf die Telefonnummer, jedes Formular und jede Buchung wird in Google Analytics 4 erfasst, und die Search Console ist verbunden. Vor dem Go-live machen wir einen Testanruf und senden ein Testformular ab, damit Sie ab dem ersten Tag sehen, welche Anfragen die Seite Ihnen bringt."
             },
             {
               "i": "Design-Korrekturen (2 Runden)",
@@ -1051,7 +1061,7 @@
             },
             {
               "i": "Analytics-Dashboard",
-              "l": "Google Analytics 4 und Search Console verbunden sowie eine einfache Monatsübersicht zu Traffic, Leads und Top-Seiten."
+              "l": "Jeder Anruf, jedes Formular und jede Buchung erfasst und vor dem Launch getestet, Google Analytics 4 und Search Console verbunden sowie eine einfache Monatsübersicht zu Traffic, Leads und Top-Seiten."
             },
             {
               "i": "Design-Korrekturen (3 Runden)",
@@ -1105,7 +1115,7 @@
             },
             {
               "i": "Analytics-Dashboard",
-              "l": "Google Analytics 4 mit E-Commerce-Events, Search Console und eine Monatsübersicht zu Traffic, Bestellungen und Top-Produkten."
+              "l": "Jeder Anruf, jedes Formular und jede Buchung erfasst und vor dem Launch getestet, Google Analytics 4 mit E-Commerce-Events, Search Console und eine Monatsübersicht zu Traffic, Bestellungen und Top-Produkten."
             },
             {
               "i": "Design-Korrekturen (3 Runden)",
@@ -1157,8 +1167,8 @@
               "l": "Automatische SSL-Erneuerung überwacht. Warnung 60 Tage vor Ablauf der Domain. DNS quartalsweise geprüft."
             },
             {
-              "i": "Monatlicher Uptime- + Speed-Bericht",
-              "l": "1-seitiger Monatsbericht: Verfügbarkeit in Prozent, durchschnittliche Ladezeiten, Sicherheitsereignisse und durchgeführte Maßnahmen. Lieferung am 1. des Monats."
+              "i": "Monatlicher Lead- + Zustandsbericht",
+              "l": "1-seitiger Monatsbericht: die Anrufe, Formulare und Buchungen, die die Seite Ihnen gebracht hat, dazu Verfügbarkeit, Ladezeit, Sicherheitsereignisse und durchgeführte Maßnahmen. Lieferung am 1. des Monats."
             }
           ],
           "ov": [
