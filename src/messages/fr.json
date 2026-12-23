@@ -128,7 +128,7 @@
     "v2_services_label": "Ce que nous faisons",
     "v2_services_link": "Tous les services",
     "v2_work_label": "Réalisations choisies",
-    "v2_work_link": "Tous les projets",
+    "v2_work_link": "Toutes les réalisations",
     "v2_result_coach_luki": "Les clients réservent et paient sur le site. Le SEO local attire les Berlinois qui cherchent un coach.",
     "v2_result_bronco_plumbing": "$300k+ sur la première année. 5,0 étoiles sur 66 avis Google.",
     "v2_result_coach_kofi": "Demandes de consultation en hausse de 200 % après le lancement.",
@@ -217,7 +217,11 @@
     "alt_live_preview": "Aperçu en direct de {title}",
     "alt_mobile_preview": "Aperçu mobile de {title}",
     "alt_gallery": "Image {n} de la galerie de {title}",
-    "meta_description": "Les sites que nous avons conçus pour des clients aux États-Unis, en Allemagne et aux Philippines, et leurs résultats : 191 000 $ de ventes, 5,0 sur Google, 200 % de demandes en plus."
+    "alt_card": "Site web de {title}, conçu et développé par Blok Blok Studio",
+    "meta_description": "Les sites que nous avons conçus pour des clients aux États-Unis, en Allemagne et aux Philippines, et leurs résultats : 191 000 $ de ventes, 5,0 sur Google, 200 % de demandes en plus.",
+    "meta_title": "Réalisations et études de cas en web design",
+    "case_study_title": "{title} : étude de cas",
+    "meta_keywords": "portfolio web design, études de cas web design, exemples de sites web, exemples de sites e-commerce, sites Next.js, réalisations Blok Blok Studio"
   },
   "about": {
     "title": "À propos de nous",

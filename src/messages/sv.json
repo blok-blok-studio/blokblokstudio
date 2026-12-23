@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Hem",
-    "projects": "Projekt",
+    "projects": "Arbeten",
     "about": "Om oss",
     "services": "Tjänster",
     "pricing": "Priser",
@@ -128,7 +128,7 @@
     "v2_services_label": "Det vi gör",
     "v2_services_link": "Alla tjänster",
     "v2_work_label": "Utvalda arbeten",
-    "v2_work_link": "Alla projekt",
+    "v2_work_link": "Alla arbeten",
     "v2_result_coach_luki": "Kunderna bokar och betalar via sajten. Lokal SEO drar in Berlinbor som söker.",
     "v2_result_bronco_plumbing": "Över 300 000 $ under det första året. 5,0 stjärnor över 66 Google-recensioner.",
     "v2_result_coach_kofi": "Konsultationsförfrågningarna ökade 200 % efter lanseringen.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, kreativ techstudio"
   },
   "projects": {
-    "title": "Våra projekt",
+    "title": "Våra arbeten",
     "subtitle": "Varje sajt vi har levererat, med siffrorna den gav.",
     "filter_all": "Alla",
     "filter_web": "Webbdesign",
@@ -217,7 +217,11 @@
     "alt_live_preview": "Live-förhandsvisning av {title}",
     "alt_mobile_preview": "Mobil förhandsvisning av {title}",
     "alt_gallery": "Galleribild {n} för {title}",
-    "meta_description": "Webbplatser vi har byggt åt kunder i USA, Tyskland och Filippinerna, och vad de gav: 191 000 $ i försäljning, 5,0 på Google, 200 % fler förfrågningar."
+    "alt_card": "Webbplats för {title}, designad och byggd av Blok Blok Studio",
+    "meta_description": "Webbplatser vi har byggt åt kunder i USA, Tyskland och Filippinerna, och vad de gav: 191 000 $ i försäljning, 5,0 på Google, 200 % fler förfrågningar.",
+    "meta_title": "Webbdesignarbeten och kundcase",
+    "case_study_title": "{title}: kundcase",
+    "meta_keywords": "webbdesign portfolio, webbdesign kundcase, exempel på webbplatser, exempel på e-handel, Next.js webbplatser, Blok Blok Studio arbeten"
   },
   "about": {
     "title": "Om oss",
@@ -806,7 +810,7 @@
     "wechat_close": "Stäng WeChat-kontaktkortet",
     "whatsapp_aria": "Chatta med oss på WhatsApp (öppnas i ny flik)",
     "proj_not_found": "Projektet hittades inte",
-    "proj_back": "Tillbaka till projekt",
+    "proj_back": "Tillbaka till arbeten",
     "proj_visit": "Besök live-sajten",
     "proj_live": "Live-sajt",
     "proj_take_look": "Ta en titt",

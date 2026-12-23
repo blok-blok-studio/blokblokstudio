@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "ホーム",
-    "projects": "プロジェクト",
+    "projects": "実績",
     "about": "私たちについて",
     "services": "サービス",
     "pricing": "料金",
@@ -128,7 +128,7 @@
     "v2_services_label": "私たちの仕事",
     "v2_services_link": "すべてのサービス",
     "v2_work_label": "主な実績",
-    "v2_work_link": "すべてのプロジェクト",
+    "v2_work_link": "すべての実績",
     "v2_result_coach_luki": "予約と決済がサイト上で完結。ローカルSEOでベルリンの検索ユーザーを集客。",
     "v2_result_bronco_plumbing": "開業1年目で$300k以上。Googleレビュー66件で評価5.0。",
     "v2_result_coach_kofi": "公開後、相談依頼が200%増加。",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio、クリエイティブ・テックスタジオ"
   },
   "projects": {
-    "title": "プロジェクト一覧",
+    "title": "実績一覧",
     "subtitle": "私たちが公開したすべてのサイトと、そのサイトが生んだ数字。",
     "filter_all": "すべて",
     "filter_web": "ウェブデザイン",
@@ -217,7 +217,11 @@
     "alt_live_preview": "{title} ライブプレビュー",
     "alt_mobile_preview": "{title} モバイルプレビュー",
     "alt_gallery": "{title} ギャラリー画像 {n}",
-    "meta_description": "米国、ドイツ、フィリピンのクライアントのために制作したサイトと、その成果。ストア売上19.1万ドル、Google評価5.0、相談依頼200%増。"
+    "alt_card": "{title} のウェブサイト（Blok Blok Studio によるデザイン・開発）",
+    "meta_description": "米国、ドイツ、フィリピンのクライアントのために制作したサイトと、その成果。ストア売上19.1万ドル、Google評価5.0、相談依頼200%増。",
+    "meta_title": "Webデザイン実績と導入事例",
+    "case_study_title": "{title} 制作事例",
+    "meta_keywords": "Webデザイン ポートフォリオ, Webデザイン 事例, ホームページ 制作事例, ECサイト 制作事例, Next.js サイト, Blok Blok Studio 実績"
   },
   "about": {
     "title": "私たちについて",
@@ -806,7 +810,7 @@
     "wechat_close": "WeChat連絡先カードを閉じる",
     "whatsapp_aria": "WhatsAppでチャットする（新しいタブで開きます）",
     "proj_not_found": "プロジェクトが見つかりません",
-    "proj_back": "プロジェクト一覧に戻る",
+    "proj_back": "実績一覧に戻る",
     "proj_visit": "公開サイトを見る",
     "proj_live": "公開中のサイト",
     "proj_take_look": "ご覧ください",

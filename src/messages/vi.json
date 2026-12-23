@@ -217,7 +217,11 @@
     "alt_live_preview": "Bản xem trước trực tiếp của {title}",
     "alt_mobile_preview": "Bản xem trước trên di động của {title}",
     "alt_gallery": "Ảnh thư viện {n} của {title}",
-    "meta_description": "Các website chúng tôi thiết kế cho khách hàng tại Mỹ, Đức và Philippines, cùng kết quả: 191 nghìn USD doanh số, 5,0 trên Google, tăng 200% yêu cầu tư vấn."
+    "alt_card": "Website {title}, do Blok Blok Studio thiết kế và xây dựng",
+    "meta_description": "Các website chúng tôi thiết kế cho khách hàng tại Mỹ, Đức và Philippines, cùng kết quả: 191 nghìn USD doanh số, 5,0 trên Google, tăng 200% yêu cầu tư vấn.",
+    "meta_title": "Dự án thiết kế web và case study",
+    "case_study_title": "Case study {title}",
+    "meta_keywords": "portfolio thiết kế web, case study thiết kế web, mẫu website, mẫu website thương mại điện tử, website Next.js, dự án Blok Blok Studio"
   },
   "about": {
     "title": "Về chúng tôi",

@@ -55,7 +55,7 @@ export async function GET() {
     '- Coach Kofi (Berlin): consultation requests up 200% after launch.',
     '- Public Affair: age-gated entry completed by 95% of visitors.',
     '',
-    '## Portfolio',
+    '## Work (case studies)',
     '',
     ...Object.entries(projectsData).map(([slug, p]) => `- [${p.title}](${site}/projects/${slug}) (${p.category}, ${p.year}): ${p.desc}`),
     '',

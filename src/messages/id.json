@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Beranda",
-    "projects": "Proyek",
+    "projects": "Karya",
     "about": "Tentang Kami",
     "services": "Layanan",
     "pricing": "Harga",
@@ -128,7 +128,7 @@
     "v2_services_label": "Apa yang kami kerjakan",
     "v2_services_link": "Semua layanan",
     "v2_work_label": "Karya pilihan",
-    "v2_work_link": "Semua proyek",
+    "v2_work_link": "Semua karya",
     "v2_result_coach_luki": "Klien memesan dan membayar lewat situs. SEO lokal mendatangkan pencari dari Berlin.",
     "v2_result_bronco_plumbing": "$300k+ di tahun pertama. Rating 5,0 dari 66 ulasan Google.",
     "v2_result_coach_kofi": "Permintaan konsultasi naik 200% setelah peluncuran.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, studio teknologi kreatif"
   },
   "projects": {
-    "title": "Proyek Kami",
+    "title": "Karya Kami",
     "subtitle": "Setiap situs yang telah kami luncurkan, beserta angka yang dihasilkannya.",
     "filter_all": "Semua",
     "filter_web": "Desain Web",
@@ -217,7 +217,11 @@
     "alt_live_preview": "Pratinjau langsung {title}",
     "alt_mobile_preview": "Pratinjau {title} di perangkat mobile",
     "alt_gallery": "Gambar galeri {n} dari {title}",
-    "meta_description": "Situs yang kami rancang untuk klien di AS, Jerman, dan Filipina, beserta hasilnya: penjualan $191 ribu, rating 5,0 di Google, dan 200% lebih banyak permintaan konsultasi."
+    "alt_card": "Situs web {title}, dirancang dan dibangun oleh Blok Blok Studio",
+    "meta_description": "Situs yang kami rancang untuk klien di AS, Jerman, dan Filipina, beserta hasilnya: penjualan $191 ribu, rating 5,0 di Google, dan 200% lebih banyak permintaan konsultasi.",
+    "meta_title": "Karya desain web dan studi kasus",
+    "case_study_title": "Studi kasus {title}",
+    "meta_keywords": "portofolio desain web, studi kasus desain web, contoh situs web, contoh toko online, situs Next.js, karya Blok Blok Studio"
   },
   "about": {
     "title": "Tentang Kami",
@@ -806,7 +810,7 @@
     "wechat_close": "Tutup kartu kontak WeChat",
     "whatsapp_aria": "Chat dengan kami di WhatsApp (buka di tab baru)",
     "proj_not_found": "Proyek Tidak Ditemukan",
-    "proj_back": "Kembali ke Proyek",
+    "proj_back": "Kembali ke Karya",
     "proj_visit": "Kunjungi Situs Live",
     "proj_live": "Situs live",
     "proj_take_look": "Lihat langsung",

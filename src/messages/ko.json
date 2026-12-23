@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "홈",
-    "projects": "프로젝트",
+    "projects": "작업",
     "about": "회사 소개",
     "services": "서비스",
     "pricing": "가격",
@@ -128,7 +128,7 @@
     "v2_services_label": "하는 일",
     "v2_services_link": "모든 서비스",
     "v2_work_label": "선별된 작업",
-    "v2_work_link": "모든 프로젝트",
+    "v2_work_link": "모든 작업",
     "v2_result_coach_luki": "고객이 사이트에서 바로 예약하고 결제합니다. 지역 SEO로 베를린 검색 고객을 끌어옵니다.",
     "v2_result_bronco_plumbing": "첫해 매출 $300,000 이상. Google 리뷰 66개, 평점 5.0.",
     "v2_result_coach_kofi": "런칭 후 상담 문의 200% 증가.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, 크리에이티브 테크 스튜디오"
   },
   "projects": {
-    "title": "프로젝트",
+    "title": "작업",
     "subtitle": "저희가 런칭한 모든 사이트와 그 사이트가 만들어 낸 수치.",
     "filter_all": "전체",
     "filter_web": "웹 디자인",
@@ -217,7 +217,11 @@
     "alt_live_preview": "{title} 라이브 미리보기",
     "alt_mobile_preview": "{title} 모바일 미리보기",
     "alt_gallery": "{title} 갤러리 이미지 {n}",
-    "meta_description": "미국, 독일, 필리핀 클라이언트를 위해 만든 웹사이트와 그 성과: 스토어 매출 19.1만 달러, Google 평점 5.0, 상담 문의 200% 증가."
+    "alt_card": "{title} 웹사이트, Blok Blok Studio 디자인 및 개발",
+    "meta_description": "미국, 독일, 필리핀 클라이언트를 위해 만든 웹사이트와 그 성과: 스토어 매출 19.1만 달러, Google 평점 5.0, 상담 문의 200% 증가.",
+    "meta_title": "웹 디자인 작업 및 사례",
+    "case_study_title": "{title} 사례",
+    "meta_keywords": "웹 디자인 포트폴리오, 웹 디자인 사례, 웹사이트 예시, 쇼핑몰 웹사이트 예시, Next.js 웹사이트, Blok Blok Studio 작업"
   },
   "about": {
     "title": "회사 소개",
@@ -806,7 +810,7 @@
     "wechat_close": "WeChat 연락처 카드 닫기",
     "whatsapp_aria": "WhatsApp으로 채팅하기 (새 탭에서 열림)",
     "proj_not_found": "프로젝트를 찾을 수 없습니다",
-    "proj_back": "프로젝트 목록으로",
+    "proj_back": "작업 목록으로",
     "proj_visit": "실제 사이트 방문",
     "proj_live": "운영 중인 사이트",
     "proj_take_look": "직접 확인해 보세요",

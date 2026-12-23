@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Início",
-    "projects": "Projetos",
+    "projects": "Trabalhos",
     "about": "Sobre Nós",
     "services": "Serviços",
     "pricing": "Preços",
@@ -128,7 +128,7 @@
     "v2_services_label": "O que fazemos",
     "v2_services_link": "Todos os serviços",
     "v2_work_label": "Trabalhos selecionados",
-    "v2_work_link": "Todos os projetos",
+    "v2_work_link": "Todos os trabalhos",
     "v2_result_coach_luki": "Clientes agendam e pagam pelo site. O SEO local traz quem busca em Berlim.",
     "v2_result_bronco_plumbing": "$300 mil+ no primeiro ano. 5,0 estrelas em 66 avaliações no Google.",
     "v2_result_coach_kofi": "Pedidos de consulta aumentaram 200% após o lançamento.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, estúdio criativo e tecnológico"
   },
   "projects": {
-    "title": "Nossos Projetos",
+    "title": "Nossos trabalhos",
     "subtitle": "Todos os sites que já lançamos, com os números que geraram.",
     "filter_all": "Todos",
     "filter_web": "Web Design",
@@ -217,7 +217,11 @@
     "alt_live_preview": "Prévia do site de {title}",
     "alt_mobile_preview": "Prévia mobile de {title}",
     "alt_gallery": "Imagem {n} da galeria de {title}",
-    "meta_description": "Sites que criámos para clientes nos EUA, na Alemanha e nas Filipinas, com os resultados: 191 mil dólares em vendas, 5,0 no Google e 200% mais pedidos de consulta."
+    "alt_card": "Site de {title}, criado e desenvolvido pela Blok Blok Studio",
+    "meta_description": "Sites que criámos para clientes nos EUA, na Alemanha e nas Filipinas, com os resultados: 191 mil dólares em vendas, 5,0 no Google e 200% mais pedidos de consulta.",
+    "meta_title": "Trabalhos de web design e estudos de caso",
+    "case_study_title": "{title}: estudo de caso",
+    "meta_keywords": "portfólio de web design, estudos de caso de web design, exemplos de sites, exemplos de lojas virtuais, sites em Next.js, trabalhos Blok Blok Studio"
   },
   "about": {
     "title": "Sobre Nós",
@@ -806,7 +810,7 @@
     "wechat_close": "Fechar o cartão de contato do WeChat",
     "whatsapp_aria": "Fale conosco no WhatsApp (abre em uma nova aba)",
     "proj_not_found": "Projeto não encontrado",
-    "proj_back": "Voltar aos projetos",
+    "proj_back": "Voltar aos trabalhos",
     "proj_visit": "Visitar o site",
     "proj_live": "Site no ar",
     "proj_take_look": "Dê uma olhada",

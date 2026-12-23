@@ -51,7 +51,7 @@ export async function GET() {
     push(`## ${d.h1}`, `${site}/${slug}`, d.intro, ...d.features.map((f) => `- **${f.title}**: ${f.desc}`), ...d.faqs.map((f) => `**${f.q}**\n${f.a}\n`));
   }
 
-  push('# Case studies');
+  push('# Work: case studies');
   for (const [slug, p] of Object.entries(projectsData)) {
     push(`## ${p.title} (${p.category}, ${p.year})`, `${site}/projects/${slug}`, p.desc, `**Challenge.** ${p.challenge}`, `**Solution.** ${p.solution}`, `**Results.** ${p.results}`, ...(p.metrics ?? []).map((m) => `- ${m.value} ${m.label}`), ...(p.sources ?? []).map((src) => `- Source: ${src}`));
   }

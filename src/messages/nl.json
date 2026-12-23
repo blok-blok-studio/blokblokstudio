@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Home",
-    "projects": "Projecten",
+    "projects": "Werk",
     "about": "Over ons",
     "services": "Diensten",
     "pricing": "Prijzen",
@@ -128,7 +128,7 @@
     "v2_services_label": "Wat we doen",
     "v2_services_link": "Alle diensten",
     "v2_work_label": "Geselecteerd werk",
-    "v2_work_link": "Alle projecten",
+    "v2_work_link": "Al ons werk",
     "v2_result_coach_luki": "Klanten boeken en betalen via de site. Lokale SEO brengt zoekers uit Berlijn binnen.",
     "v2_result_bronco_plumbing": "$300k+ in het eerste jaar. 5,0 sterren over 66 Google-reviews.",
     "v2_result_coach_kofi": "200% meer consultaanvragen na de lancering.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, creatieve techstudio"
   },
   "projects": {
-    "title": "Onze projecten",
+    "title": "Ons werk",
     "subtitle": "Elke site die we hebben gelanceerd, met de cijfers die hij heeft opgeleverd.",
     "filter_all": "Alles",
     "filter_web": "Webdesign",
@@ -217,7 +217,11 @@
     "alt_live_preview": "Live preview van {title}",
     "alt_mobile_preview": "Mobiele preview van {title}",
     "alt_gallery": "Galerijafbeelding {n} van {title}",
-    "meta_description": "Websites die we bouwden voor klanten in de VS, Duitsland en de Filipijnen, en wat ze opleverden: $191k aan omzet, 5,0 op Google, 200% meer aanvragen."
+    "alt_card": "Website van {title}, ontworpen en gebouwd door Blok Blok Studio",
+    "meta_description": "Websites die we bouwden voor klanten in de VS, Duitsland en de Filipijnen, en wat ze opleverden: $191k aan omzet, 5,0 op Google, 200% meer aanvragen.",
+    "meta_title": "Webdesign-werk en cases",
+    "case_study_title": "{title}: case",
+    "meta_keywords": "webdesign portfolio, webdesign cases, voorbeelden van websites, voorbeelden van webshops, Next.js websites, werk van Blok Blok Studio"
   },
   "about": {
     "title": "Over ons",
@@ -806,7 +810,7 @@
     "wechat_close": "WeChat-contactkaart sluiten",
     "whatsapp_aria": "Chat met ons op WhatsApp (opent in nieuw tabblad)",
     "proj_not_found": "Project niet gevonden",
-    "proj_back": "Terug naar projecten",
+    "proj_back": "Terug naar ons werk",
     "proj_visit": "Bekijk de live site",
     "proj_live": "Live website",
     "proj_take_look": "Neem een kijkje",

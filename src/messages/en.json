@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Home",
-    "projects": "Projects",
+    "projects": "Work",
     "about": "About Us",
     "services": "Services",
     "pricing": "Pricing",
@@ -138,7 +138,7 @@
     "v2_services_label": "What we do",
     "v2_services_link": "All services",
     "v2_work_label": "Selected work",
-    "v2_work_link": "All projects",
+    "v2_work_link": "All work",
     "v2_result_coach_luki": "Clients book and pay through the site. Local SEO brings in Berlin searchers.",
     "v2_result_bronco_plumbing": "$300k+ in the first year. 5.0 stars across 66 Google reviews.",
     "v2_result_coach_kofi": "Consultation requests up 200% after launch.",
@@ -212,7 +212,7 @@
     "v2_result_mind_and_body_retreats": "A calendar, retreats and private-experience bookings for a DC wellness brand, live since August 2026."
   },
   "projects": {
-    "title": "Our Projects",
+    "title": "Our Work",
     "subtitle": "Every site we have shipped, with the numbers it produced.",
     "filter_all": "All",
     "filter_web": "Web Design",
@@ -224,10 +224,14 @@
     "cat_social": "Social & Ads",
     "v2_label": "Selected work",
     "v2_count": "{count, plural, one {# project} other {# projects}}",
-    "alt_live_preview": "{title} live preview",
-    "alt_mobile_preview": "{title} mobile preview",
-    "alt_gallery": "{title} gallery image {n}",
-    "meta_description": "Sites we built for clients in the US, Germany and the Philippines, and what they did: $191k in store sales, 5.0 on Google, 200% more consultation requests."
+    "alt_live_preview": "Live preview of the {title} website",
+    "alt_mobile_preview": "The {title} website on a phone",
+    "alt_gallery": "{title} website, screenshot {n}",
+    "alt_card": "{title} website, designed and built by Blok Blok Studio",
+    "meta_description": "Web design and e-commerce case studies for clients in the US, Germany and the Philippines: $191k in store sales, a 5.0 Google rating, 200% more consultations.",
+    "meta_title": "Web Design Work and Case Studies",
+    "case_study_title": "{title} Case Study",
+    "meta_keywords": "web design portfolio, web design case studies, website design examples, e-commerce website examples, plumber website example, Next.js website examples, Blok Blok Studio work"
   },
   "about": {
     "title": "About Us",
@@ -816,7 +820,7 @@
     "wechat_close": "Close WeChat contact card",
     "whatsapp_aria": "Chat with us on WhatsApp (opens in new tab)",
     "proj_not_found": "Project Not Found",
-    "proj_back": "Back to Projects",
+    "proj_back": "Back to Work",
     "proj_visit": "Visit live site",
     "proj_live": "Live Site",
     "proj_take_look": "Take a look",

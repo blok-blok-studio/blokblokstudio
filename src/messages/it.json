@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Home",
-    "projects": "Progetti",
+    "projects": "Lavori",
     "about": "Chi siamo",
     "services": "Servizi",
     "pricing": "Prezzi",
@@ -128,7 +128,7 @@
     "v2_services_label": "Cosa facciamo",
     "v2_services_link": "Tutti i servizi",
     "v2_work_label": "Lavori selezionati",
-    "v2_work_link": "Tutti i progetti",
+    "v2_work_link": "Tutti i lavori",
     "v2_result_coach_luki": "I clienti prenotano e pagano direttamente sul sito. La SEO locale porta chi cerca a Berlino.",
     "v2_result_bronco_plumbing": "Oltre 300.000 $ nel primo anno. 5,0 stelle su 66 recensioni Google.",
     "v2_result_coach_kofi": "Richieste di consulenza aumentate del 200% dopo il lancio.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, studio creativo e tecnologico"
   },
   "projects": {
-    "title": "I nostri progetti",
+    "title": "I nostri lavori",
     "subtitle": "Tutti i siti che abbiamo messo online, con i numeri che hanno generato.",
     "filter_all": "Tutti",
     "filter_web": "Web design",
@@ -217,7 +217,11 @@
     "alt_live_preview": "Anteprima dal vivo di {title}",
     "alt_mobile_preview": "Anteprima mobile di {title}",
     "alt_gallery": "Immagine {n} della galleria di {title}",
-    "meta_description": "Siti che abbiamo progettato per clienti negli Stati Uniti, in Germania e nelle Filippine, con i risultati: 191.000 $ di vendite, 5,0 su Google, il 200% di richieste in più."
+    "alt_card": "Sito web di {title}, progettato e sviluppato da Blok Blok Studio",
+    "meta_description": "Siti che abbiamo progettato per clienti negli Stati Uniti, in Germania e nelle Filippine, con i risultati: 191.000 $ di vendite, 5,0 su Google, il 200% di richieste in più.",
+    "meta_title": "Lavori di web design e casi studio",
+    "case_study_title": "{title}: caso studio",
+    "meta_keywords": "portfolio web design, casi studio web design, esempi di siti web, esempi di e-commerce, siti Next.js, lavori Blok Blok Studio"
   },
   "about": {
     "title": "Chi siamo",
@@ -806,7 +810,7 @@
     "wechat_close": "Chiudi la scheda contatto WeChat",
     "whatsapp_aria": "Scrivici su WhatsApp (si apre in una nuova scheda)",
     "proj_not_found": "Progetto non trovato",
-    "proj_back": "Torna ai progetti",
+    "proj_back": "Torna ai lavori",
     "proj_visit": "Visita il sito live",
     "proj_live": "Sito live",
     "proj_take_look": "Dai un'occhiata",

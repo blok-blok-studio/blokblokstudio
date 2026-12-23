@@ -291,3 +291,56 @@ export function VideoSchema({ videos }: { videos: SiteVideo[] }) {
     />
   );
 }
+
+/**
+ * Work page: a CollectionPage listing every public case study, so search and
+ * AI engines read the page as a portfolio, not a generic list of links.
+ */
+export function WorkCollectionSchema({ name, description, items }: { name: string; description: string; items: { name: string; url: string; description: string; image?: string | null }[] }) {
+  const site = 'https://www.blokblokstudio.com';
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${site}/projects#work`,
+    url: `${site}/projects`,
+    name,
+    description,
+    about: { '@id': `${site}/#organization` },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: items.length,
+      itemListElement: items.map((it, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: `${site}${it.url}`,
+        name: it.name,
+        description: it.description,
+        ...(it.image ? { image: `${site}${it.image}` } : {}),
+      })),
+    },
+  };
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
+}
+
+/** One case study: the client work as a CreativeWork made by the studio. */
+export function CaseStudySchema({ name, description, slug, image, year, category, clientUrl, results }: { name: string; description: string; slug: string; image?: string | null; year: string; category: string; clientUrl?: string; results?: string }) {
+  const site = 'https://www.blokblokstudio.com';
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CreativeWork',
+    '@id': `${site}/projects/${slug}#case-study`,
+    url: `${site}/projects/${slug}`,
+    name: `${name} case study`,
+    headline: name,
+    description,
+    genre: category,
+    dateCreated: year,
+    ...(image ? { image: `${site}${image}` } : {}),
+    creator: { '@id': `${site}/#organization` },
+    publisher: { '@id': `${site}/#organization` },
+    ...(clientUrl ? { about: { '@type': 'WebSite', name, url: clientUrl } } : {}),
+    ...(results ? { abstract: results } : {}),
+    isPartOf: { '@id': `${site}/projects#work` },
+  };
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
+}

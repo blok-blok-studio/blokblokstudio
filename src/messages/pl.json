@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Strona główna",
-    "projects": "Projekty",
+    "projects": "Realizacje",
     "about": "O nas",
     "services": "Usługi",
     "pricing": "Cennik",
@@ -128,7 +128,7 @@
     "v2_services_label": "Czym się zajmujemy",
     "v2_services_link": "Wszystkie usługi",
     "v2_work_label": "Wybrane realizacje",
-    "v2_work_link": "Wszystkie projekty",
+    "v2_work_link": "Wszystkie realizacje",
     "v2_result_coach_luki": "Klienci rezerwują i płacą przez stronę. Lokalne SEO przyciąga szukających z Berlina.",
     "v2_result_bronco_plumbing": "Ponad 300 000 $ w pierwszym roku. Ocena 5,0 z 66 opinii Google.",
     "v2_result_coach_kofi": "Zapytania o konsultacje wzrosły o 200% po starcie.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, kreatywne studio technologiczne"
   },
   "projects": {
-    "title": "Nasze projekty",
+    "title": "Nasze realizacje",
     "subtitle": "Każda strona, którą wdrożyliśmy, wraz z liczbami, jakie przyniosła.",
     "filter_all": "Wszystkie",
     "filter_web": "Projektowanie stron",
@@ -217,7 +217,11 @@
     "alt_live_preview": "Podgląd na żywo: {title}",
     "alt_mobile_preview": "Podgląd mobilny: {title}",
     "alt_gallery": "Zdjęcie {n} z galerii: {title}",
-    "meta_description": "Strony, które zaprojektowaliśmy dla klientów w USA, Niemczech i na Filipinach, oraz ich wyniki: 191 tys. $ sprzedaży, 5,0 w Google, o 200% więcej zapytań."
+    "alt_card": "Strona {title}, zaprojektowana i zbudowana przez Blok Blok Studio",
+    "meta_description": "Strony, które zaprojektowaliśmy dla klientów w USA, Niemczech i na Filipinach, oraz ich wyniki: 191 tys. $ sprzedaży, 5,0 w Google, o 200% więcej zapytań.",
+    "meta_title": "Realizacje stron internetowych i case studies",
+    "case_study_title": "{title}: case study",
+    "meta_keywords": "portfolio projektowania stron, case studies stron internetowych, przykłady stron www, przykłady sklepów internetowych, strony Next.js, realizacje Blok Blok Studio"
   },
   "about": {
     "title": "O nas",
@@ -806,7 +810,7 @@
     "wechat_close": "Zamknij wizytówkę WeChat",
     "whatsapp_aria": "Napisz do nas na WhatsAppie (otwiera nową kartę)",
     "proj_not_found": "Nie znaleziono projektu",
-    "proj_back": "Wróć do projektów",
+    "proj_back": "Wróć do realizacji",
     "proj_visit": "Zobacz stronę na żywo",
     "proj_live": "Strona na żywo",
     "proj_take_look": "Zobacz",

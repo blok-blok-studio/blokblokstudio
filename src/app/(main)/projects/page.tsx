@@ -2,40 +2,39 @@ import type { Metadata } from 'next';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { localizedProjects } from '@/data/i18n';
 import { V2ProjectsContent } from '@/components/v2/V2ProjectsContent';
-import { BreadcrumbSchema } from '@/app/structured-data';
+import { BreadcrumbSchema, WorkCollectionSchema } from '@/app/structured-data';
+import { pageMeta } from '@/lib/page-meta';
+import { PROJECT_IMAGES } from '@/data/project-cards';
 
+/**
+ * /projects is the "Work" page in the navigation: every public case study.
+ * Title, description and keywords come from the projects.meta_* messages.
+ */
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('projects');
-  return {
-    title: t('title'),
+  return pageMeta({
+    title: t('meta_title'),
     description: t('meta_description'),
-    alternates: { canonical: '/projects' },
-    openGraph: {
-      title: `${t('title')} | Blok Blok Studio`,
-      description: t('meta_description'),
-      url: 'https://www.blokblokstudio.com/projects',
-      siteName: 'Blok Blok Studio',
-      type: 'website',
-      images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: `${t('title')} | Blok Blok Studio` }],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: `${t('title')} | Blok Blok Studio`,
-      description: t('meta_description'),
-      images: ['/og-image.jpg'],
-    },
-  };
+    path: '/projects',
+    keywords: t('meta_keywords').split(',').map((k) => k.trim()).filter(Boolean),
+  });
 }
 
 export default async function ProjectsPage() {
   const nav = await getTranslations('nav');
+  const t = await getTranslations('projects');
   const projects = localizedProjects(await getLocale());
   return (
     <div className="page-transition">
       <BreadcrumbSchema items={[
         { name: nav('home'), url: '/' },
-        { name: nav('projects'), url: '/projects' },
+        { name: nav('v2_work'), url: '/projects' },
       ]} />
+      <WorkCollectionSchema
+        name={t('meta_title')}
+        description={t('meta_description')}
+        items={projects.map((p) => ({ name: p.title, url: `/projects/${p.slug}`, description: p.desc, image: PROJECT_IMAGES[p.slug] ?? p.heroImage }))}
+      />
       <V2ProjectsContent projects={projects} />
     </div>
   );

@@ -25,8 +25,8 @@ import { notFound } from 'next/navigation';
 import { V2ProjectDetail } from '@/components/v2/V2ProjectDetail';
 import { projectsData, getAllProjectSlugs } from '@/data/projects';
 import { localizeProject, localizeVideo } from '@/data/i18n';
-import { getLocale } from 'next-intl/server';
-import { VideoSchema } from '@/app/structured-data';
+import { getLocale, getTranslations } from 'next-intl/server';
+import { VideoSchema, BreadcrumbSchema, CaseStudySchema } from '@/app/structured-data';
 import { videoForProject, type SiteVideoKey } from '@/data/videos';
 
 /**
@@ -58,7 +58,15 @@ export async function generateMetadata({
   // real HTTP 404, not a streamed 200 shell.
   if (!project) notFound();
 
-  return pageMeta({ title: project.title, description: project.desc, path: `/projects/${slug}`, image: project.heroImage ?? undefined });
+  const t = await getTranslations('projects');
+  const category = project.category;
+  return pageMeta({
+    title: t('case_study_title', { title: project.title }),
+    description: project.desc,
+    path: `/projects/${slug}`,
+    image: project.heroImage ?? undefined,
+    keywords: [project.title, t('case_study_title', { title: project.title }), `${project.title} website`, `${category.toLowerCase()} case study`, t('meta_title'), 'Blok Blok Studio'],
+  });
 }
 
 export default async function ProjectPage({
@@ -75,9 +83,17 @@ export default async function ProjectPage({
   // than on the homepage grid that also plays it.
   const video = videoForProject(slug);
   const locale = await getLocale();
+  const nav = await getTranslations('nav');
+  const p = localizeProject(slug, locale) ?? projectsData[slug];
 
   return (
     <div className="page-transition">
+      <BreadcrumbSchema items={[
+        { name: nav('home'), url: '/' },
+        { name: nav('v2_work'), url: '/projects' },
+        { name: p.title, url: `/projects/${slug}` },
+      ]} />
+      <CaseStudySchema name={p.title} description={p.desc} slug={slug} image={p.heroImage} year={p.year} category={p.category} clientUrl={p.url} results={p.results} />
       {video && <VideoSchema videos={[localizeVideo(video.id as SiteVideoKey, locale)]} />}
       <V2ProjectDetail slug={slug} />
     </div>

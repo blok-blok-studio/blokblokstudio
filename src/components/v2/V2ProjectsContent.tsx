@@ -34,7 +34,7 @@ export function V2ProjectsContent({ projects }: { projects: (ProjectData & { slu
             {img ? (
               <Image
                 src={img}
-                alt={p.title}
+                alt={t('alt_card', { title: p.title })}
                 fill
                 sizes={wide ? '100vw' : '(min-width: 768px) 50vw, 100vw'}
                 className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02]"

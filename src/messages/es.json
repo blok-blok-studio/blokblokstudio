@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Inicio",
-    "projects": "Proyectos",
+    "projects": "Trabajos",
     "about": "Nosotros",
     "services": "Servicios",
     "pricing": "Precios",
@@ -128,7 +128,7 @@
     "v2_services_label": "Qué hacemos",
     "v2_services_link": "Todos los servicios",
     "v2_work_label": "Trabajos seleccionados",
-    "v2_work_link": "Todos los proyectos",
+    "v2_work_link": "Todos los trabajos",
     "v2_result_coach_luki": "Los clientes reservan y pagan a través de la web. El SEO local atrae a quienes buscan en Berlín.",
     "v2_result_bronco_plumbing": "$300k+ en el primer año. 5,0 estrellas en 66 reseñas de Google.",
     "v2_result_coach_kofi": "Las solicitudes de consulta subieron un 200 % tras el lanzamiento.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, estudio creativo y tecnológico"
   },
   "projects": {
-    "title": "Nuestros proyectos",
+    "title": "Nuestros trabajos",
     "subtitle": "Todas las webs que hemos lanzado, con los números que han generado.",
     "filter_all": "Todos",
     "filter_web": "Diseño web",
@@ -217,7 +217,11 @@
     "alt_live_preview": "Vista previa en vivo de {title}",
     "alt_mobile_preview": "Vista previa móvil de {title}",
     "alt_gallery": "Imagen {n} de la galería de {title}",
-    "meta_description": "Webs que diseñamos y desarrollamos para clientes en EE. UU., Alemania y Filipinas, con resultados: 191.000 $ en ventas, 5,0 en Google y un 200 % más de consultas."
+    "alt_card": "Sitio web de {title}, diseñado y desarrollado por Blok Blok Studio",
+    "meta_description": "Webs que diseñamos y desarrollamos para clientes en EE. UU., Alemania y Filipinas, con resultados: 191.000 $ en ventas, 5,0 en Google y un 200 % más de consultas.",
+    "meta_title": "Trabajos de diseño web y casos de éxito",
+    "case_study_title": "{title}: caso de éxito",
+    "meta_keywords": "portafolio de diseño web, casos de éxito de diseño web, ejemplos de sitios web, ejemplos de tiendas online, sitios web Next.js, trabajos de Blok Blok Studio"
   },
   "about": {
     "title": "Sobre nosotros",
@@ -806,7 +810,7 @@
     "wechat_close": "Cerrar la tarjeta de contacto de WeChat",
     "whatsapp_aria": "Chatea con nosotros por WhatsApp (se abre en una pestaña nueva)",
     "proj_not_found": "Proyecto no encontrado",
-    "proj_back": "Volver a proyectos",
+    "proj_back": "Volver a trabajos",
     "proj_visit": "Visitar sitio en vivo",
     "proj_live": "Sitio en vivo",
     "proj_take_look": "Échale un vistazo",

@@ -38,7 +38,7 @@ export async function V2Work() {
                     {img ? (
                       <Image
                         src={img}
-                        alt={p.title}
+                        alt={tp('alt_card', { title: p.title })}
                         fill
                         sizes={wide ? '(min-width: 1536px) 1400px, 100vw' : '(min-width: 768px) 50vw, 100vw'}
                         className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02]"

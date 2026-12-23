@@ -17,12 +17,15 @@ export function pageMeta(opts: {
   image?: string;
   robots?: { index: boolean; follow: boolean };
   ogLocale?: string;
+  /** Page-specific meta keywords; replaces the site-wide list from the root layout. */
+  keywords?: string[];
 }): Metadata {
   const full = opts.absoluteTitle ? opts.title : `${opts.title}${SUFFIX}`;
   const image = opts.image ?? '/og-image.jpg';
   return {
     title: opts.absoluteTitle ? { absolute: opts.title } : opts.title,
     description: opts.description,
+    ...(opts.keywords?.length ? { keywords: opts.keywords } : {}),
     alternates: { canonical: opts.path },
     ...(opts.robots ? { robots: opts.robots } : {}),
     openGraph: {

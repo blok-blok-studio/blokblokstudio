@@ -217,7 +217,11 @@
     "alt_live_preview": "Live-Vorschau von {title}",
     "alt_mobile_preview": "Mobile Vorschau von {title}",
     "alt_gallery": "Galeriebild {n} von {title}",
-    "meta_description": "Websites, die wir für Kunden in den USA, Deutschland und den Philippinen gebaut haben, mit Ergebnissen: 191.000 $ Shop-Umsatz, 5,0 bei Google, 200 % mehr Anfragen."
+    "alt_card": "Website von {title}, gestaltet und entwickelt von Blok Blok Studio",
+    "meta_description": "Websites, die wir für Kunden in den USA, Deutschland und den Philippinen gebaut haben, mit Ergebnissen: 191.000 $ Shop-Umsatz, 5,0 bei Google, 200 % mehr Anfragen.",
+    "meta_title": "Webdesign-Projekte und Fallstudien",
+    "case_study_title": "{title}: Fallstudie",
+    "meta_keywords": "Webdesign Portfolio, Webdesign Fallstudien, Website Beispiele, Onlineshop Beispiele, Next.js Websites, Blok Blok Studio Projekte"
   },
   "about": {
     "title": "Über uns",

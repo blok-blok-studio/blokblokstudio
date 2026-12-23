@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Ana Sayfa",
-    "projects": "Projeler",
+    "projects": "İşler",
     "about": "Hakkımızda",
     "services": "Hizmetler",
     "pricing": "Fiyatlar",
@@ -128,7 +128,7 @@
     "v2_services_label": "Ne yapıyoruz",
     "v2_services_link": "Tüm hizmetler",
     "v2_work_label": "Seçilmiş işler",
-    "v2_work_link": "Tüm projeler",
+    "v2_work_link": "Tüm işler",
     "v2_result_coach_luki": "Müşteriler randevuyu ve ödemeyi site üzerinden yapıyor. Yerel SEO Berlin'deki arayanları getiriyor.",
     "v2_result_bronco_plumbing": "İlk yılda 300.000 $'dan fazla. 66 Google yorumunda 5,0 yıldız.",
     "v2_result_coach_kofi": "Lansman sonrası danışmanlık talepleri %200 arttı.",
@@ -202,7 +202,7 @@
     "v2_lockup_alt": "Blok Blok Studio, yaratıcı teknoloji stüdyosu"
   },
   "projects": {
-    "title": "Projelerimiz",
+    "title": "İşlerimiz",
     "subtitle": "Yayına aldığımız her site, ürettiği rakamlarla birlikte.",
     "filter_all": "Tümü",
     "filter_web": "Web Tasarımı",
@@ -217,7 +217,11 @@
     "alt_live_preview": "{title} canlı önizleme",
     "alt_mobile_preview": "{title} mobil önizleme",
     "alt_gallery": "{title} galeri görseli {n}",
-    "meta_description": "ABD, Almanya ve Filipinler'deki müşteriler için tasarladığımız siteler ve sonuçları: 191 bin $ satış, Google'da 5,0 puan, %200 daha fazla danışma talebi."
+    "alt_card": "{title} web sitesi, Blok Blok Studio tarafından tasarlanıp geliştirildi",
+    "meta_description": "ABD, Almanya ve Filipinler'deki müşteriler için tasarladığımız siteler ve sonuçları: 191 bin $ satış, Google'da 5,0 puan, %200 daha fazla danışma talebi.",
+    "meta_title": "Web tasarım işleri ve vaka çalışmaları",
+    "case_study_title": "{title} vaka çalışması",
+    "meta_keywords": "web tasarım portföyü, web tasarım vaka çalışmaları, web sitesi örnekleri, e-ticaret sitesi örnekleri, Next.js web siteleri, Blok Blok Studio işleri"
   },
   "about": {
     "title": "Hakkımızda",
@@ -806,7 +810,7 @@
     "wechat_close": "WeChat iletişim kartını kapat",
     "whatsapp_aria": "WhatsApp'tan bize yazın (yeni sekmede açılır)",
     "proj_not_found": "Proje bulunamadı",
-    "proj_back": "Projelere dön",
+    "proj_back": "İşlere dön",
     "proj_visit": "Canlı siteyi ziyaret et",
     "proj_live": "Canlı site",
     "proj_take_look": "Bir göz atın",

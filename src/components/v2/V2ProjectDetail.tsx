@@ -84,7 +84,7 @@ export async function V2ProjectDetail({ slug }: { slug: string }) {
         <section className="px-5 pb-20 sm:px-8 lg:px-12 lg:pb-28">
           <div className="mx-auto max-w-[1600px]">
             <div className="relative aspect-[16/9] overflow-hidden rounded-3xl bg-gray-950">
-              <Image src={project.heroImage} alt={project.title} fill priority sizes="100vw" className="object-cover object-top" />
+              <Image src={project.heroImage} alt={tp('alt_card', { title: project.title })} fill priority sizes="100vw" className="object-cover object-top" />
             </div>
           </div>
         </section>

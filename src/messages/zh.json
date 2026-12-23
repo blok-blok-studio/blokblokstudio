@@ -217,7 +217,11 @@
     "alt_live_preview": "{title} 线上预览",
     "alt_mobile_preview": "{title} 移动端预览",
     "alt_gallery": "{title} 图库图片 {n}",
-    "meta_description": "我们为美国、德国和菲律宾客户设计开发的网站及其成果：店铺销售额 19.1 万美元，Google 评分 5.0，咨询请求增长 200%。"
+    "alt_card": "{title} 网站，由 Blok Blok Studio 设计和开发",
+    "meta_description": "我们为美国、德国和菲律宾客户设计开发的网站及其成果：店铺销售额 19.1 万美元，Google 评分 5.0，咨询请求增长 200%。",
+    "meta_title": "网站设计作品与案例",
+    "case_study_title": "{title} 案例",
+    "meta_keywords": "网站设计作品集, 网站设计案例, 网站示例, 电商网站示例, Next.js 网站, Blok Blok Studio 作品"
   },
   "about": {
     "title": "关于我们",
