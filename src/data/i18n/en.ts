@@ -132,7 +132,7 @@ export const en: LocaleBundle = {
       desc: "Google Search ads and Facebook content for a first-year Dallas-Fort Worth plumber.",
       challenge: "Bronco Plumbing is a first-year, owner-run plumber in Dallas-Fort Worth. We ran its Facebook content from July 2026, its Google Search ads from September and all of its marketing from October 7. By November the sewer ads were showing for only 11.8% of the searches they qualified for, and our November audit found that 37% of all Search spend to date had gone on broad place-name keywords such as \"texas\" and \"dallas\", which bring cheap clicks and few customers.",
       solution: "On November 11 we paused the place-name keywords and added 27 negative keywords. On December 10 we rebuilt the sewer campaign with 21 new sewer keywords and 26 more negatives, replaced the \"24/7\" claim in the ads with \"Financing Available\", and launched a water heater campaign with its own landing page. On Facebook we published steady educational posts from July: slab leaks, hard water, freeze prep and how to spot a plumber worth trusting.",
-      results: "From September 1 to December 17, 2026 we managed $15,756.70 of Bronco's Google Search ad spend, paid by Bronco directly to Google. Over December 1 to 17, a window that includes the rebuild, the sewer ads showed for 39.6% of eligible searches, up from 11.8% in November. The new water heater campaign showed for 43.6% of eligible searches from its launch until it was paused on December 14 at the client's request. On Facebook, the 36 posts we published from July to November drew 11,380 views, led by a July 14 introduction post with 2,272 views. Search conversion tracking was not recording reliably before December, so we do not claim booked jobs from these ads.",
+      results: "From September 1 to December 17, 2026 we managed $15,756.70 of Bronco's Google Search ad spend, paid by Bronco directly to Google. Over December 1 to 17, a window that includes the rebuild, the sewer ads showed for 39.6% of eligible searches, up from 11.8% in November. On Facebook, the 36 posts we published from July to November drew 11,380 views, led by a July 14 introduction post with 2,272 views. Search conversion tracking was not recording reliably before December, so we do not claim booked jobs from these ads.",
       metrics: [
         { value: "$15.8K", label: "Google Search ad spend we managed, Sep 1 to Dec 17, 2026" },
         { value: "39.6%", label: "Sewer ad impression share, Dec 1 to 17 (11.8% in Nov)" },
@@ -140,7 +140,7 @@ export const en: LocaleBundle = {
       ],
       sources: [
         "Ad spend: Google Ads Search account, reported cost of the Sewer & Drain and Water Heaters campaigns, September 1 to December 17, 2026 (Sep $1,033.93, Oct $2,606.38, Nov $7,073.01, Dec 1 to 17 $5,043.38). It is Bronco's media budget, not our fee, and it excludes Local Services Ads and the small August spend from before we took over Search.",
-        "Impression share: Google Ads Search account, Sewer & Drain by month, November 2026 and December 1 to 17, 2026; Water Heaters, December 10 to 14, 2026. Impression share is the share of eligible searches where the ad showed, not leads or jobs.",
+        "Impression share: Google Ads Search account, Sewer & Drain by month, November 2026 and December 1 to 17, 2026. Impression share is the share of eligible searches where the ad showed, not leads or jobs.",
         "Facebook: Meta post export of December 22, 2026, lifetime views of the 36 Bronco Plumbing Page posts published July 14 to November 30, 2026. Views are not unique people. Instagram is counted separately and not added.",
         "Bronco's Local Services Ads ran under the owner's own settings until October, and its Google Business Profile calls and its website results are not credited to this work. The website build has its own case study.",
       ],
@@ -457,7 +457,7 @@ Below that, we've got a lead form. Just put all your information in. It comes st
         },
         {
           title: 'Leads straight into your workflow',
-          desc: 'Estimate requests and contact submissions land in your inbox and your job pipeline instantly. Speed to lead wins the job in the trades.',
+          desc: 'Estimate requests land in your phone and in the job software you already run your business in, tagged with where they came from. No new system to learn, and speed to lead wins the job in the trades.',
         },
       ],
       caseStudy: {

@@ -61,6 +61,11 @@
         "answer": "Five phases: Discovery (your goals and audience), Strategy (a tailored roadmap), Design (visual concepts and prototypes), Development (modern, performant code), and Launch & Optimize (deploy, monitor, refine). You get weekly updates and a Loom walkthrough at every milestone, no live status meetings unless you want one."
       },
       {
+        "category": "process",
+        "question": "What do you need from me?",
+        "answer": "Three things: access, real material and quick answers. Access to your domain and Google Business Profile. Real photos and short phone videos of you and your work, because real faces win more trust than stock photos. Answers to our questions and approvals within two working days. When something is missing, we tell you exactly what and why, so nothing stalls quietly."
+      },
+      {
         "category": "capabilities",
         "question": "Do you build in Next.js, WordPress or Webflow?",
         "answer": "By default we code by hand in Next.js with TypeScript and Tailwind CSS, hosted on Vercel for sub-second load times. That is where the speed, the custom animations and the SEO results come from. If your situation calls for it, for example a team that already runs WordPress or a marketing site that needs Webflow's editor, we build there too."
@@ -78,7 +83,12 @@
       {
         "category": "trust",
         "question": "Do I own my website code?",
-        "answer": "Yes, completely. On project completion you receive full ownership of the code and design files. The site is deployed to your own Vercel account under your billing, and the domain stays in your name from day one. We never lock clients into our systems."
+        "answer": "Yes. You own the code and design files. We host your site on our Vercel team so we can monitor it and fix problems fast, and if you ever move on, we hand over the GitHub repository and either move it to your own accounts or work with your new developer through the switch. No lock-in on your code."
+      },
+      {
+        "category": "trust",
+        "question": "Will you keep adding things to the bill?",
+        "answer": "No. You get one written scope, one goal and one price before we start. If we spot something worth doing later, we write it up once with the cost and what it should do for your leads, and you decide. Working calls stay about your goal, not new services."
       },
       {
         "category": "trust",
@@ -155,7 +165,7 @@
     "v2_open_menu": "Open menu",
     "v2_close_menu": "Close menu",
     "v2_rights": "All rights reserved.",
-    "v2_services_sub": "We design and build the site, then host it and keep it running.",
+    "v2_services_sub": "We design and build the site, track every call and form it sends you, then host it and keep it running.",
     "v2_quiz_label": "Not sure where to start?",
     "v2_quiz_title": "Find out where your business is losing customers.",
     "v2_quiz_sub": "Five questions, one minute. We show you what we would fix first.",
@@ -334,7 +344,7 @@
     "step_5_title": "Launch & Optimize",
     "step_5_desc": "We launch, watch the numbers and fix what is not working.",
     "v2_label": "Services",
-    "v2_intro": "One package, done properly. We design and build the site, then host it and keep it running.",
+    "v2_intro": "One goal: more calls and booked jobs from your website. We design and build the site, track every lead it sends you, then host it and keep it running.",
     "v2_process_label": "How a project runs",
     "v2_cta_label": "Not sure which you need?",
     "v2_cta": "Take the 1-minute quiz",
@@ -947,8 +957,8 @@
               "l": "A spam-protected form that lands in your inbox, with a confirmation message for the visitor."
             },
             {
-              "i": "Analytics & tracking",
-              "l": "Google Analytics 4 and Search Console connected, with conversion events on the form so you can see what the page produces."
+              "i": "Lead tracking, tested before launch",
+              "l": "Every phone tap, form and booking is tracked in Google Analytics 4, and Search Console is connected. Before go-live we place a test call and send a test form, so from day one you can see the leads the site sends you."
             },
             {
               "i": "Design revisions (2 rounds)",
@@ -992,8 +1002,8 @@
               "l": "Meta titles and descriptions, Open Graph tags, structured data for your business, XML sitemap and robots.txt, submitted to Google Search Console at launch."
             },
             {
-              "i": "Analytics & tracking",
-              "l": "Google Analytics 4 and Search Console connected, with conversion events on forms and bookings."
+              "i": "Lead tracking, tested before launch",
+              "l": "Every phone tap, form and booking is tracked in Google Analytics 4, and Search Console is connected. Before go-live we place a test call and send a test form, so from day one you can see the leads the site sends you."
             },
             {
               "i": "Design revisions (2 rounds)",
@@ -1047,7 +1057,7 @@
             },
             {
               "i": "Analytics dashboard",
-              "l": "Google Analytics 4 and Search Console connected and a simple monthly view of traffic, leads and top pages."
+              "l": "Every call, form and booking tracked and tested before launch, Google Analytics 4 and Search Console connected, and a simple monthly view of traffic, leads and top pages."
             },
             {
               "i": "Design revisions (3 rounds)",
@@ -1101,7 +1111,7 @@
             },
             {
               "i": "Analytics dashboard",
-              "l": "Google Analytics 4 with e-commerce events, Search Console and a monthly view of traffic, orders and top products."
+              "l": "Every call, form and booking tracked and tested before launch, Google Analytics 4 with e-commerce events, Search Console and a monthly view of traffic, orders and top products."
             },
             {
               "i": "Design revisions (3 rounds)",
@@ -1153,8 +1163,8 @@
               "l": "SSL certificate auto-renewal monitored. Domain expiry warnings 60 days out. DNS health checked quarterly."
             },
             {
-              "i": "Monthly uptime + speed report",
-              "l": "1-page monthly report: uptime percentage, average page load times, security events, and any actions taken. Delivered on the 1st."
+              "i": "Monthly leads + health report",
+              "l": "1-page monthly report: the calls, forms and bookings the site sent you, plus uptime, page speed, security events and any actions taken. Delivered on the 1st."
             }
           ],
           "ov": [
