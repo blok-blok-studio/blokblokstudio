@@ -12,7 +12,7 @@ import { FullPageScreenshot, ScaledLiveIframe } from '@/components/ScaledLiveIfr
  * the client's video where we have one, gallery, next project.
  */
 const LABEL = 'text-[11px] uppercase tracking-[0.2em] text-gray-500';
-const CAT_KEY: Record<string, 'cat_web' | 'cat_ecom' | 'cat_brand'> = { 'Web Design': 'cat_web', 'E-Commerce': 'cat_ecom', Branding: 'cat_brand' };
+const CAT_KEY: Record<string, 'cat_web' | 'cat_ecom' | 'cat_brand' | 'cat_social'> = { 'Web Design': 'cat_web', 'E-Commerce': 'cat_ecom', Branding: 'cat_brand', 'Social & Ads': 'cat_social' };
 
 export async function V2ProjectDetail({ slug }: { slug: string }) {
   const locale = await getLocale();
@@ -158,6 +158,19 @@ export async function V2ProjectDetail({ slug }: { slug: string }) {
             </article>
           ))}
         </div>
+        {project.sources && project.sources.length > 0 && (
+          <div className="mx-auto mt-6 max-w-[1600px] rounded-3xl border border-white/10 p-7 sm:p-8">
+            <h2 className={LABEL}>{t('proj_sources')}</h2>
+            <ul className="mt-4 grid gap-3 text-sm leading-relaxed text-gray-400">
+              {project.sources.map((s) => (
+                <li key={s} className="flex gap-3">
+                  <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gray-500" />
+                  <span className="text-pretty">{s}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </section>
 
       {/* Client video */}

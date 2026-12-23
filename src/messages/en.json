@@ -211,6 +211,7 @@
     "cat_web": "Web Design",
     "cat_ecom": "E-Commerce",
     "cat_brand": "Branding",
+    "cat_social": "Social & Ads",
     "v2_label": "Selected work",
     "v2_count": "{count, plural, one {# project} other {# projects}}",
     "alt_live_preview": "{title} live preview",
@@ -844,6 +845,7 @@
     "proj_solution": "What we built",
     "proj_results": "The results",
     "proj_numbers": "By the numbers",
+    "proj_sources": "Sources and scope",
     "footer_location": "Berlin, Germany",
     "rights": "All rights reserved."
   },

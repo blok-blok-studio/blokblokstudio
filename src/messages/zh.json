@@ -211,6 +211,7 @@
     "cat_web": "网页设计",
     "cat_ecom": "电商",
     "cat_brand": "品牌设计",
+    "cat_social": "社交媒体与广告",
     "v2_label": "精选作品",
     "v2_count": "{count} 个作品",
     "alt_live_preview": "{title} 线上预览",
@@ -844,6 +845,7 @@
     "proj_solution": "我们的方案",
     "proj_results": "成果",
     "proj_numbers": "数据一览",
+    "proj_sources": "数据来源与范围",
     "footer_location": "德国柏林",
     "rights": "保留所有权利。"
   },

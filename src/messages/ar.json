@@ -211,6 +211,7 @@
     "cat_web": "تصميم المواقع",
     "cat_ecom": "تجارة إلكترونية",
     "cat_brand": "الهوية البصرية",
+    "cat_social": "التواصل الاجتماعي والإعلانات",
     "v2_label": "أعمال مختارة",
     "v2_count": "{count, plural, zero {لا مشاريع} one {مشروع واحد} two {مشروعان} few {# مشاريع} many {# مشروعًا} other {# مشروع}}",
     "alt_live_preview": "معاينة مباشرة لـ {title}",
@@ -844,6 +845,7 @@
     "proj_solution": "ما بنيناه",
     "proj_results": "النتائج",
     "proj_numbers": "بالأرقام",
+    "proj_sources": "المصادر ونطاق البيانات",
     "footer_location": "برلين، ألمانيا",
     "rights": "جميع الحقوق محفوظة."
   },

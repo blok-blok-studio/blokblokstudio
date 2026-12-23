@@ -211,6 +211,7 @@
     "cat_web": "Thiết kế web",
     "cat_ecom": "Thương mại điện tử",
     "cat_brand": "Xây dựng thương hiệu",
+    "cat_social": "Mạng xã hội & quảng cáo",
     "v2_label": "Dự án tiêu biểu",
     "v2_count": "{count} dự án",
     "alt_live_preview": "Bản xem trước trực tiếp của {title}",
@@ -844,6 +845,7 @@
     "proj_solution": "Chúng tôi đã xây gì",
     "proj_results": "Kết quả",
     "proj_numbers": "Qua những con số",
+    "proj_sources": "Nguồn và phạm vi",
     "footer_location": "Berlin, Đức",
     "rights": "Bảo lưu mọi quyền."
   },

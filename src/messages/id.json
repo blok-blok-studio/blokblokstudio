@@ -211,6 +211,7 @@
     "cat_web": "Desain Web",
     "cat_ecom": "E-commerce",
     "cat_brand": "Branding",
+    "cat_social": "Media sosial & iklan",
     "v2_label": "Karya pilihan",
     "v2_count": "{count} proyek",
     "alt_live_preview": "Pratinjau langsung {title}",
@@ -844,6 +845,7 @@
     "proj_solution": "Yang kami bangun",
     "proj_results": "Hasil",
     "proj_numbers": "Dalam angka",
+    "proj_sources": "Sumber dan cakupan",
     "footer_location": "Berlin, Jerman",
     "rights": "Hak cipta dilindungi."
   },

@@ -211,6 +211,7 @@
     "cat_web": "Webdesign",
     "cat_ecom": "E-Commerce",
     "cat_brand": "Branding",
+    "cat_social": "Social Media & Werbung",
     "v2_label": "Ausgewählte Arbeiten",
     "v2_count": "{count, plural, one {# Projekt} other {# Projekte}}",
     "alt_live_preview": "Live-Vorschau von {title}",
@@ -844,6 +845,7 @@
     "proj_solution": "Was wir gebaut haben",
     "proj_results": "Das Ergebnis",
     "proj_numbers": "In Zahlen",
+    "proj_sources": "Quellen und Umfang",
     "footer_location": "Berlin, Deutschland",
     "rights": "Alle Rechte vorbehalten."
   },

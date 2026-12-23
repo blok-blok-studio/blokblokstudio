@@ -211,6 +211,7 @@
     "cat_web": "Webdesign",
     "cat_ecom": "E-commerce",
     "cat_brand": "Branding",
+    "cat_social": "Social media & advertenties",
     "v2_label": "Geselecteerd werk",
     "v2_count": "{count, plural, one {# project} other {# projecten}}",
     "alt_live_preview": "Live preview van {title}",
@@ -844,6 +845,7 @@
     "proj_solution": "Wat we bouwden",
     "proj_results": "De resultaten",
     "proj_numbers": "In cijfers",
+    "proj_sources": "Bronnen en reikwijdte",
     "footer_location": "Berlijn, Duitsland",
     "rights": "Alle rechten voorbehouden."
   },

@@ -211,6 +211,7 @@
     "cat_web": "웹 디자인",
     "cat_ecom": "이커머스",
     "cat_brand": "브랜딩",
+    "cat_social": "소셜 및 광고",
     "v2_label": "선별된 작업",
     "v2_count": "{count}개 프로젝트",
     "alt_live_preview": "{title} 라이브 미리보기",
@@ -844,6 +845,7 @@
     "proj_solution": "저희가 만든 것",
     "proj_results": "성과",
     "proj_numbers": "숫자로 보기",
+    "proj_sources": "출처 및 범위",
     "footer_location": "베를린, 독일",
     "rights": "모든 권리 보유."
   },

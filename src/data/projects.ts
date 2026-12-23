@@ -7,7 +7,7 @@
  *   - /projects page (ProjectsContent.tsx) — filterable grid
  *   - /projects/[slug] page (ProjectDetail.tsx) — individual case study
  *   - /projects/[slug]/page.tsx — static params generation (server-side)
- *   - Homepage featured projects (HomeProjects.tsx)
+ *   - Homepage work grid (V2Work.tsx), in this order
  *   - Funnel page project showcase (FunnelContent.tsx)
  *
  * This file is NOT marked 'use client' so it can be imported on both
@@ -33,6 +33,8 @@ export interface ProjectData {
    * value short ("$191k", "5.0", "200%") and the label under ~40 chars.
    */
   metrics?: { value: string; label: string }[];
+  /** Source, date range and metric scope behind the numbers, one line each. */
+  sources?: string[];
   heroImage: string | null;
   gallery: (string | null)[];
   nextSlug: string | null;
@@ -76,13 +78,38 @@ export const projectsData: Record<string, ProjectData> = {
     results: 'A fully conversion-optimized personal training site live in Berlin, built, designed and deployed by BlokBlok Studio. Clients can now book and pay directly through the site, eliminating DMs and invoices. Local SEO positioning drives organic traffic from Berlin-based searchers.',
     heroImage: '/images/projects/coachluki.jpg',
     gallery: ['/images/projects/coachluki.jpg', '/images/projects/coachluki-mobile.jpg', null],
-    nextSlug: 'bronco-plumbing',
+    nextSlug: 'sales-motivation',
     url: 'https://coachluki.com',
     mobileImage: '/images/projects/coachluki-mobile.jpg',
     embeddable: true,
     testimonialVideo: '/videos/testimonial-luki-v2.mp4',
     testimonialPoster: '/videos/testimonial-luki-v2-poster.webp',
     testimonialName: 'Luke Satterly, Coach Luki',
+  },
+  "sales-motivation": {
+    title: "Sales Motivation",
+    category: "Social & Ads",
+    year: "2026",
+    desc: "Short-form video for a motivation brand built for salespeople, published to Instagram and Facebook since April 2026.",
+    challenge: "Sales Motivation is Amir's brand for salespeople who need a push to keep going. A motivation account lives or dies on whether people stop scrolling in the first second, and it has to show up on both Instagram and Facebook without doubling the work. We started posting for the account on April 2, 2026.",
+    solution: "We publish short vertical reels to Instagram and cross-post them to Facebook, so one video works on both platforms. Reels carry the account: in the 90 days from September 22 to December 21 alone, it published 18 of them.",
+    results: "From our first post on April 2 to December 22, 2026, Meta counted 55,722 views across the account's Instagram and Facebook: 42,910 on Instagram and 12,812 on Facebook. Over the same period it recorded 2,379 interactions and 1,220 Instagram profile visits. The strongest reel, posted November 24, reached 8,666 views across both platforms. Meta shows no link clicks in this period, so these are reach and engagement results, not leads or sales.",
+    metrics: [
+      { value: "55.7K", label: "Views on Instagram and Facebook, Apr to Dec 2026" },
+      { value: "8,666", label: "Views on the top reel, both platforms" },
+      { value: "2,379", label: "Interactions, Apr to Dec 2026" },
+      { value: "1,220", label: "Instagram profile visits" },
+    ],
+    sources: [
+      "Views, interactions and profile visits: Meta Business Suite, Instagram view, April 2 to December 22, 2026 (Pacific Time). Account-wide, starting with our first post. The 55,722 views combine Instagram (42,910) and Facebook (12,812) as Meta reports them; Facebook-only views are a different report and are not added on top.",
+      "Top reel: Meta post export of December 22, 2026, lifetime views of the November 24 reel on Instagram (1,976) and its Facebook cross-post (6,690).",
+      "Reel count: Instagram Edits account report, September 22 to December 21, 2026.",
+      "Views are not unique people, and we do not claim the numbers caused any sales.",
+    ],
+    heroImage: null,
+    gallery: [],
+    nextSlug: 'bronco-plumbing',
+    livePreview: false,
   },
   'bronco-plumbing': {
     title: 'Bronco Plumbing',
@@ -100,10 +127,34 @@ export const projectsData: Record<string, ProjectData> = {
       { value: '5.2', label: 'Average Google position' },
       { value: '8,000+', label: 'Search impressions in 3 months' },
     ],
-    nextSlug: 'coach-kofi',
+    nextSlug: 'bronco-plumbing-ads',
     url: 'https://www.broncoplumbingdfw.com',
     mobileImage: '/images/projects/bronco-mobile.webp',
     embeddable: true,
+  },
+  "bronco-plumbing-ads": {
+    title: "Bronco Plumbing: Ads & Social",
+    category: "Social & Ads",
+    year: "2026",
+    desc: "Google Search ads and Facebook content for a first-year Dallas-Fort Worth plumber.",
+    challenge: "Bronco Plumbing is a first-year, owner-run plumber in Dallas-Fort Worth. We ran its Facebook content from July 2026, its Google Search ads from September and all of its marketing from October 7. By November the sewer ads were showing for only 11.8% of the searches they qualified for, and our November audit found that 37% of all Search spend to date had gone on broad place-name keywords such as \"texas\" and \"dallas\", which bring cheap clicks and few customers.",
+    solution: "On November 11 we paused the place-name keywords and added 27 negative keywords. On December 10 we rebuilt the sewer campaign with 21 new sewer keywords and 26 more negatives, replaced the \"24/7\" claim in the ads with \"Financing Available\", and launched a water heater campaign with its own landing page. On Facebook we published steady educational posts from July: slab leaks, hard water, freeze prep and how to spot a plumber worth trusting.",
+    results: "From September 1 to December 17, 2026 we managed $15,756.70 of Bronco's Google Search ad spend, paid by Bronco directly to Google. Over December 1 to 17, a window that includes the rebuild, the sewer ads showed for 39.6% of eligible searches, up from 11.8% in November. The new water heater campaign showed for 43.6% of eligible searches from its launch until it was paused on December 14 at the client's request. On Facebook, the 36 posts we published from July to November drew 11,380 views, led by a July 14 introduction post with 2,272 views. Search conversion tracking was not recording reliably before December, so we do not claim booked jobs from these ads.",
+    metrics: [
+      { value: "$15.8K", label: "Google Search ad spend we managed, Sep 1 to Dec 17, 2026" },
+      { value: "39.6%", label: "Sewer ad impression share, Dec 1 to 17 (11.8% in Nov)" },
+      { value: "11,380", label: "Facebook views on our posts, Jul to Nov 2026" },
+    ],
+    sources: [
+      "Ad spend: Google Ads Search account, reported cost of the Sewer & Drain and Water Heaters campaigns, September 1 to December 17, 2026 (Sep $1,033.93, Oct $2,606.38, Nov $7,073.01, Dec 1 to 17 $5,043.38). It is Bronco's media budget, not our fee, and it excludes Local Services Ads and the small August spend from before we took over Search.",
+      "Impression share: Google Ads Search account, Sewer & Drain by month, November 2026 and December 1 to 17, 2026; Water Heaters, December 10 to 14, 2026. Impression share is the share of eligible searches where the ad showed, not leads or jobs.",
+      "Facebook: Meta post export of December 22, 2026, lifetime views of the 36 Bronco Plumbing Page posts published July 14 to November 30, 2026. Views are not unique people. Instagram is counted separately and not added.",
+      "Bronco's Local Services Ads ran under the owner's own settings until October, and its Google Business Profile calls and its website results are not credited to this work. The website build has its own case study.",
+    ],
+    heroImage: null,
+    gallery: [],
+    nextSlug: 'coach-kofi',
+    livePreview: false,
   },
   'coach-kofi': {
     title: 'Coach Kofi',
@@ -188,7 +239,7 @@ export const projectsData: Record<string, ProjectData> = {
     results: 'The center now has a strong digital presence that effectively communicates its mission. Increased engagement from military-affiliated prospective students and streamlined access to support programs and services.',
     heroImage: '/images/projects/military-newschool.webp',
     gallery: ['/images/projects/military-newschool.webp', '/images/projects/military-newschool-mobile.webp', null],
-    nextSlug: 'coach-luki',
+    nextSlug: 'grant-parkhurst',
     url: 'https://www.military.newschool.edu',
     mobileImage: '/images/projects/military-newschool-mobile.webp',
     embeddable: true,
@@ -217,10 +268,23 @@ export const projectsData: Record<string, ProjectData> = {
     results: 'The site went live in August 2026 and the first retreat listed on it, September in West Virginia, sold out. Every workshop has its own photo section, guest reflections run as a carousel instead of a wall of quotes, and new events go up each month with their booking links.',
     heroImage: '/images/projects/mindandbody.webp',
     gallery: ['/images/projects/mindandbody.webp', '/images/projects/mindandbody-mobile.webp', null],
-    nextSlug: 'coach-luki',
+    nextSlug: 'real-texas-properties',
     url: 'https://www.mindandbodyretreatsco.com',
     mobileImage: '/images/projects/mindandbody-mobile.webp',
     embeddable: true,
+  },
+  "real-texas-properties": {
+    title: "Real Texas Properties Team",
+    category: "Social & Ads",
+    year: "2026",
+    desc: "Personality-led reels for a Texas real estate team, made with one of its agents and shared on Instagram and Facebook.",
+    challenge: "Real Texas Properties Team sells homes in Texas. Listing posts show buyers the house, but not the people they would be working with.",
+    solution: "We made short, light reels for the team, posted on Instagram as collaborations between the team and one of its agents. The lead reel, \"The two moods of being a realtor\", plays on the good days and the hard days of the job.",
+    results: "The strongest reel, \"The two moods of being a realtor\" (September 17, 2026), also ran on the team's Facebook Page. This was an early test with a small audience, so we are not quoting view counts here, and the team's account-wide numbers include listing posts we did not make. What it gave the team is a format for agent-led videos that sits alongside its listings.",
+    heroImage: null,
+    gallery: [],
+    nextSlug: 'coach-luki',
+    livePreview: false,
   },
 };
 

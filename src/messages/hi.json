@@ -211,6 +211,7 @@
     "cat_web": "वेब डिज़ाइन",
     "cat_ecom": "ई-कॉमर्स",
     "cat_brand": "ब्रांडिंग",
+    "cat_social": "सोशल मीडिया और विज्ञापन",
     "v2_label": "चुनिंदा काम",
     "v2_count": "{count, plural, one {# प्रोजेक्ट} other {# प्रोजेक्ट्स}}",
     "alt_live_preview": "{title} लाइव प्रीव्यू",
@@ -844,6 +845,7 @@
     "proj_solution": "हमने क्या बनाया",
     "proj_results": "नतीजे",
     "proj_numbers": "आँकड़ों में",
+    "proj_sources": "स्रोत और दायरा",
     "footer_location": "बर्लिन, जर्मनी",
     "rights": "सर्वाधिकार सुरक्षित।"
   },

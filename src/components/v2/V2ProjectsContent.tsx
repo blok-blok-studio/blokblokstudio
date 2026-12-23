@@ -8,11 +8,12 @@ import type { ProjectData } from '@/data/projects';
 import { V2PageHero } from './V2PageHero';
 import { PROJECT_IMAGES as IMAGES, PROJECT_RESULT_KEYS as RESULT_KEY } from '@/data/project-cards';
 
-const CAT_KEY: Record<string, 'cat_web' | 'cat_ecom' | 'cat_brand'> = { 'Web Design': 'cat_web', 'E-Commerce': 'cat_ecom', Branding: 'cat_brand' };
+const CAT_KEY: Record<string, 'cat_web' | 'cat_ecom' | 'cat_brand' | 'cat_social'> = { 'Web Design': 'cat_web', 'E-Commerce': 'cat_ecom', Branding: 'cat_brand', 'Social & Ads': 'cat_social' };
 const CATS = [
   { id: 'all', key: 'filter_all' },
   { id: 'Web Design', key: 'cat_web' },
   { id: 'E-Commerce', key: 'cat_ecom' },
+  { id: 'Social & Ads', key: 'cat_social' },
 ] as const;
 
 /** `projects` arrives already localized from the server page (src/data/i18n is server-only). */
@@ -30,7 +31,7 @@ export function V2ProjectsContent({ projects }: { projects: (ProjectData & { slu
       <li key={slug}>
         <Link href={`/projects/${slug}`} className="group block">
           <div className={`relative overflow-hidden rounded-2xl bg-gray-950 ${wide ? 'aspect-[16/9]' : 'aspect-[4/3]'}`}>
-            {img && (
+            {img ? (
               <Image
                 src={img}
                 alt={p.title}
@@ -39,6 +40,12 @@ export function V2ProjectsContent({ projects }: { projects: (ProjectData & { slu
                 className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                 priority={wide}
               />
+                        ) : (
+              /* No artwork (social and ads work): a type card with the category and the headline number (or the summary). */
+              <div className="absolute inset-0 flex flex-col justify-between rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-transparent p-6 sm:p-10">
+                <span className="t-eyebrow text-orange-500">{CAT_KEY[p.category] ? t(CAT_KEY[p.category]) : p.category}</span>
+                {m ? (<span className="block transition-transform duration-700 ease-out group-hover:translate-x-1"><span className="t-stat block text-orange-500">{m.value}</span><span className="mt-3 block max-w-sm text-sm text-gray-400">{m.label}</span></span>) : (<span className="t-h2 max-w-xl text-balance text-white transition-transform duration-700 ease-out group-hover:translate-x-1">{p.desc}</span>)}
+              </div>
             )}
           </div>
           <div className="mt-5 grid gap-2 sm:grid-cols-[1fr_auto] sm:items-baseline">
@@ -47,7 +54,7 @@ export function V2ProjectsContent({ projects }: { projects: (ProjectData & { slu
               {CAT_KEY[p.category] ? t(CAT_KEY[p.category]) : p.category} · {p.year}
             </span>
           </div>
-          {m && (
+          {m && img && (
             <p className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <span className="t-h2 text-orange-500">{m.value}</span>
               <span className="t-eyebrow text-gray-500">{m.label}</span>

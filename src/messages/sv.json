@@ -211,6 +211,7 @@
     "cat_web": "Webbdesign",
     "cat_ecom": "E-handel",
     "cat_brand": "Varumärke",
+    "cat_social": "Sociala medier och annonser",
     "v2_label": "Utvalda arbeten",
     "v2_count": "{count, plural, one {# projekt} other {# projekt}}",
     "alt_live_preview": "Live-förhandsvisning av {title}",
@@ -844,6 +845,7 @@
     "proj_solution": "Det vi byggde",
     "proj_results": "Resultaten",
     "proj_numbers": "I siffror",
+    "proj_sources": "Källor och omfattning",
     "footer_location": "Berlin, Tyskland",
     "rights": "Alla rättigheter förbehållna."
   },

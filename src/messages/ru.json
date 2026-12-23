@@ -211,6 +211,7 @@
     "cat_web": "Веб-дизайн",
     "cat_ecom": "Интернет-магазины",
     "cat_brand": "Брендинг",
+    "cat_social": "Соцсети и реклама",
     "v2_label": "Избранные работы",
     "v2_count": "{count, plural, one {# проект} few {# проекта} many {# проектов} other {# проекта}}",
     "alt_live_preview": "{title}: превью сайта",
@@ -844,6 +845,7 @@
     "proj_solution": "Что мы сделали",
     "proj_results": "Результаты",
     "proj_numbers": "В цифрах",
+    "proj_sources": "Источники и охват данных",
     "footer_location": "Берлин, Германия",
     "rights": "Все права защищены."
   },

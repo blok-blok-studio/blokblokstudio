@@ -211,6 +211,7 @@
     "cat_web": "網頁設計",
     "cat_ecom": "電子商務",
     "cat_brand": "品牌設計",
+    "cat_social": "社群與廣告",
     "v2_label": "精選作品",
     "v2_count": "{count} 個專案",
     "alt_live_preview": "{title} 線上預覽",
@@ -844,6 +845,7 @@
     "proj_solution": "我們打造了什麼",
     "proj_results": "成果",
     "proj_numbers": "數據一覽",
+    "proj_sources": "資料來源與範圍",
     "footer_location": "德國柏林",
     "rights": "版權所有。"
   },

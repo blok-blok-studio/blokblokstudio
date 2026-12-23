@@ -211,6 +211,7 @@
     "cat_web": "ウェブデザイン",
     "cat_ecom": "Eコマース",
     "cat_brand": "ブランディング",
+    "cat_social": "SNSと広告",
     "v2_label": "主な実績",
     "v2_count": "{count}件のプロジェクト",
     "alt_live_preview": "{title} ライブプレビュー",
@@ -844,6 +845,7 @@
     "proj_solution": "私たちが作ったもの",
     "proj_results": "成果",
     "proj_numbers": "数字で見る",
+    "proj_sources": "出典と集計範囲",
     "footer_location": "ドイツ・ベルリン",
     "rights": "無断転載を禁じます。"
   },

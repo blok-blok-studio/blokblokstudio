@@ -8,7 +8,8 @@
  * every other file is translated from; index.ts falls back to it per field.
  */
 
-export type ProjectSlug =
+/** Case studies that every locale file carries. */
+export type TranslatedProjectSlug =
   | 'coach-luki'
   | 'bronco-plumbing'
   | 'coach-kofi'
@@ -19,6 +20,15 @@ export type ProjectSlug =
   | 'grant-parkhurst'
   | 'mind-and-body-retreats';
 
+/**
+ * Social and ads case studies added Dec 2026 from the client analytics
+ * workbook. English only until Chase approves the copy; other locales fall
+ * back to English per slug (see index.ts) until they are translated.
+ */
+export type EnglishOnlyProjectSlug = 'sales-motivation' | 'real-texas-properties' | 'bronco-plumbing-ads';
+
+export type ProjectSlug = TranslatedProjectSlug | EnglishOnlyProjectSlug;
+
 /** Text fields of a case study. Title, category, year, images and URLs stay in projects.ts. */
 export interface ProjectCopy {
   desc: string;
@@ -27,6 +37,11 @@ export interface ProjectCopy {
   results: string;
   /** Same length and order as the English entry; translate the labels, keep the values. */
   metrics?: { value: string; label: string }[];
+  /**
+   * Where each number comes from: source, date range and metric scope, one
+   * line each. Shown under the results so a figure never loses its context.
+   */
+  sources?: string[];
 }
 
 export type BlogSlug = 'why-your-website-is-losing-customers' | 'seo-checklist-2026' | 'brand-identity-investment';
@@ -68,7 +83,7 @@ export interface SpecialtyCopy {
 }
 
 export interface LocaleBundle {
-  projects: Record<ProjectSlug, ProjectCopy>;
+  projects: Record<TranslatedProjectSlug, ProjectCopy> & Partial<Record<EnglishOnlyProjectSlug, ProjectCopy>>;
   blog: Record<BlogSlug, BlogCopy>;
   videos: Record<VideoKey, VideoCopy>;
   specialties: Record<SpecialtySlug, SpecialtyCopy>;

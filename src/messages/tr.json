@@ -211,6 +211,7 @@
     "cat_web": "Web Tasarımı",
     "cat_ecom": "E-Ticaret",
     "cat_brand": "Marka Kimliği",
+    "cat_social": "Sosyal medya ve reklam",
     "v2_label": "Seçilmiş işler",
     "v2_count": "{count} proje",
     "alt_live_preview": "{title} canlı önizleme",
@@ -844,6 +845,7 @@
     "proj_solution": "Ne inşa ettik",
     "proj_results": "Sonuçlar",
     "proj_numbers": "Rakamlarla",
+    "proj_sources": "Kaynaklar ve kapsam",
     "footer_location": "Berlin, Almanya",
     "rights": "Tüm hakları saklıdır."
   },
